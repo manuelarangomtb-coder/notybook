@@ -1,0 +1,326 @@
+{
+  "site": {
+    "name": "Notybook",
+    "tagline": "Tecnología · Inteligencia Artificial · Ciencia",
+    "updated": "2026-12-12"
+  },
+  "categories": [
+    {
+      "id": "llm-eeuu",
+      "label": "LLMs · EE. UU.",
+      "description": "Modelos de lenguaje y anuncios de los laboratorios estadounidenses: OpenAI, Anthropic, Google y otros."
+    },
+    {
+      "id": "llm-china",
+      "label": "LLMs · China",
+      "description": "Lanzamientos y avances de los laboratorios chinos: Alibaba, DeepSeek, MiniMax, Zhipu, Moonshot y otros."
+    },
+    {
+      "id": "ia-fisica",
+      "label": "IA física",
+      "description": "Robots humanoides, automatización y modelos que actúan en el mundo real."
+    },
+    {
+      "id": "medicina-genomica",
+      "label": "Medicina y genómica",
+      "description": "Inteligencia artificial aplicada a la salud, la biología y el estudio del genoma."
+    }
+  ],
+  "news": [
+    {
+      "id": "openai-gpt-6-3-astra",
+      "featured": true,
+      "category": "llm-eeuu",
+      "date": "2026-12-11",
+      "title": "OpenAI lanza GPT-6.3 Astra y afirma superar a sus rivales a una fracción del costo",
+      "summary": "Según las cifras de la propia OpenAI, el nuevo modelo supera a Gemini 4 Neon y a Claude Fable 5.2 en Terminal-Bench 4.1 con un costo por tarea diez veces menor que el de Fable.",
+      "body": [
+        "OpenAI presentó el 11 de diciembre GPT-6.3 Astra, la nueva versión de su modelo de frontera. El desarrollador Simon Willison recoge en su blog los resultados que la compañía reporta en Terminal-Bench 4.1, donde el modelo queda por delante de Gemini 4 Neon y de Claude Fable 5.2 con una décima parte del costo por tarea de este último.",
+        "La empresa indica además que los suscriptores de ChatGPT Plus, Pro y Business tendrán el triple de uso de Astra respecto a GPT-6.2 Astra, y que la velocidad en la API aumenta un 25 %.",
+        "Los resultados son autodeclarados por OpenAI. Willison señala que la clasificación independiente de Artificial Analysis sigue colocando a Fable 5.2 Max un punto por encima de GPT-6.3 Astra Max."
+      ],
+      "source": {
+        "name": "Simon Willison’s Weblog",
+        "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+        "note": "La nota enlaza al anuncio oficial de OpenAI."
+      },
+      "tags": ["OpenAI", "GPT-6.3 Astra", "benchmarks"]
+    },
+    {
+      "id": "norinco-humanoide-armado-zhuhai",
+      "category": "ia-fisica",
+      "date": "2026-12-11",
+      "title": "China exhibe un robot humanoide blindado en la feria aérea de Zhuhai",
+      "summary": "El prototipo, atribuido a la empresa de defensa Norinco, fue visto saludando y arrastrándose cuerpo a tierra. Su fabricante dice que aún no está listo para el campo de batalla.",
+      "body": [
+        "Al Jazeera informa que en la feria Airshow China, celebrada esta semana en Zhuhai, se mostraron robots humanoides armados. Uno de ellos, un prototipo blindado desarrollado por la empresa estatal de defensa Norinco según Reuters, fue grabado saludando y avanzando cuerpo a tierra.",
+        "Un representante de Norinco aclaró que el robot todavía no está listo para usarse en combate. Un experto de la Fundación Jamestown citado en el artículo calcula entre cinco y diez años para que máquinas de este tipo cumplan funciones limitadas de apoyo.",
+        "El artículo recuerda que el gobierno chino se ha fijado la meta de tener más de 10.000 humanoides trabajando en fábricas al cierre de este año."
+      ],
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow"
+      },
+      "tags": ["humanoides", "defensa", "China", "Norinco"]
+    },
+    {
+      "id": "baibys-ia-fecundacion-in-vitro",
+      "category": "medicina-genomica",
+      "date": "2026-12-10",
+      "title": "Un sistema de IA y robótica selecciona espermatozoides para fecundación in vitro sin embriólogo",
+      "summary": "El sistema BAIBYS coincidió en un 95 % con la selección de un experto humano en una prueba realizada en París, que resultó en un embarazo y un nacimiento.",
+      "body": [
+        "El boletín Morning Rounds de STAT describe BAIBYS, un sistema automatizado que combina inteligencia artificial y robótica para seleccionar y aislar espermatozoides en tratamientos de fecundación in vitro sin la intervención de un embriólogo dedicado.",
+        "En la prueba, realizada en el Hôpital des Diaconesses de París, las elecciones del sistema coincidieron en un 95 % con las de un experto humano. El procedimiento dio lugar a dos embriones y un embarazo; la madre y el bebé, nacido en septiembre, se encontraban bien tres meses después.",
+        "El estudio fue publicado en julio en la revista Human Reproduction."
+      ],
+      "source": {
+        "name": "STAT News",
+        "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/"
+      },
+      "tags": ["fertilidad", "FIV", "robótica médica"]
+    },
+    {
+      "id": "oura-arpa-h-insuficiencia-cardiaca",
+      "category": "medicina-genomica",
+      "date": "2026-12-09",
+      "title": "Oura se suma al programa federal de EE. UU. para tratar la insuficiencia cardíaca con IA",
+      "summary": "El fabricante de anillos inteligentes recibirá 2 millones de dólares de ARPA-H para desarrollar una herramienta que detecte el empeoramiento de los pacientes.",
+      "body": [
+        "Según STAT, Oura es la empresa más reciente en incorporarse a ADVOCATE, el programa de la agencia ARPA-H que busca una herramienta de inteligencia artificial autorizada por la FDA para pacientes con insuficiencia cardíaca, capaz de evaluar la gravedad de los síntomas, recetar medicamentos y ordenar pruebas de laboratorio.",
+        "Oura recibirá 2 millones de dólares para desarrollar una herramienta que detecte cuándo la condición de un paciente empeora. ARPA-H comprometió este año más de 60 millones de dólares al programa.",
+        "El artículo completo es de acceso para suscriptores de STAT+."
+      ],
+      "source": {
+        "name": "STAT News",
+        "url": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/"
+      },
+      "tags": ["ARPA-H", "cardiología", "wearables"]
+    },
+    {
+      "id": "china-licencias-exportacion-robots",
+      "category": "ia-fisica",
+      "date": "2026-12-08",
+      "title": "China exigirá licencias para exportar robots avanzados con patas y ruedas",
+      "summary": "Las reglas entran en vigor el 29 de diciembre y cubren robots que superen ciertos umbrales de velocidad, además de parte de su software.",
+      "body": [
+        "De acuerdo con un resumen semanal de QUE.com, China anunció requisitos de licencia de exportación para robots avanzados con patas y con ruedas, que comenzarán a aplicarse el 29 de diciembre.",
+        "La norma alcanza a los robots que superen los 20 km/h en el caso de los modelos con patas y los 25 km/h en los híbridos de ruedas y patas, e incluye también parte del software asociado.",
+        "El mismo resumen indica que las acciones de Unitree cayeron un 8 % en una sesión, según analistas de Citi citados por Reuters."
+      ],
+      "source": {
+        "name": "QUE.com",
+        "url": "https://que.com/the-humanoids-first-real-week-on-the-job-factories-air-force-hangars-and-a-production-line-that-builds-one-every-2-5-minutes/",
+        "note": "Resumen semanal de terceros; cita a Reuters y a Citi sin enlazar los documentos originales."
+      },
+      "tags": ["regulación", "exportaciones", "Unitree"]
+    },
+    {
+      "id": "anthropic-openai-declaracion-criptografia",
+      "category": "llm-eeuu",
+      "date": "2026-12-05",
+      "title": "Anthropic y OpenAI declaran que sus modelos hallaron debilidades en parte de la criptografía de internet",
+      "summary": "Los dos laboratorios dicen que los estándares del NIST no se ven afectados y que migrarán sus propios sistemas a criptografía poscuántica en la primera mitad de 2027.",
+      "body": [
+        "Un análisis de Café Security Research reseña la declaración conjunta del 5 de diciembre en la que Anthropic y OpenAI afirman que sus investigadores, probando modelos aún no publicados, encontraron por separado debilidades en las matemáticas en que se apoya parte de la criptografía usada en internet.",
+        "Según ese análisis, la declaración sostiene que los estándares del NIST no están afectados y que ambas compañías trasladarán sus sistemas a criptografía poscuántica durante el primer semestre de 2027.",
+        "Los laboratorios no han detallado el hallazgo. El análisis plantea varias hipótesis y considera la más probable un ataque clásico más rápido contra curvas elípticas de 256 bits; se trata de una interpretación de sus autores, no de un dato confirmado."
+      ],
+      "source": {
+        "name": "Café Security Research",
+        "url": "https://research.cafesecurity.com/pqc/december-2026/",
+        "note": "Análisis de terceros sobre la declaración conjunta; conviene consultar los comunicados oficiales de ambas empresas."
+      },
+      "tags": ["Anthropic", "OpenAI", "criptografía", "seguridad"]
+    },
+    {
+      "id": "qwen4-35b-a3b-pesos-abiertos",
+      "category": "llm-china",
+      "date": "2026-12-04",
+      "title": "Alibaba publica los pesos abiertos de Qwen4-35B-A3B con licencia Apache 2.0",
+      "summary": "El modelo ofrece una ventana de contexto de más de un millón de tokens y está pensado para ejecutarse en equipos locales y despliegues de bajo costo.",
+      "body": [
+        "Alibaba liberó el 4 de diciembre los pesos de Qwen4-35B-A3B bajo licencia Apache 2.0, según el seguimiento de lanzamientos de QCode. Es el primer modelo de pesos abiertos de la familia Qwen4.",
+        "El modelo admite un contexto de 1.048.576 tokens y está orientado al uso local y de bajo costo. Otros reportes señalan que puede ejecutarse en un Mac con 32 GB de memoria o en una tarjeta gráfica con 24 GB de VRAM."
+      ],
+      "source": {
+        "name": "QCode",
+        "url": "https://qcode.cc/en/ai-model-releases-december-2026",
+        "note": "Seguimiento de terceros; no enlaza el anuncio oficial de Alibaba."
+      },
+      "tags": ["Alibaba", "Qwen", "pesos abiertos"]
+    },
+    {
+      "id": "minimax-m4-multimodal",
+      "category": "llm-china",
+      "date": "2026-12-03",
+      "title": "MiniMax presenta M4, un modelo multimodal de 2,74 billones de parámetros",
+      "summary": "El informe técnico lo sitúa primero entre los modelos de código abierto en 27 de 30 pruebas, aunque reconoce que queda detrás de los modelos de Anthropic en tareas largas de ingeniería de software.",
+      "body": [
+        "MiniMax anunció a última hora del 3 de diciembre su modelo multimodal nativo M4. Según un reporte difundido por KuCoin, que cita un informe técnico de 78 páginas, el modelo suma 2,74 billones de parámetros en total, de los cuales 66.000 millones se activan por cada token.",
+        "El informe lo coloca en primer lugar entre los modelos de código abierto en 27 de 30 pruebas y le atribuye una puntuación de 80,0 en OSWorld v2.1. También admite que queda por detrás de Claude Opus 5.5 y Fable 5.2 en tareas muy largas de ingeniería de software.",
+        "El seguimiento de QCode indica que los pesos abiertos fueron prometidos para las próximas semanas y que al 9 de diciembre todavía no estaban disponibles."
+      ],
+      "source": {
+        "name": "KuCoin News",
+        "url": "https://www.kucoin.com/news/flash/chinese-ai-models-make-breakthrough-amid-rising-global-challenges",
+        "note": "Reporte de terceros basado en el informe técnico de MiniMax; las cifras son las declaradas por la empresa."
+      },
+      "tags": ["MiniMax", "M4", "multimodal"]
+    },
+    {
+      "id": "xpeng-iron-produccion-masiva",
+      "category": "ia-fisica",
+      "date": "2026-12-03",
+      "title": "XPENG fabricará en serie su humanoide IRON desde enero de 2027",
+      "summary": "La automotriz china anunció en su AI Day una línea capaz de terminar una unidad cada 2,5 minutos y un precio objetivo superior a 300.000 yuanes.",
+      "body": [
+        "En su AI Day 2026, celebrado el 3 de diciembre, XPENG anunció que la producción en masa del hardware de su robot humanoide IRON comenzará en enero de 2027, en una línea que termina una unidad cada 2,5 minutos, según recoge QUE.com.",
+        "La empresa apunta a un precio por encima de los 300.000 yuanes y a un primer uso como asistente en tiendas a partir del primer trimestre de 2027."
+      ],
+      "source": {
+        "name": "QUE.com",
+        "url": "https://que.com/the-humanoids-first-real-week-on-the-job-factories-air-force-hangars-and-a-production-line-that-builds-one-every-2-5-minutes/",
+        "note": "Resumen semanal de terceros; cita la presentación de XPENG sin enlazarla."
+      },
+      "tags": ["XPENG", "humanoides", "manufactura"]
+    },
+    {
+      "id": "alphagenome-atlas-9000-millones-variantes",
+      "category": "medicina-genomica",
+      "date": "2026-12-02",
+      "title": "AlphaGenome, de Google DeepMind, cartografía el efecto de 9.000 millones de mutaciones del ADN",
+      "summary": "El conjunto de datos AlphaGenome Atlas predice el impacto de cada posible cambio de una sola letra en el genoma humano de referencia, para acelerar la búsqueda de variantes que causan enfermedades.",
+      "body": [
+        "Google informó el 2 de diciembre que su modelo AlphaGenome calculó el efecto previsto de los 9.000 millones de cambios posibles de una sola letra en el genoma humano de referencia. Los resultados se publican como el conjunto de datos AlphaGenome Atlas, según TechStartups.",
+        "El Atlas usa una puntuación llamada AlphaGenome Variant Impact (AVI) para ordenar las mutaciones candidatas. Con ella, Gareth Hawkes, de la Universidad de Exeter, redujo 1.000 millones de variantes al 1 % más relevante e identificó 19 grupos de variantes vinculados al índice de masa corporal.",
+        "El avance apunta a localizar más rápido las mutaciones que causan enfermedades; no se trata de un tratamiento nuevo. El artículo añade que en noviembre DeepMind presentó AlphaGenome 2, que predice los efectos por tipo de célula."
+      ],
+      "source": {
+        "name": "TechStartups",
+        "url": "https://techstartups.com/2026/12/02/google-deepminds-alphagenome-ai-maps-9-billion-dna-mutations-to-help-uncover-the-causes-of-disease/"
+      },
+      "tags": ["Google DeepMind", "AlphaGenome", "genómica"]
+    },
+    {
+      "id": "sted-fm-microscopia-superresolucion",
+      "category": "medicina-genomica",
+      "date": "2026-12-02",
+      "title": "STED-FM, el primer modelo fundacional para microscopía de superresolución",
+      "summary": "Publicado en Nature Methods por un equipo liderado desde la Université Laval, fue entrenado con cerca de un millón de imágenes y necesita menos datos etiquetados para analizar células.",
+      "body": [
+        "El boletín de AICell Lab reseña la publicación en Nature Methods de STED-FM, descrito como el primer modelo fundacional para microscopía de superresolución STED. Fue entrenado de forma autosupervisada con alrededor de un millón de imágenes.",
+        "El modelo reduce la cantidad de etiquetas necesarias para tareas de segmentación y clasificación, y puede guiar la adquisición de imágenes en el microscopio."
+      ],
+      "source": {
+        "name": "AICell Lab",
+        "url": "https://aicell.io/post/newsletter-2026-12-06/",
+        "note": "Artículo científico original: https://doi.org/10.1038/s41592-026-03358-6"
+      },
+      "tags": ["microscopía", "modelos fundacionales", "biología celular"]
+    },
+    {
+      "id": "gemini-4-precios-y-live",
+      "category": "llm-eeuu",
+      "date": "2026-12-02",
+      "title": "Google duplica el precio de Gemini 4 Carbon y Argon y lista dos modelos Live",
+      "summary": "Terminó la tarifa de introducción: ambos modelos pasan de 2 y 10 dólares a 4 y 20 dólares por millón de tokens. Al día siguiente aparecieron gemini-4-live y gemini-4-live-translate.",
+      "body": [
+        "Según el seguimiento de QCode, el 1 de diciembre Google puso fin al precio de introducción de Gemini 4 Carbon y Argon, que pasaron de 2 dólares por millón de tokens de entrada y 10 de salida a 4 y 20 dólares respectivamente. Gemini 4 Neon se mantiene en 3 y 15 dólares.",
+        "El 2 de diciembre Google listó como disponibles los modelos gemini-4-live y gemini-4-live-translate. El mismo seguimiento registra el 8 de diciembre el lanzamiento del modelo de imágenes Nano Banana 3."
+      ],
+      "source": {
+        "name": "QCode",
+        "url": "https://qcode.cc/en/ai-model-releases-december-2026",
+        "note": "Seguimiento de terceros; conviene confirmar precios en la página oficial de Google."
+      },
+      "tags": ["Google", "Gemini 4", "precios"]
+    },
+    {
+      "id": "cellgemma-celula-virtual",
+      "category": "medicina-genomica",
+      "date": "2026-12-01",
+      "title": "Google DeepMind publica CellGemma, un modelo abierto que predice cómo responden las células a un tratamiento",
+      "summary": "Entrenado con más de 564 millones de estados celulares, funciona en una sola GPU de estación de trabajo y se distribuye con licencia Apache 2.0.",
+      "body": [
+        "Google DeepMind presentó el 1 de diciembre CellGemma, un modelo abierto construido sobre Gemma 4 E4B que predice la respuesta de células humanas ante posibles tratamientos, según el boletín de AICell Lab.",
+        "El modelo fue entrenado con más de 564 millones de estados celulares, puede ejecutarse en una única GPU de estación de trabajo y se publica bajo licencia Apache 2.0.",
+        "DeepMind afirma que superó la referencia del promedio poblacional en las 32 evaluaciones de su banco de pruebas. El boletín advierte que el artículo que lo describe todavía no ha pasado por revisión de pares."
+      ],
+      "source": {
+        "name": "AICell Lab",
+        "url": "https://aicell.io/post/newsletter-2026-12-06/",
+        "note": "Anuncio oficial: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+      },
+      "tags": ["Google DeepMind", "CellGemma", "célula virtual"]
+    },
+    {
+      "id": "amazon-discovery-labs-laboratorios-roboticos",
+      "category": "ia-fisica",
+      "date": "2026-12-01",
+      "title": "Amazon destinará hasta 100 millones de dólares a laboratorios robóticos dirigidos por IA",
+      "summary": "Amazon Discovery Labs, anunciado en AWS re:Invent, usará laboratorios de Lila Sciences donde la IA propone experimentos y los robots los ejecutan, empezando por ciencia de materiales.",
+      "body": [
+        "Amazon anunció en AWS re:Invent la iniciativa Amazon Discovery Labs, con hasta 100 millones de dólares para laboratorios robóticos dirigidos por inteligencia artificial de la empresa Lila Sciences, según el boletín de AICell Lab.",
+        "El esquema funciona como un ciclo cerrado: la IA propone los experimentos, los robots los realizan y los resultados alimentan la siguiente decisión. Los primeros proyectos se centran en problemas de materiales."
+      ],
+      "source": {
+        "name": "AICell Lab",
+        "url": "https://aicell.io/post/newsletter-2026-12-06/",
+        "note": "Anuncio oficial: https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research"
+      },
+      "tags": ["Amazon", "laboratorios autónomos", "robótica"]
+    },
+    {
+      "id": "deepseek-deepinfer-ascend",
+      "category": "llm-china",
+      "date": "2026-12-01",
+      "title": "DeepSeek libera DeepInfer, un marco de inferencia para los chips Ascend de Huawei",
+      "summary": "No es un modelo nuevo sino software de código abierto para ejecutar modelos sobre hardware chino, en una semana marcada por lanzamientos de MiniMax y Alibaba.",
+      "body": [
+        "DeepSeek publicó el 1 de diciembre DeepInfer, un marco de inferencia de código abierto diseñado para los procesadores Ascend de Huawei, según un reporte difundido por KuCoin.",
+        "El lanzamiento abrió una semana especialmente activa para los laboratorios chinos, que continuó con el modelo M4 de MiniMax y con los pesos abiertos de Qwen4-35B-A3B de Alibaba."
+      ],
+      "source": {
+        "name": "KuCoin News",
+        "url": "https://www.kucoin.com/news/flash/chinese-ai-models-make-breakthrough-amid-rising-global-challenges",
+        "note": "Reporte de terceros; no enlaza el anuncio oficial de DeepSeek."
+      },
+      "tags": ["DeepSeek", "Huawei Ascend", "inferencia"]
+    },
+    {
+      "id": "anthropic-openai-pausas-entrenamiento",
+      "category": "llm-eeuu",
+      "date": "2026-11-30",
+      "title": "Anthropic aplaza a enero su próximo entrenamiento y OpenAI revela una pausa en septiembre",
+      "summary": "Dario Amodei anunció un retraso de al menos seis semanas en un nuevo ensayo; el mismo día, OpenAI contó que detuvo en septiembre el entrenamiento de sus modelos más capaces.",
+      "body": [
+        "En el ensayo «We Must Pace the Frontier, Part 2», publicado el 30 de noviembre, el director ejecutivo de Anthropic, Dario Amodei, comunicó que la próxima ronda de preentrenamiento de la compañía se retrasa al menos seis semanas, hasta enero, según el resumen semanal de Build Fast with AI.",
+        "Ese mismo día OpenAI publicó el ensayo «People must remain in control of the future», en el que reveló que en septiembre pausó el entrenamiento de sus modelos más capaces."
+      ],
+      "source": {
+        "name": "Build Fast with AI",
+        "url": "https://www.buildfastwithai.com/blogs/ai-weekly-recap-week-06-december-2026",
+        "note": "Resumen semanal de terceros; enlaza a los ensayos originales de Dario Amodei y de OpenAI."
+      },
+      "tags": ["Anthropic", "OpenAI", "seguridad de IA"]
+    },
+    {
+      "id": "zhipu-glm-5-4-transformer-en-bucle",
+      "category": "llm-china",
+      "date": "2026-11-23",
+      "title": "Z.ai presenta GLM-5.4, su primer modelo de transformer en bucle",
+      "summary": "Los pesos aún no son abiertos: la empresa dice que los publicará tras un refuerzo de seguridad. La API cuesta 1,40 dólares por millón de tokens de entrada y 4,40 de salida.",
+      "body": [
+        "Z.ai (Zhipu) presentó GLM-5.4, que según el blog de Simon Willison es su primer modelo con arquitectura de transformer en bucle. Los pesos todavía no están disponibles; la empresa afirma que planea liberarlos después del refuerzo de seguridad necesario.",
+        "Al momento del anuncio, Willison solo pudo acceder al modelo a través del plan de programación de Z.ai. El seguimiento de QCode indica que la documentación de la API se publicó el 2 de diciembre, con un precio de 1,40 dólares por millón de tokens de entrada, 4,40 de salida y un contexto de un millón de tokens."
+      ],
+      "source": {
+        "name": "Simon Willison’s Weblog",
+        "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
+        "note": "La nota enlaza al anuncio oficial de Z.ai."
+      },
+      "tags": ["Zhipu", "Z.ai", "GLM-5.4"]
+    }
+  ]
+}
