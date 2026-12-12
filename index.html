@@ -3,277 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Notybook - Noticias desde otro punto de vista</title>
+    <title>Notybook — Tecnología, inteligencia artificial y ciencia</title>
+    <meta name="description" content="Noticias verificables sobre modelos de lenguaje de Estados Unidos y China, IA física, medicina y genómica. Cada nota enlaza a su fuente original.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
-    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
 </head>
 <body>
-    <!-- Decorative Inca/Aztec pattern overlay -->
-    <div class="aztec-border-top"></div>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-    <!-- Header -->
-    <header class="header">
-        <div class="header-inner">
-            <div class="logo-area">
-                <img src="logo.svg" alt="Notybook Logo" class="logo-img">
-                <div class="logo-text">
-                    <h1 class="site-title">NOTYBOOK<span class="title-ia">IA</span></h1>
-                    <p class="site-subtitle">Noticias desde otro punto de vista</p>
-                </div>
-            </div>
-            <nav class="nav-links">
-                <a href="#noticias">Noticias</a>
-                <a href="#guerra">Conflictos</a>
-                <a href="#mercados">Mercados</a>
-                <a href="#" id="navAsistente">Asistente IA</a>
-            </nav>
-            <div class="header-date" id="headerDate"></div>
+    <div class="topbar">
+        <div class="wrap topbar-inner">
+            <span id="fechaHoy"></span>
+            <span id="actualizado"></span>
+        </div>
+    </div>
+
+    <header class="masthead">
+        <div class="wrap">
+            <a class="masthead-title" href="#/" id="siteName">Notybook</a>
+            <p class="masthead-tagline" id="siteTagline">Tecnología · Inteligencia Artificial · Ciencia</p>
         </div>
     </header>
 
-    <!-- Stock Ticker -->
-    <div class="ticker-bar">
-        <div class="ticker-track" id="tickerTrack">
-            <span class="ticker-loading">Cargando mercados...</span>
+    <nav class="nav" aria-label="Secciones">
+        <div class="wrap nav-inner">
+            <ul class="nav-list" id="navList"></ul>
+            <label class="search">
+                <span class="visually-hidden">Buscar noticias</span>
+                <input type="search" id="buscador" placeholder="Buscar…" autocomplete="off">
+            </label>
         </div>
-    </div>
+    </nav>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-pattern"></div>
-        <div class="hero-content">
-            <h2 class="hero-title">Informaci&oacute;n con <span class="highlight">conciencia</span></h2>
-            <p class="hero-desc">Noticias curadas con respeto por la vida, la dignidad humana y la verdad. Sin odio, sin morbo, sin manipulaci&oacute;n.</p>
-        </div>
-        <div class="inca-sun"></div>
-    </section>
+    <main class="wrap" id="contenido" tabindex="-1">
+        <p class="estado" id="estado">Cargando noticias…</p>
+        <div id="vista"></div>
+    </main>
 
-    <!-- Floating Chat Widget -->
-    <button class="chat-fab" id="chatFab" aria-label="Abrir asistente IA">
-        <span class="chat-fab-icon">&#9788;</span>
-        <span class="chat-fab-close">&times;</span>
-    </button>
-
-    <div class="chat-widget" id="chatWidget">
-        <div class="chat-widget-header">
-            <div class="chat-widget-title">
-                <span class="chat-widget-avatar">&#9788;</span>
-                <div>
-                    <strong>Notybook IA</strong>
-                    <small>Asistente de Noticias</small>
-                </div>
-            </div>
-            <button class="chat-widget-close" id="chatWidgetClose" aria-label="Cerrar chat">&times;</button>
-        </div>
-        <div class="chat-messages" id="chatMessages">
-            <div class="chat-msg bot-msg">
-                <div class="msg-avatar">&#9788;</div>
-                <div class="msg-bubble">&iexcl;Hola! Soy el asistente de <strong>Notybook</strong>. Preg&uacute;ntame lo que quieras saber: noticias de hoy, qu&eacute; est&aacute; pasando en cualquier lugar del mundo, tendencias en redes sociales, deportes, pol&iacute;tica, econom&iacute;a, tecnolog&iacute;a... Te informo con hechos, sin opiniones. &iquest;Qu&eacute; quieres saber?</div>
-            </div>
-        </div>
-        <form class="chat-input-area" id="chatForm">
-            <input type="text" id="chatInput" class="chat-input" placeholder="Escribe tu pregunta..." autocomplete="off">
-            <button type="submit" class="chat-send" id="chatSend">
-                <span>&#10148;</span>
-            </button>
-        </form>
-    </div>
-
-    <!-- Main News Section -->
-    <section class="section" id="noticias">
-        <div class="section-header">
-            <div class="glyph-decoration">&#9883;</div>
-            <h2 class="section-title">Noticias Principales</h2>
-            <div class="glyph-decoration">&#9883;</div>
-        </div>
-        <p class="ai-disclaimer">&#9432; Contenido generado por IA a partir de informaci&oacute;n p&uacute;blica. Verifica siempre en fuentes oficiales.</p>
-        <div class="news-grid" id="mainNewsGrid">
-            <!-- Political News -->
-            <article class="news-card card-politica" id="newsPolitica">
-                <div class="card-tag">Pol&iacute;tica</div>
-                <div class="card-image skeleton-img"></div>
-                <div class="card-body">
-                    <h3 class="card-title skeleton-text"></h3>
-                    <p class="card-summary skeleton-text"></p>
-                    <div class="card-meta">
-                        <span class="card-source"></span>
-                        <span class="card-date"></span>
-                    </div>
-                </div>
-            </article>
-            <!-- Economic News -->
-            <article class="news-card card-economia" id="newsEconomia">
-                <div class="card-tag">Econom&iacute;a</div>
-                <div class="card-image skeleton-img"></div>
-                <div class="card-body">
-                    <h3 class="card-title skeleton-text"></h3>
-                    <p class="card-summary skeleton-text"></p>
-                    <div class="card-meta">
-                        <span class="card-source"></span>
-                        <span class="card-date"></span>
-                    </div>
-                </div>
-            </article>
-            <!-- Tech/AI News -->
-            <article class="news-card card-tech" id="newsTech">
-                <div class="card-tag">Tecnolog&iacute;a &amp; IA</div>
-                <div class="card-image skeleton-img"></div>
-                <div class="card-body">
-                    <h3 class="card-title skeleton-text"></h3>
-                    <p class="card-summary skeleton-text"></p>
-                    <div class="card-meta">
-                        <span class="card-source"></span>
-                        <span class="card-date"></span>
-                    </div>
-                </div>
-            </article>
-            <!-- Sports News -->
-            <article class="news-card card-deportes" id="newsDeportes">
-                <div class="card-tag">Deportes</div>
-                <div class="card-image skeleton-img"></div>
-                <div class="card-body">
-                    <h3 class="card-title skeleton-text"></h3>
-                    <p class="card-summary skeleton-text"></p>
-                    <div class="card-meta">
-                        <span class="card-source"></span>
-                        <span class="card-date"></span>
-                    </div>
-                </div>
-            </article>
-        </div>
-    </section>
-
-    <!-- War/Conflict Section -->
-    <section class="section section-dark" id="guerra">
-        <div class="section-header">
-            <div class="glyph-decoration">&#9764;</div>
-            <h2 class="section-title">Conflicto en Medio Oriente</h2>
-            <div class="glyph-decoration">&#9764;</div>
-        </div>
-        <p class="section-disclaimer">Informamos con responsabilidad. No mostramos im&aacute;genes violentas ni contenido que promueva el odio.</p>
-        <p class="ai-disclaimer">&#9432; Contenido generado por IA a partir de informaci&oacute;n p&uacute;blica. Verifica siempre en fuentes oficiales.</p>
-        <div class="news-grid" id="warNewsGrid">
-            <article class="news-card card-war" id="war1">
-                <div class="card-tag tag-war">Conflicto</div>
-                <div class="card-image skeleton-img"></div>
-                <div class="card-body">
-                    <h3 class="card-title skeleton-text"></h3>
-                    <p class="card-summary skeleton-text"></p>
-                    <div class="card-meta">
-                        <span class="card-source"></span>
-                        <span class="card-date"></span>
-                    </div>
-                </div>
-            </article>
-            <article class="news-card card-war" id="war2">
-                <div class="card-tag tag-war">Conflicto</div>
-                <div class="card-image skeleton-img"></div>
-                <div class="card-body">
-                    <h3 class="card-title skeleton-text"></h3>
-                    <p class="card-summary skeleton-text"></p>
-                    <div class="card-meta">
-                        <span class="card-source"></span>
-                        <span class="card-date"></span>
-                    </div>
-                </div>
-            </article>
-            <article class="news-card card-war" id="war3">
-                <div class="card-tag tag-war">Conflicto</div>
-                <div class="card-image skeleton-img"></div>
-                <div class="card-body">
-                    <h3 class="card-title skeleton-text"></h3>
-                    <p class="card-summary skeleton-text"></p>
-                    <div class="card-meta">
-                        <span class="card-source"></span>
-                        <span class="card-date"></span>
-                    </div>
-                </div>
-            </article>
-        </div>
-    </section>
-
-    <!-- Markets Dashboard Section -->
-    <section class="section section-dashboard" id="mercados">
-        <div class="section-header">
-            <div class="glyph-decoration">&#9830;</div>
-            <h2 class="section-title">Mercados Financieros</h2>
-            <div class="glyph-decoration">&#9830;</div>
-        </div>
-        <p class="section-desc">Las 7 Magn&iacute;ficas, MercadoLibre, Petr&oacute;leo y Oro &mdash; Dashboard en tiempo real</p>
-
-        <div class="dashboard-layout">
-            <!-- Main Chart Area -->
-            <div class="dash-main-chart">
-                <div class="dash-chart-header">
-                    <div class="dash-chart-info">
-                        <h3 class="dash-chart-symbol" id="mainChartSymbol">NVDA</h3>
-                        <span class="dash-chart-name" id="mainChartName">NVIDIA</span>
-                    </div>
-                    <div class="dash-chart-price-area">
-                        <span class="dash-chart-price" id="mainChartPrice">$142.30</span>
-                        <span class="dash-chart-change up" id="mainChartChange">&#9650; +5.20 (+3.79%)</span>
-                    </div>
-                    <div class="dash-chart-periods">
-                        <button class="period-btn active" data-period="1D">1D</button>
-                        <button class="period-btn" data-period="1W">1S</button>
-                        <button class="period-btn" data-period="1M">1M</button>
-                        <button class="period-btn" data-period="3M">3M</button>
-                        <button class="period-btn" data-period="1Y">1A</button>
-                    </div>
-                </div>
-                <div class="dash-chart-canvas-wrapper">
-                    <canvas id="mainChart"></canvas>
-                </div>
-                <div class="dash-chart-footer">
-                    <span>Vol: <strong id="mainChartVol">124.5M</strong></span>
-                    <span>Apertura: <strong id="mainChartOpen">$138.10</strong></span>
-                    <span>M&aacute;x: <strong id="mainChartHigh">$143.80</strong></span>
-                    <span>M&iacute;n: <strong id="mainChartLow">$137.50</strong></span>
-                </div>
-            </div>
-
-            <!-- Side Panel: Mini Cards with Sparklines -->
-            <div class="dash-side-panel">
-                <div class="dash-side-scroll" id="dashSideCards">
-                    <!-- Filled by JS -->
-                </div>
-            </div>
-        </div>
-
-        <!-- Bottom Row: Comparison Bar Chart + Pie/Doughnut -->
-        <div class="dashboard-bottom">
-            <div class="dash-bottom-card">
-                <h4 class="dash-card-title">Rendimiento del D&iacute;a (%)</h4>
-                <div class="dash-bottom-canvas-wrapper">
-                    <canvas id="performanceChart"></canvas>
-                </div>
-            </div>
-            <div class="dash-bottom-card">
-                <h4 class="dash-card-title">Distribuci&oacute;n por Sector</h4>
-                <div class="dash-bottom-canvas-wrapper">
-                    <canvas id="sectorChart"></canvas>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
     <footer class="footer">
-        <div class="footer-inner">
-            <div class="footer-logo">
-                <img src="logo.svg" alt="Notybook" class="footer-logo-img">
-                <span>NOTYBOOK</span>
+        <div class="wrap footer-inner">
+            <div>
+                <span class="footer-brand">Notybook</span>
+                <p>Resúmenes en español de noticias de tecnología. Cada nota enlaza a la publicación original, que es la fuente de referencia.</p>
             </div>
-            <p class="footer-text">Noticias con dignidad. Sin odio, sin morbo, sin manipulaci&oacute;n.</p>
-            <div class="footer-pattern"></div>
-            <p class="footer-copy">&copy; 2026 Notybook. Todos los derechos reservados.</p>
-            <p class="footer-powered">Powered by <a href="https://www.umayuxlabs.com" target="_blank" rel="noopener noreferrer">UmayuxLabs</a></p>
+            <ul class="footer-links" id="footerLinks"></ul>
         </div>
     </footer>
 
-    <div class="aztec-border-bottom"></div>
-
-    <script src="app.js"></script>
+    <script src="app.js" defer></script>
 </body>
 </html>
