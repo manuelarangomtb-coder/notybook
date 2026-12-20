@@ -237,8 +237,12 @@
     function montarEstructura() {
         const s = datos.site;
         if (s.name) {
-            document.getElementById('siteName').textContent = s.name;
-            document.querySelector('.footer-brand').textContent = s.name;
+            // Si site.accent coincide con el final del nombre, esa parte va resaltada.
+            const acento = s.accent && s.name.endsWith(s.accent) ? s.accent : '';
+            const base = acento ? s.name.slice(0, -acento.length) : s.name;
+            for (const nodo of [document.getElementById('siteName'), document.querySelector('.footer-brand')]) {
+                nodo.replaceChildren(base, acento ? el('em', { text: acento }) : '');
+            }
         }
         if (s.tagline) document.getElementById('siteTagline').textContent = s.tagline;
         if (s.updated) document.getElementById('actualizado').textContent = 'Actualizado: ' + fecha(s.updated);
