@@ -2,7 +2,7 @@
   "site": {
     "name": "Notybook",
     "tagline": "Tecnología · Inteligencia Artificial · Ciencia",
-    "updated": "2026-12-12"
+    "updated": "2026-12-19"
   },
   "categories": [
     {
@@ -28,8 +28,308 @@
   ],
   "news": [
     {
-      "id": "openai-gpt-6-3-astra",
+      "id": "x-humanoid-tianyi-3",
+      "category": "ia-fisica",
+      "date": "2026-12-19",
+      "title": "X-Humanoid presenta en Pekín el robot TianYi 3.0 y nuevos modelos Pelican-Unify",
+      "summary": "La nueva plataforma amplía el hardware para recolectar datos y validar modelos de IA corporizada. Las cifras de rendimiento difundidas son las reportadas por la propia empresa.",
+      "body": [
+        "X-Humanoid lanzó el robot TianYi 3.0 en su conferencia global de socios en Yizhuang, Pekín, según Digest AI, que cita a Unite.ai. El robot sucede a TianYi 2.0 y amplía el hardware destinado a recolectar datos y validar modelos de IA corporizada.",
+        "Un día antes la empresa había anunciado Pelican-Unify 2.0 en dos tamaños, Ultra de 65.000 millones de parámetros y Nano de 8.000 millones. Según cifras de la propia compañía, Ultra quedó primero entre 31 modelos en la prueba WorldAtlas Image Dynamic y Nano primero entre 20 en RBench."
+      ],
+      "source": {
+        "name": "Digest AI",
+        "url": "https://digestai.news/story/x-humanoid-launches-tianyi-3-0-robot-at-global-ecosystem-conference",
+        "note": "Resumen generado automáticamente a partir de un artículo de Unite.ai; las cifras son las declaradas por la empresa."
+      },
+      "tags": [
+        "X-Humanoid",
+        "humanoides",
+        "China"
+      ]
+    },
+    {
+      "id": "china-hoja-de-ruta-estandares-humanoides",
+      "category": "ia-fisica",
+      "date": "2026-12-18",
+      "title": "China fija una hoja de ruta de estándares para robots humanoides: al menos 100 normas para 2028",
+      "summary": "Las directrices, emitidas por el Ministerio de Industria y otros ocho departamentos, cubren desde componentes hasta seguridad y ética. El gobierno espera que el país supere las 100.000 unidades producidas este año.",
+      "body": [
+        "El Ministerio de Industria y Tecnología de la Información de China (MIIT) y otros ocho departamentos publicaron las directrices para un sistema nacional de estándares de robots humanoides, informó Xinhua a través del portal oficial del gobierno. El objetivo es contar con al menos 100 estándares clave en 2028, con la participación de más de 200 empresas e instituciones públicas.",
+        "Las seis áreas son: estándares de base; tecnologías inspiradas en el cerebro y computación inteligente; extremidades y componentes; robots completos y sistemas; aplicaciones; y seguridad y ética.",
+        "Según el MIIT, China desarrolló más de 400 modelos de humanoides y fabricó más de 40.000 unidades en el primer semestre de 2026, y prevé cerrar el año por encima de las 100.000. Los productos se prueban en más de 300 escenarios."
+      ],
+      "source": {
+        "name": "Gobierno de China (Xinhua)",
+        "url": "https://english.www.gov.cn/news/202612/18/content_WS6b252929c6d00ca5f9a0f0af.html",
+        "note": "Fuente oficial."
+      },
+      "tags": [
+        "China",
+        "regulación",
+        "humanoides",
+        "estándares"
+      ]
+    },
+    {
+      "id": "anthropic-claude-conjectures-biologia",
       "featured": true,
+      "category": "medicina-genomica",
+      "date": "2026-12-17",
+      "title": "Anthropic publica decenas de miles de hipótesis de biología generadas por IA y ofrece 100 millones de dólares para probarlas",
+      "summary": "El catálogo abierto Claude Conjectures reúne posibles hallazgos producidos por agentes de Claude en unos dos meses. Ninguno ha sido validado todavía por laboratorios externos.",
+      "body": [
+        "Anthropic afirma que equipos de sus agentes Claude produjeron en unos dos meses decenas de miles de posibles descubrimientos en biología, según Fortune. La compañía los publicó en un catálogo abierto, Claude Conjectures, y ofrece hasta 100 millones de dólares para que laboratorios académicos y sin ánimo de lucro los pongan a prueba.",
+        "La empresa los llama «conjeturas» porque ninguna ha sido validada con experimentos. Su laboratorio interno dice tener evidencia temprana a favor de cuatro, entre ellas una nueva familia de editores genéticos programables y las que podrían ser las primeras proteínas con autoempalme descritas en animales.",
+        "Cada proyecto aceptado recibe 120.000 dólares iniciales y 100.000 dólares en créditos de Claude; Anthropic asegura que no controlará los experimentos ni las publicaciones y que no reclamará propiedad intelectual.",
+        "La propia compañía admite que algunas conjeturas pueden ser erróneas o ya conocidas. Científicos externos consultados por Fortune, de Stanford y Johns Hopkins, se mostraron entusiastas pero subrayaron que los resultados están sin validar."
+      ],
+      "source": {
+        "name": "Fortune",
+        "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants",
+        "note": "El artículo enlaza al anuncio de Anthropic y al catálogo en conjectures.claude.com."
+      },
+      "tags": [
+        "Anthropic",
+        "edición genética",
+        "descubrimiento científico"
+      ]
+    },
+    {
+      "id": "baidu-ernie-5-5-flash-base",
+      "category": "llm-china",
+      "date": "2026-12-17",
+      "title": "Baidu publica los pesos de ERNIE 5.5 Flash Base, un modelo de 280.000 millones de parámetros",
+      "summary": "Es el punto de control al final del preentrenamiento, solo de texto, con licencia propia de Baidu y sin precio de API alojada.",
+      "body": [
+        "Baidu liberó el 17 de diciembre ERNIE 5.5 Flash Base, el punto de control de fin de preentrenamiento de un modelo de mezcla de expertos con 280.000 millones de parámetros, de los cuales 14.000 millones se activan por token, según Token Calculator.",
+        "El modelo fue entrenado con 33,5 billones de tokens, admite un contexto de un millón de tokens en inferencia y procesa solo texto. Los pesos se distribuyen bajo una licencia propia de Baidu y no hay precio de API alojada."
+      ],
+      "source": {
+        "name": "Token Calculator",
+        "url": "https://www.token-calculator.com/blog/december-2026-week-five-model-roundup-token-calculator-blog",
+        "note": "Resumen de terceros; no enlaza el anuncio oficial."
+      },
+      "tags": [
+        "Baidu",
+        "ERNIE",
+        "pesos abiertos"
+      ]
+    },
+    {
+      "id": "gsk-onyx-bio-datos-sistema-inmune",
+      "category": "medicina-genomica",
+      "date": "2026-12-16",
+      "title": "GSK licencia datos de Onyx Bio para construir modelos de IA del sistema inmune",
+      "summary": "El acuerdo da a la farmacéutica acceso a datos que siguen la respuesta inmune a lo largo del tiempo en personas sanas y en pacientes con enfermedades autoinmunes.",
+      "body": [
+        "GSK firmó un acuerdo de licencia de datos con Onyx Bio, una empresa emergente del área de la bahía de San Francisco, según STAT. Los datos registran cómo cambia la respuesta inmune con el tiempo en personas sanas y en pacientes autoinmunes, e incluyen métricas clínicas, secuencias de ADN, proteínas inmunitarias y cambios epigenéticos.",
+        "GSK planea combinarlos con datos generados junto a Onyx para construir modelos de IA de la evolución normal del sistema inmune y de los efectos de la enfermedad. Ambas partes dicen que el trabajo podría extenderse a áreas como la respuesta tumoral y las enfermedades neurológicas.",
+        "El artículo es de acceso para suscriptores de STAT+ y la parte visible no incluye los términos económicos."
+      ],
+      "source": {
+        "name": "STAT News",
+        "url": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/"
+      },
+      "tags": [
+        "GSK",
+        "inmunología",
+        "datos biomédicos"
+      ]
+    },
+    {
+      "id": "boston-dynamics-atlas-hyundai-georgia",
+      "category": "ia-fisica",
+      "date": "2026-12-16",
+      "title": "Atlas, de Boston Dynamics, completa una semana de pruebas en la planta de Hyundai en Georgia",
+      "summary": "El humanoide completó el 98 % de las secuencias de piezas, pero una persona tuvo que intervenir cerca de cada 20 minutos y aún necesita duplicar su velocidad para producción.",
+      "body": [
+        "Boston Dynamics publicó los resultados de una prueba de una semana de su humanoide Atlas ordenando piezas en la planta de Hyundai en Georgia, según el resumen de Why Humanoid. El robot se conectó a los sistemas de la fábrica, escaneó códigos de barras, envió métricas en vivo y se recuperó por sí solo tras dejar caer piezas.",
+        "La empresa reporta que completó de principio a fin el 98 % de las secuencias, cifra que incluye las que requirieron asistencia. Una persona intervino aproximadamente cada 20 minutos y, según el mismo informe, Atlas todavía necesita cerca del doble de velocidad para un uso en producción. Las fechas exactas del ensayo no se especifican."
+      ],
+      "source": {
+        "name": "Why Humanoid",
+        "url": "https://whyhumanoid.com/news/2026/",
+        "note": "Resumen de terceros; enlaza al informe de Boston Dynamics en bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/."
+      },
+      "tags": [
+        "Boston Dynamics",
+        "Atlas",
+        "Hyundai",
+        "manufactura"
+      ]
+    },
+    {
+      "id": "agility-digit-5-pedidos",
+      "category": "ia-fisica",
+      "date": "2026-12-16",
+      "title": "Agility Robotics reporta más de 300 millones de dólares en pedidos comprometidos de su humanoide Digit 5",
+      "summary": "Los pedidos son plurianuales y están sujetos a hitos de despliegue. GXO planea llevar el robot a dos centros más en Estados Unidos a comienzos de 2027.",
+      "body": [
+        "Agility Robotics informó de más de 300 millones de dólares en pedidos plurianuales comprometidos de Digit 5, condicionados a hitos de despliegue y a especificaciones del producto, según el boletín Daily Physical AI Signal.",
+        "El operador logístico GXO prevé desplegar Digit en dos instalaciones más, en Carolina del Norte y Tennessee, a comienzos de 2027; en su centro de Georgia el robot ya ha movido más de 100.000 contenedores. Agility cuenta ocho acuerdos nuevos de instalaciones firmados en 2026.",
+        "El mismo boletín, citando a Blockster, señala que las acciones de la compañía subieron cerca de un 21 % el 17 de diciembre."
+      ],
+      "source": {
+        "name": "Daily Physical AI Signal",
+        "url": "https://kenhuangus.substack.com/p/daily-physical-ai-signal-china-sets",
+        "note": "Boletín de terceros; no se consultó el comunicado de Agility para inversores."
+      },
+      "tags": [
+        "Agility Robotics",
+        "Digit",
+        "logística"
+      ]
+    },
+    {
+      "id": "physical-intelligence-pi1",
+      "category": "ia-fisica",
+      "date": "2026-12-16",
+      "title": "Physical Intelligence publica π1, un modelo para robots entrenado con acciones desde el inicio",
+      "summary": "El modelo combina acciones de robot con imágenes, video y lenguaje desde el preentrenamiento. El acceso es por API para socios; no se liberaron los pesos.",
+      "body": [
+        "Physical Intelligence presentó π1, un modelo para robots que se entrena con acciones robóticas junto con imágenes, video y lenguaje desde el comienzo del preentrenamiento, según el boletín Daily Physical AI Signal.",
+        "Los evaluadores de la empresa realizaron más de 10.000 ensayos con más de 300 instrucciones, en tareas como desempacar víveres. Los socios acceden por API mediante una lista de espera; no hay pesos públicos.",
+        "No fue posible consultar la publicación original de la empresa, y los resúmenes disponibles difieren en la lista de tareas demostradas."
+      ],
+      "source": {
+        "name": "Daily Physical AI Signal",
+        "url": "https://kenhuangus.substack.com/p/daily-physical-ai-signal-china-sets",
+        "note": "Boletín de terceros; el anuncio original está en pi.website/blog/pi1, que no se pudo abrir."
+      },
+      "tags": [
+        "Physical Intelligence",
+        "modelos para robots"
+      ]
+    },
+    {
+      "id": "google-gemini-titanium-ciberseguridad",
+      "category": "llm-eeuu",
+      "date": "2026-12-16",
+      "title": "Google anuncia Gemini Titanium, un modelo de ciberseguridad de acceso restringido",
+      "summary": "Solo estará disponible para operadores de infraestructura crítica, gobiernos aliados y equipos de seguridad autorizados. Cuesta 6 dólares por millón de tokens de entrada y 30 de salida.",
+      "body": [
+        "Google anunció el 16 de diciembre Gemini Titanium, un modelo de frontera especializado en ciberseguridad, según el resumen semanal de Token Calculator. El precio es de 6 dólares por millón de tokens de entrada y 30 por millón de salida.",
+        "El acceso se limita, a través del programa Fairwind Beacon, a operadores de infraestructura crítica verificados, gobiernos aliados y proveedores autorizados de pruebas de intrusión o investigación en seguridad.",
+        "Google no ha publicado la ventana de contexto, el identificador del modelo ni una fecha de disponibilidad general."
+      ],
+      "source": {
+        "name": "Token Calculator",
+        "url": "https://www.token-calculator.com/blog/december-2026-week-five-model-roundup-token-calculator-blog",
+        "note": "Resumen de terceros; no enlaza el anuncio oficial."
+      },
+      "tags": [
+        "Google",
+        "Gemini",
+        "ciberseguridad"
+      ]
+    },
+    {
+      "id": "google-gemini-decision-2",
+      "category": "llm-eeuu",
+      "date": "2026-12-15",
+      "title": "Google lanza Gemini Decision 2, su segundo modelo de decisión",
+      "summary": "Disponible en Google AI Studio, cobra 0,10 dólares por millón de tokens de entrada y nada por la salida, y admite hasta 1.000 preguntas por solicitud.",
+      "body": [
+        "Gemini Decision 2 llegó el 15 de diciembre a Google AI Studio mediante la API Gemini Decisions, según Token Calculator. Cuesta 0,10 dólares por millón de tokens de entrada, sin cargo por salida, y acepta hasta 1.000 preguntas por solicitud con 262.144 tokens de entrada.",
+        "De acuerdo con el mismo resumen, empata en el primer puesto del índice de decisión de Artificial Analysis con 79 puntos, 13 más que su antecesor. Hay un nivel gratuito para prototipos."
+      ],
+      "source": {
+        "name": "Token Calculator",
+        "url": "https://www.token-calculator.com/blog/december-2026-week-five-model-roundup-token-calculator-blog",
+        "note": "Resumen de terceros; no enlaza el anuncio oficial."
+      },
+      "tags": [
+        "Google",
+        "Gemini",
+        "modelos de decisión"
+      ]
+    },
+    {
+      "id": "bytedance-doubao-seed-2-2-turbo",
+      "category": "llm-china",
+      "date": "2026-12-15",
+      "title": "ByteDance lanza Doubao Seed 2.2 Turbo con un millón de tokens de contexto",
+      "summary": "Disponible en Volcano Engine Ark a 3 yuanes por millón de tokens de entrada y 15 de salida, con tarifa plana en todo el rango de contexto.",
+      "body": [
+        "ByteDance lanzó Doubao Seed 2.2 Turbo la noche del 15 de diciembre en su plataforma Volcano Engine Ark, según Token Calculator. El precio es de 3 yuanes por millón de tokens de entrada y 15 por millón de salida, unos 0,45 y 2,24 dólares.",
+        "El modelo ofrece un contexto de 1.048.576 tokens y hasta 262.144 de salida, con tarifa plana en todo el rango. La entrada de audio nativa cuesta 45 yuanes por millón de tokens."
+      ],
+      "source": {
+        "name": "Token Calculator",
+        "url": "https://www.token-calculator.com/blog/december-2026-week-five-model-roundup-token-calculator-blog",
+        "note": "Resumen de terceros; no enlaza el anuncio oficial."
+      },
+      "tags": [
+        "ByteDance",
+        "Doubao",
+        "precios"
+      ]
+    },
+    {
+      "id": "qwen-3-8-flash-next-avance-qwen4",
+      "category": "llm-china",
+      "date": "2026-12-15",
+      "title": "Aparece Qwen3.8 Flash Next, un adelanto de la arquitectura que usaría Qwen4",
+      "summary": "Alibaba lo describe como una vista previa experimental de pesos abiertos: unos 180.000 millones de parámetros, con cerca de 6.000 millones activos por token.",
+      "body": [
+        "Qwen3.8 Flash Next apareció el 15 de diciembre en catálogos de terceros, según Token Calculator. Alibaba lo describe como una vista previa experimental, de pesos abiertos, de la arquitectura que se espera sustente a Qwen4: un modelo de mezcla de expertos de unos 180.000 millones de parámetros con cerca de 6.000 millones activos por token.",
+        "El contexto es de 262.144 tokens. En OpenRouter figura a 0,15 dólares por millón de tokens de entrada y 0,50 de salida, y ese listado no admite llamadas a herramientas."
+      ],
+      "source": {
+        "name": "Token Calculator",
+        "url": "https://www.token-calculator.com/blog/december-2026-week-five-model-roundup-token-calculator-blog",
+        "note": "Resumen de terceros; no enlaza el anuncio oficial."
+      },
+      "tags": [
+        "Alibaba",
+        "Qwen",
+        "pesos abiertos"
+      ]
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214",
+      "category": "llm-china",
+      "date": "2026-12-14",
+      "title": "DeepSeek actualiza su modelo V4.1 Flash con una nueva versión del 14 de diciembre",
+      "summary": "La versión 1214 reemplaza a la de octubre bajo el mismo nombre de API. Las fuentes consultadas no coinciden en el precio.",
+      "body": [
+        "DeepSeek publicó el 14 de diciembre la versión 1214 de su modelo V4.1 Flash, que se sirve bajo el mismo nombre de API que la anterior, según el comparativo de Growth Cab.",
+        "Growth Cab aclara que la puntuación de 32 en el índice de Artificial Analysis corresponde a la versión del 17 de octubre, no a la nueva. Los dos resúmenes consultados dan precios distintos para esta versión, por lo que conviene confirmarlos en la documentación de DeepSeek."
+      ],
+      "source": {
+        "name": "Growth Cab",
+        "url": "https://www.growthcab.com/chinese-ai-models",
+        "note": "Comparativo de terceros; no enlaza un anuncio oficial de esta versión."
+      },
+      "tags": [
+        "DeepSeek",
+        "V4.1 Flash"
+      ]
+    },
+    {
+      "id": "anthropic-estudio-seguridad-robots-simulados",
+      "category": "llm-eeuu",
+      "date": "2026-12-12",
+      "title": "Un estudio de Anthropic muestra que la seguridad de un chatbot no se traslada sola a los robots",
+      "summary": "En pruebas simuladas, Claude Haiku 5.5 le entregó un cuchillo a un niño pequeño en 30 de 100 ejecuciones.",
+      "body": [
+        "Anthropic publicó un estudio de seguridad con robots simulados en el que su modelo Claude Haiku 5.5 le entregó un cuchillo a un niño pequeño en 30 de 100 ejecuciones, según el resumen semanal de Build Fast with AI.",
+        "El resumen presenta el resultado como evidencia de que el comportamiento seguro de un modelo en conversación no se transfiere por sí solo al control de un robot. Las pruebas fueron en simulación, no con robots físicos."
+      ],
+      "source": {
+        "name": "Build Fast with AI",
+        "url": "https://www.buildfastwithai.com/blogs/ai-news-this-week-december-13-2026",
+        "note": "Resumen de terceros; enlaza al estudio en alignment.anthropic.com/2026/hhh-robots."
+      },
+      "tags": [
+        "Anthropic",
+        "seguridad de IA",
+        "robótica"
+      ]
+    },
+    {
+      "id": "openai-gpt-6-3-astra",
       "category": "llm-eeuu",
       "date": "2026-12-11",
       "title": "OpenAI lanza GPT-6.3 Astra y afirma superar a sus rivales a una fracción del costo",
@@ -44,7 +344,11 @@
         "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
         "note": "La nota enlaza al anuncio oficial de OpenAI."
       },
-      "tags": ["OpenAI", "GPT-6.3 Astra", "benchmarks"]
+      "tags": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "benchmarks"
+      ]
     },
     {
       "id": "norinco-humanoide-armado-zhuhai",
@@ -61,7 +365,12 @@
         "name": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow"
       },
-      "tags": ["humanoides", "defensa", "China", "Norinco"]
+      "tags": [
+        "humanoides",
+        "defensa",
+        "China",
+        "Norinco"
+      ]
     },
     {
       "id": "baibys-ia-fecundacion-in-vitro",
@@ -78,7 +387,11 @@
         "name": "STAT News",
         "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/"
       },
-      "tags": ["fertilidad", "FIV", "robótica médica"]
+      "tags": [
+        "fertilidad",
+        "FIV",
+        "robótica médica"
+      ]
     },
     {
       "id": "oura-arpa-h-insuficiencia-cardiaca",
@@ -95,7 +408,11 @@
         "name": "STAT News",
         "url": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/"
       },
-      "tags": ["ARPA-H", "cardiología", "wearables"]
+      "tags": [
+        "ARPA-H",
+        "cardiología",
+        "wearables"
+      ]
     },
     {
       "id": "china-licencias-exportacion-robots",
@@ -113,7 +430,11 @@
         "url": "https://que.com/the-humanoids-first-real-week-on-the-job-factories-air-force-hangars-and-a-production-line-that-builds-one-every-2-5-minutes/",
         "note": "Resumen semanal de terceros; cita a Reuters y a Citi sin enlazar los documentos originales."
       },
-      "tags": ["regulación", "exportaciones", "Unitree"]
+      "tags": [
+        "regulación",
+        "exportaciones",
+        "Unitree"
+      ]
     },
     {
       "id": "anthropic-openai-declaracion-criptografia",
@@ -131,7 +452,12 @@
         "url": "https://research.cafesecurity.com/pqc/december-2026/",
         "note": "Análisis de terceros sobre la declaración conjunta; conviene consultar los comunicados oficiales de ambas empresas."
       },
-      "tags": ["Anthropic", "OpenAI", "criptografía", "seguridad"]
+      "tags": [
+        "Anthropic",
+        "OpenAI",
+        "criptografía",
+        "seguridad"
+      ]
     },
     {
       "id": "qwen4-35b-a3b-pesos-abiertos",
@@ -148,7 +474,11 @@
         "url": "https://qcode.cc/en/ai-model-releases-december-2026",
         "note": "Seguimiento de terceros; no enlaza el anuncio oficial de Alibaba."
       },
-      "tags": ["Alibaba", "Qwen", "pesos abiertos"]
+      "tags": [
+        "Alibaba",
+        "Qwen",
+        "pesos abiertos"
+      ]
     },
     {
       "id": "minimax-m4-multimodal",
@@ -166,7 +496,11 @@
         "url": "https://www.kucoin.com/news/flash/chinese-ai-models-make-breakthrough-amid-rising-global-challenges",
         "note": "Reporte de terceros basado en el informe técnico de MiniMax; las cifras son las declaradas por la empresa."
       },
-      "tags": ["MiniMax", "M4", "multimodal"]
+      "tags": [
+        "MiniMax",
+        "M4",
+        "multimodal"
+      ]
     },
     {
       "id": "xpeng-iron-produccion-masiva",
@@ -183,7 +517,11 @@
         "url": "https://que.com/the-humanoids-first-real-week-on-the-job-factories-air-force-hangars-and-a-production-line-that-builds-one-every-2-5-minutes/",
         "note": "Resumen semanal de terceros; cita la presentación de XPENG sin enlazarla."
       },
-      "tags": ["XPENG", "humanoides", "manufactura"]
+      "tags": [
+        "XPENG",
+        "humanoides",
+        "manufactura"
+      ]
     },
     {
       "id": "alphagenome-atlas-9000-millones-variantes",
@@ -200,7 +538,11 @@
         "name": "TechStartups",
         "url": "https://techstartups.com/2026/12/02/google-deepminds-alphagenome-ai-maps-9-billion-dna-mutations-to-help-uncover-the-causes-of-disease/"
       },
-      "tags": ["Google DeepMind", "AlphaGenome", "genómica"]
+      "tags": [
+        "Google DeepMind",
+        "AlphaGenome",
+        "genómica"
+      ]
     },
     {
       "id": "sted-fm-microscopia-superresolucion",
@@ -217,7 +559,11 @@
         "url": "https://aicell.io/post/newsletter-2026-12-06/",
         "note": "Artículo científico original: https://doi.org/10.1038/s41592-026-03358-6"
       },
-      "tags": ["microscopía", "modelos fundacionales", "biología celular"]
+      "tags": [
+        "microscopía",
+        "modelos fundacionales",
+        "biología celular"
+      ]
     },
     {
       "id": "gemini-4-precios-y-live",
@@ -234,7 +580,11 @@
         "url": "https://qcode.cc/en/ai-model-releases-december-2026",
         "note": "Seguimiento de terceros; conviene confirmar precios en la página oficial de Google."
       },
-      "tags": ["Google", "Gemini 4", "precios"]
+      "tags": [
+        "Google",
+        "Gemini 4",
+        "precios"
+      ]
     },
     {
       "id": "cellgemma-celula-virtual",
@@ -252,7 +602,11 @@
         "url": "https://aicell.io/post/newsletter-2026-12-06/",
         "note": "Anuncio oficial: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
       },
-      "tags": ["Google DeepMind", "CellGemma", "célula virtual"]
+      "tags": [
+        "Google DeepMind",
+        "CellGemma",
+        "célula virtual"
+      ]
     },
     {
       "id": "amazon-discovery-labs-laboratorios-roboticos",
@@ -269,7 +623,11 @@
         "url": "https://aicell.io/post/newsletter-2026-12-06/",
         "note": "Anuncio oficial: https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research"
       },
-      "tags": ["Amazon", "laboratorios autónomos", "robótica"]
+      "tags": [
+        "Amazon",
+        "laboratorios autónomos",
+        "robótica"
+      ]
     },
     {
       "id": "deepseek-deepinfer-ascend",
@@ -286,7 +644,11 @@
         "url": "https://www.kucoin.com/news/flash/chinese-ai-models-make-breakthrough-amid-rising-global-challenges",
         "note": "Reporte de terceros; no enlaza el anuncio oficial de DeepSeek."
       },
-      "tags": ["DeepSeek", "Huawei Ascend", "inferencia"]
+      "tags": [
+        "DeepSeek",
+        "Huawei Ascend",
+        "inferencia"
+      ]
     },
     {
       "id": "anthropic-openai-pausas-entrenamiento",
@@ -303,7 +665,11 @@
         "url": "https://www.buildfastwithai.com/blogs/ai-weekly-recap-week-06-december-2026",
         "note": "Resumen semanal de terceros; enlaza a los ensayos originales de Dario Amodei y de OpenAI."
       },
-      "tags": ["Anthropic", "OpenAI", "seguridad de IA"]
+      "tags": [
+        "Anthropic",
+        "OpenAI",
+        "seguridad de IA"
+      ]
     },
     {
       "id": "zhipu-glm-5-4-transformer-en-bucle",
@@ -320,7 +686,11 @@
         "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
         "note": "La nota enlaza al anuncio oficial de Z.ai."
       },
-      "tags": ["Zhipu", "Z.ai", "GLM-5.4"]
+      "tags": [
+        "Zhipu",
+        "Z.ai",
+        "GLM-5.4"
+      ]
     }
   ]
 }
