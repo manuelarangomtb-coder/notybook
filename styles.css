@@ -78,11 +78,6 @@ a:focus-visible, button:focus-visible, input:focus-visible {
     text-decoration: none;
     letter-spacing: -0.035em;
 }
-.masthead-title em, .footer-brand em {
-    font-style: italic;
-    color: var(--acento);
-    padding-right: 0.04em;
-}
 
 .masthead-tagline {
     margin: 12px 0 0;
