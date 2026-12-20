@@ -71,11 +71,17 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 
 .masthead-title {
     display: inline-block;
-    font-family: var(--gotica);
-    font-size: clamp(54px, 10vw, 104px);
+    font-family: var(--titular);
+    font-weight: 900;
+    font-size: clamp(52px, 9.5vw, 100px);
     line-height: 1;
     text-decoration: none;
-    letter-spacing: 0.01em;
+    letter-spacing: -0.035em;
+}
+.masthead-title em, .footer-brand em {
+    font-style: italic;
+    color: var(--acento);
+    padding-right: 0.04em;
 }
 
 .masthead-tagline {
@@ -281,12 +287,19 @@ a.etiqueta:hover { text-decoration: underline; }
 
 .footer { border-top: 3px double var(--tinta); background: var(--papel-2); padding: 36px 0 44px; }
 .footer-inner { display: flex; justify-content: space-between; gap: 40px; flex-wrap: wrap; }
-.footer-brand { font-family: var(--gotica); font-size: 34px; line-height: 1; }
+.footer-brand { font-family: var(--titular); font-weight: 900; font-size: 32px; line-height: 1; letter-spacing: -0.03em; }
 .footer p { margin: 10px 0 0; max-width: 46ch; font-size: 15px; color: var(--tinta-2); }
 .footer-links { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 36px; font-family: var(--ui); font-size: 14px; }
 .footer-links li { margin-bottom: 8px; }
 .footer-links a { text-decoration: none; color: var(--tinta-2); }
 .footer-links a:hover { color: var(--acento); }
+.footer-credit {
+    margin-top: 28px; padding-top: 18px;
+    border-top: 1px solid var(--linea);
+    font-family: var(--ui); font-size: 13px; letter-spacing: 0.04em; color: var(--tinta-2);
+}
+.footer-credit a { color: var(--tinta); font-weight: 600; text-underline-offset: 3px; }
+.footer-credit a:hover { color: var(--acento); }
 
 /* ---------- Adaptación ---------- */
 

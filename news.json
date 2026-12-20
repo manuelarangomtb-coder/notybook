@@ -1,6 +1,7 @@
 {
   "site": {
     "name": "Notybook",
+    "accent": "book",
     "tagline": "Tecnología · Inteligencia Artificial · Ciencia",
     "updated": "2026-12-19"
   },
