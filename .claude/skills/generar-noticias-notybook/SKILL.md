@@ -27,6 +27,14 @@ Lanza las búsquedas web en paralelo, al menos una por categoría, incluyendo el
 | `llm-china` | Alibaba Qwen, DeepSeek, Moonshot Kimi, Zhipu/Z.ai, MiniMax, Baidu, Tencent, ByteDance: modelos, pesos abiertos, chips e infraestructura local. |
 | `ia-fisica` | Robots humanoides, modelos para robótica, fábricas y laboratorios autónomos, regulación de robots. |
 | `medicina-genomica` | IA aplicada a diagnóstico, descubrimiento de fármacos, biología celular, genómica, edición genética y regulación sanitaria de IA. |
+| `convocatorias` | Concursos de Kaggle con inscripción abierta y fondos, becas, hackatones y retos de tecnología e IA en países de América Latina (ANID, Corfo, CNPq, FINEP, FAPESP, MinCiencias, SECIHTI, entre otros). |
+
+Reglas propias de `convocatorias`:
+
+- Solo se publican las que sigan abiertas hoy. Confirma la fecha de cierre en la página; si ya pasó, descártala.
+- El titular lleva el país u organizador y la fecha de cierre. `date` es la fecha de apertura o de publicación; si no se conoce, la fecha en que se verificó.
+- En cada ejecución, elimina de `news.json` las convocatorias cuya fecha de cierre ya pasó.
+- Las páginas de Kaggle cargan por JavaScript y no se pueden abrir directamente. Usa búsquedas restringidas a `kaggle.com` y decláralo en `source.note`.
 
 Si una búsqueda devuelve poco o material viejo, repítela en modo extendido o con otros términos. Fuentes que han dado buen resultado: el blog de Simon Willison (etiqueta `llm-release`), STAT News, Al Jazeera, TechStartups, el boletín de AICell Lab, y los blogs oficiales de los laboratorios.
 
