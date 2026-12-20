@@ -2,7 +2,7 @@
   "site": {
     "name": "Notybook",
     "tagline": "Tecnología · Inteligencia Artificial · Ciencia",
-    "updated": "2026-12-19"
+    "updated": "2026-12-20"
   },
   "categories": [
     {
@@ -24,9 +24,37 @@
       "id": "medicina-genomica",
       "label": "Medicina y genómica",
       "description": "Inteligencia artificial aplicada a la salud, la biología y el estudio del genoma."
+    },
+    {
+      "id": "convocatorias",
+      "label": "Convocatorias",
+      "description": "Concursos, fondos, becas y retos vigentes en Kaggle y en América Latina, con su fecha de cierre y el enlace para postular."
     }
   ],
   "news": [
+    {
+      "id": "el-salvador-sky-ai-hackathon",
+      "category": "convocatorias",
+      "date": "2026-12-20",
+      "title": "El Salvador: hackatón de 24 horas sobre IA y aviación, el 23 y 24 de enero",
+      "summary": "El SKY.AI Hackathon recibe equipos de hasta cuatro personas para resolver retos reales de aviación. La página no publica fecha límite de inscripción ni montos de los premios.",
+      "body": [
+        "KEY Institute organiza en San Salvador el SKY.AI Summit, un encuentro sobre aviación e inteligencia artificial, y un hackatón de 24 horas con retos reales del sector. El hackatón va del 23 de enero de 2027 a las 9:00 al 24 de enero a las 16:00, con presentaciones finales y premiación el segundo día.",
+        "Pueden aplicar desarrolladores, diseñadores, profesionales de la aviación y emprendedores, en equipos de hasta cuatro personas. La página no indica restricción por país.",
+        "Al 20 de diciembre de 2026 el sitio tenía activo el botón para aplicar, pero no publica fecha de cierre de inscripciones ni el monto de los premios."
+      ],
+      "source": {
+        "name": "SKY.AI Summit",
+        "url": "https://skyaisummit.com/es",
+        "note": "Sitio oficial del evento, consultado el 20 de diciembre de 2026."
+      },
+      "tags": [
+        "El Salvador",
+        "hackatón",
+        "aviación",
+        "23-24 ene 2027"
+      ]
+    },
     {
       "id": "x-humanoid-tianyi-3",
       "category": "ia-fisica",
@@ -69,6 +97,29 @@
         "regulación",
         "humanoides",
         "estándares"
+      ]
+    },
+    {
+      "id": "kaggle-novartis-progresion-cancer-mama",
+      "category": "convocatorias",
+      "date": "2026-12-17",
+      "title": "Kaggle y Novartis: 50.000 dólares por predecir la progresión del cáncer de mama — inscripción hasta el 11 de marzo",
+      "summary": "Competencia de código, abierta desde el 17 de diciembre, con siete premios y un primer lugar de 12.000 dólares. La entrega final cierra el 18 de marzo de 2027.",
+      "body": [
+        "Novartis abrió en Kaggle el concurso «Breast Cancer Progression Prediction» el 17 de diciembre de 2026. Es una competencia de código: las soluciones se entregan mediante notebooks de Kaggle.",
+        "La bolsa es de 50.000 dólares repartidos en siete premios, con 12.000 para el primer lugar. El concurso otorga puntos y medallas de Kaggle.",
+        "La fecha límite para inscribirse y para fusionar equipos es el 11 de marzo de 2027; la entrega final cierra el 18 de marzo de 2027, en ambos casos a las 23:59 UTC."
+      ],
+      "source": {
+        "name": "Kaggle",
+        "url": "https://www.kaggle.com/competitions/novartis-breastcancer",
+        "note": "Página oficial del concurso. No se pudo abrir directamente (carga por JavaScript); los datos provienen de su contenido indexado, así que conviene confirmar fechas y premios allí antes de participar."
+      },
+      "tags": [
+        "Kaggle",
+        "oncología",
+        "Novartis",
+        "cierra 18 mar 2027"
       ]
     },
     {
@@ -225,6 +276,50 @@
       ]
     },
     {
+      "id": "kaggle-petfinder-ai-fur-good",
+      "category": "convocatorias",
+      "date": "2026-12-15",
+      "title": "Kaggle y PetFinder.my: 35.000 dólares en «AI Fur Good» — entregas hasta el 28 de febrero",
+      "summary": "A diferencia de los concursos con tabla de posiciones, este se evalúa por un informe escrito del proyecto. El primer lugar recibe 20.000 dólares.",
+      "body": [
+        "PetFinder.my abrió en Kaggle el concurso «AI Fur Good» el 15 de diciembre de 2026. No se decide por una tabla de posiciones: los participantes entregan un informe escrito de su proyecto.",
+        "La categoría principal reparte 35.000 dólares, con 20.000 para el primer lugar. La entrega final cierra el 28 de febrero de 2027 y los ganadores se anunciarían el 30 de abril de 2027."
+      ],
+      "source": {
+        "name": "Kaggle",
+        "url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
+        "note": "Página oficial del concurso. No se pudo abrir directamente (carga por JavaScript); los datos provienen de su contenido indexado, así que conviene confirmar fechas y premios allí antes de participar."
+      },
+      "tags": [
+        "Kaggle",
+        "bienestar animal",
+        "cierra 28 feb 2027"
+      ]
+    },
+    {
+      "id": "chile-corfo-nodo-los-lagos-ia-generativa",
+      "category": "convocatorias",
+      "date": "2026-12-15",
+      "title": "Chile: Corfo abre 35 cupos gratuitos de formación en IA generativa para emprendedores de Los Lagos — cierra el 30 de diciembre",
+      "summary": "El programa Nodo Los Lagos ofrece 40 horas de formación, mentorías y un Demo Day. Las clases comienzan el 22 de enero de 2027 en Puerto Montt.",
+      "body": [
+        "Corfo y el Comité de Desarrollo Productivo Regional de Los Lagos abrieron 35 cupos gratuitos para el programa «Nodo Los Lagos – Formación en IA generativa para emprendimientos dinámicos», ejecutado por Desafío Latam, según G5 Noticias. Está dirigido a emprendedores de las provincias de Llanquihue, Osorno, Chiloé y Palena.",
+        "La formación suma 40 horas en cinco jornadas intensivas, con mentorías y un Demo Day final. El programa cubre traslado y alojamiento para participantes de comunas alejadas.",
+        "Las postulaciones están abiertas hasta el 30 de diciembre de 2026 en somosnodo.cl/loslagos. Las clases comienzan el viernes 22 de enero de 2027 en INACAP Puerto Montt."
+      ],
+      "source": {
+        "name": "G5 Noticias",
+        "url": "https://g5noticias.cl/2026/12/15/inteligencia-artificial-y-economia-circular-corfo-abre-35-cupos-para-transformar-los-emprendimientos-de-los-lagos/",
+        "note": "Nota de prensa; la postulación se hace en somosnodo.cl/loslagos."
+      },
+      "tags": [
+        "Chile",
+        "Corfo",
+        "IA generativa",
+        "cierra 30 dic 2026"
+      ]
+    },
+    {
       "id": "google-gemini-decision-2",
       "category": "llm-eeuu",
       "date": "2026-12-15",
@@ -285,6 +380,29 @@
         "Alibaba",
         "Qwen",
         "pesos abiertos"
+      ]
+    },
+    {
+      "id": "microsoft-imagine-cup-2027",
+      "category": "convocatorias",
+      "date": "2026-12-14",
+      "title": "Imagine Cup 2027 de Microsoft: 250.000 dólares para la startup ganadora — cierra el 28 de febrero",
+      "summary": "La competencia global para startups tiene siete categorías, entre ellas salud y ciencias de la vida, ciberseguridad e IA física. Según el boletín Grants Radar LATAM, admite equipos de América Latina.",
+      "body": [
+        "Microsoft mantiene abiertas las postulaciones a Imagine Cup 2027, su competencia para startups. La página oficial lista siete categorías: herramientas para desarrolladores, comercio minorista, salud y ciencias de la vida, ciberseguridad, servicios financieros, tecnología profunda e IA física, y startups de estudiantes.",
+        "El primer lugar recibe 250.000 dólares en efectivo y un millón en créditos de Microsoft para startups; el segundo, 50.000 dólares y 350.000 en créditos; el tercero, 25.000 y 350.000. Hay además un premio de 25.000 dólares para la mejor startup estudiantil.",
+        "Las postulaciones cierran el 28 de febrero de 2027. El boletín Grants Radar LATAM indica que la convocatoria es global, con excepción de países sancionados; las reglas de elegibilidad no se verificaron en la página oficial."
+      ],
+      "source": {
+        "name": "Microsoft Imagine Cup",
+        "url": "https://imaginecup.microsoft.com/",
+        "note": "Página oficial. La elegibilidad para América Latina proviene del boletín Grants Radar LATAM del 14 de diciembre."
+      },
+      "tags": [
+        "global",
+        "Microsoft",
+        "startups",
+        "cierra 28 feb 2027"
       ]
     },
     {
@@ -672,6 +790,28 @@
       ]
     },
     {
+      "id": "brasil-finep-investigacion-clinica-sus",
+      "category": "convocatorias",
+      "date": "2026-11-25",
+      "title": "Brasil: FINEP destina 120 millones de reales a investigación clínica para el sistema público de salud — registro hasta el 15 de enero",
+      "summary": "La convocatoria, solo para instituciones científicas y tecnológicas, incluye herramientas digitales e inteligencia artificial. Las propuestas se reciben hasta el 4 de marzo de 2027.",
+      "body": [
+        "La agencia brasileña FINEP publicó el 25 de noviembre de 2026 la convocatoria «Pesquisa Não Clínica e Clínica Estratégica para o SUS», con 120 millones de reales, según el listado de oportunidades de la Universidad Estatal de Campinas (Unicamp). Entre los temas admitidos figuran las herramientas digitales y la inteligencia artificial.",
+        "Solo pueden participar instituciones científicas y tecnológicas. El registro previo en el sistema SISGON vence el 15 de enero de 2027 a las 18:00 y las propuestas se reciben hasta el 4 de marzo de 2027 a las 18:00."
+      ],
+      "source": {
+        "name": "Unicamp (COCEN)",
+        "url": "https://www.cocen.unicamp.br/projetos/chamadas-oportunidades",
+        "note": "Listado universitario en portugués; no se consultó el edital de FINEP."
+      },
+      "tags": [
+        "Brasil",
+        "FINEP",
+        "salud digital",
+        "cierra 4 mar 2027"
+      ]
+    },
+    {
       "id": "zhipu-glm-5-4-transformer-en-bucle",
       "category": "llm-china",
       "date": "2026-11-23",
@@ -690,6 +830,75 @@
         "Zhipu",
         "Z.ai",
         "GLM-5.4"
+      ]
+    },
+    {
+      "id": "chile-anid-startup-ctci-2027",
+      "category": "convocatorias",
+      "date": "2026-11-16",
+      "title": "Chile: ANID financia hasta 134,5 millones de pesos a startups de base científica — cierra el 14 de enero",
+      "summary": "Startup CTCI 2027 cubre hasta el 85 % del proyecto, y hasta el 90 % si es de regiones o lo lidera una mujer. Pueden postular empresas de hasta 10 años y también personas naturales.",
+      "body": [
+        "La Agencia Nacional de Investigación y Desarrollo de Chile (ANID) tiene abierta la convocatoria Startup CTCI 2027, dirigida a micro y pequeñas empresas de base científico-tecnológica constituidas en Chile con hasta 10 años de antigüedad, según Portal Innova. También pueden postular personas naturales, que deben constituir empresa dentro de los 30 días siguientes si resultan adjudicadas.",
+        "El fondo aporta hasta 134,5 millones de pesos chilenos por proyecto y financia hasta el 85 % del costo. El cofinanciamiento sube al 90 % para proyectos fuera de la Región Metropolitana o empresas lideradas por mujeres. Los proyectos duran 12 meses, con una prórroga de hasta seis.",
+        "Las postulaciones abrieron el 16 de noviembre de 2026 y cierran el 14 de enero de 2027. Los equipos necesitan al menos tres integrantes, y no pueden participar las empresas adjudicadas en 2026."
+      ],
+      "source": {
+        "name": "Portal Innova",
+        "url": "https://portalinnova.cl/startup-ctci-2027-abre-postulaciones-con-incentivo-para-proyectos-de-regiones/",
+        "note": "Nota de prensa. Las bases y la postulación están en el sitio de ANID (anid.cl), que no se consultó directamente."
+      },
+      "tags": [
+        "Chile",
+        "ANID",
+        "startups",
+        "cierra 14 ene 2027"
+      ]
+    },
+    {
+      "id": "brasil-cnpq-anr-salud-computacion",
+      "category": "convocatorias",
+      "date": "2026-10-26",
+      "title": "Brasil y Francia: CNPq y ANR financian proyectos conjuntos en IA, cómputo de alto rendimiento y salud — cierra el 31 de marzo",
+      "summary": "La convocatoria MCTI/CNPq/ANR nº 32/2026 seleccionará hasta cuatro proyectos de equipos brasileños y franceses, con hasta 1,5 millones de reales cada uno.",
+      "body": [
+        "El Consejo Nacional de Desarrollo Científico y Tecnológico de Brasil (CNPq) y la Agencia Nacional de Investigación de Francia (ANR) mantienen abierta la convocatoria pública MCTI/CNPq/ANR nº 32/2026, informó la Agencia FAPESP. Apoyará hasta cuatro proyectos conjuntos en dos áreas: Una Sola Salud y el llamado continuo digital, que abarca cómputo de alto rendimiento, inteligencia artificial y computación cuántica.",
+        "Cada propuesta puede solicitar hasta 1,5 millones de reales, solo para gastos de funcionamiento, con un plazo de ejecución de hasta 48 meses. El coordinador brasileño presenta la propuesta ante el CNPq y el francés envía una copia a la ANR.",
+        "Las inscripciones cierran el 31 de marzo de 2027."
+      ],
+      "source": {
+        "name": "Agência FAPESP",
+        "url": "https://agencia.fapesp.br/chamada-do-cnpq-vai-apoiar-projetos-em-saude-e-computacao/59466",
+        "note": "Nota en portugués; enlaza a la convocatoria oficial en gov.br/cnpq."
+      },
+      "tags": [
+        "Brasil",
+        "CNPq",
+        "cooperación internacional",
+        "cierra 31 mar 2027"
+      ]
+    },
+    {
+      "id": "kaggle-google-quantum-compilacion-circuitos",
+      "category": "convocatorias",
+      "date": "2026-10-22",
+      "title": "Kaggle y Google Quantum AI: 150.000 dólares por compilar circuitos cuánticos verificables — inscripción hasta el 13 de enero",
+      "summary": "El concurso pide métodos de búsqueda e IA para compilar circuitos cuánticos aplicados a química, energía de fusión y optimización. La entrega final cierra el 20 de enero de 2027.",
+      "body": [
+        "Google Quantum AI y Kaggle mantienen abierto el concurso «Verifiable Quantum Circuit Compilation», lanzado el 22 de octubre de 2026. Los participantes deben construir métodos de búsqueda y de inteligencia artificial para compilar circuitos cuánticos en problemas reales de química, energía de fusión y optimización.",
+        "Según el anuncio de Kaggle, la fecha límite para inscribirse y aceptar las reglas es el 13 de enero de 2027, y la entrega final cierra el 20 de enero de 2027 a las 23:59 UTC.",
+        "Listados de terceros sitúan la bolsa total en 150.000 dólares, con 50.000 para el primer lugar, 25.000 para el segundo y 10.000 para el tercero, además de premios por hitos intermedios."
+      ],
+      "source": {
+        "name": "Kaggle",
+        "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation",
+        "note": "Página oficial del concurso. No se pudo abrir directamente (carga por JavaScript); los datos provienen de su contenido indexado, así que conviene confirmar fechas y premios allí antes de participar. El desglose de premios viene de listados de terceros."
+      },
+      "tags": [
+        "Kaggle",
+        "computación cuántica",
+        "Google",
+        "cierra 20 ene 2027"
       ]
     }
   ]
