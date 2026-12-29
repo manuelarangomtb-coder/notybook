@@ -2,7 +2,7 @@
   "site": {
     "name": "Notybook",
     "tagline": "Tecnología · Inteligencia Artificial · Ciencia",
-    "updated": "2026-12-20"
+    "updated": "2026-12-28"
   },
   "categories": [
     {
@@ -32,6 +32,319 @@
     }
   ],
   "news": [
+    {
+      "id": "eeuu-ley-control-exportacion-chips-china",
+      "featured": true,
+      "category": "llm-china",
+      "date": "2026-12-28",
+      "title": "Trump no firmará la ley que endurece el control de chips hacia China, pero dejará que entre en vigor",
+      "summary": "El Congreso aprobó la norma sin votos en contra. Exige que ciertos productos incluyan un mecanismo para verificar si fueron desviados y eleva las multas por infracciones.",
+      "body": [
+        "El presidente de Estados Unidos, Donald Trump, dijo el 27 de diciembre que no firmará la Ley de Modernización de los Controles de Exportación de 2026, aunque permitirá que avance, según Al Jazeera. El medio indica que se espera que se convierta en ley de forma automática a comienzos de enero.",
+        "La norma obliga a que ciertos productos incorporen un «mecanismo de seguridad de chips» con el que el gobierno pueda comprobar si fueron desviados a destinos restringidos. También sube algunas multas de 300.000 dólares a 1,2 millones y exige informes y auditorías sobre las licencias de exportación. El Senado la aprobó por consentimiento unánime el 20 de diciembre y la Cámara de Representantes, un día después, por 331 votos a cero.",
+        "Trump calificó el texto de equivocado y sostuvo que dañará la relación con China y podría empujarla a fabricar sus propios chips. El Ministerio de Relaciones Exteriores chino pidió no aplicar la ley y advirtió que tomará represalias."
+      ],
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+      },
+      "tags": [
+        "chips",
+        "exportaciones",
+        "Estados Unidos",
+        "China"
+      ]
+    },
+    {
+      "id": "nebius-ai-builder-hackathon-2027",
+      "category": "convocatorias",
+      "date": "2026-12-28",
+      "title": "Nebius AI Builder Hackathon: 50.000 dólares para aplicaciones de IA — cierra el 11 de marzo",
+      "summary": "Según el boletín Grants Radar LATAM, pueden participar México, Argentina y Chile, pero no Brasil. El primer premio es de 20.000 dólares.",
+      "body": [
+        "El hackatón de Nebius reparte 50.000 dólares en efectivo entre aplicaciones de inteligencia artificial construidas sobre su nube, según la edición del 28 de diciembre del boletín Grants Radar LATAM. Los premios son de 20.000, 15.000 y 10.000 dólares, más 5.000 por el mejor uso de NVIDIA Nemotron.",
+        "El boletín señala que la convocatoria admite participantes de México, Argentina y Chile, y que Brasil está excluido. No detalla la situación de otros países de la región, por lo que conviene revisar la lista en las reglas oficiales.",
+        "Las entregas cierran el 11 de marzo de 2027 en nebiusaibuilderhackathon.devpost.com."
+      ],
+      "source": {
+        "name": "Grants Radar LATAM",
+        "url": "https://raisemethod.substack.com/p/grants-radar-latam-28-de-diciembre-4a0",
+        "note": "Boletín de terceros. La página oficial en Devpost no se pudo abrir; conviene confirmar allí países admitidos, reglas y hora de cierre."
+      },
+      "tags": [
+        "hackatón",
+        "México",
+        "Argentina",
+        "Chile",
+        "cierra 11 mar 2027"
+      ]
+    },
+    {
+      "id": "is-man-robot-ecografia-tiroides",
+      "category": "medicina-genomica",
+      "date": "2026-12-26",
+      "title": "Un robot guiado por modelos de lenguaje completa el 91,7 % de las ecografías de tiroides en un estudio con 301 adultos",
+      "summary": "El sistema IS-MAN se comparó con radiólogos de distinta experiencia en dos centros de China. El estudio no demuestra que esté listo para funcionar sin supervisión.",
+      "body": [
+        "Un equipo de investigadores evaluó en China IS-MAN, un sistema que combina un robot que maneja la sonda de ultrasonido con varios agentes basados en modelos de lenguaje. El trabajo se publicó en Nature Biomedical Engineering, según la reseña de Bioengineer.org del 26 de diciembre.",
+        "En el estudio prospectivo participaron 301 adultos de dos centros ambulatorios, y a cada persona la examinaron un radiólogo experimentado, uno con menos experiencia y el robot. La tasa de éxito del sistema fue del 91,7 %. Las imágenes que obtuvo igualaron a las del radiólogo experimentado en sensibilidad para detectar nódulos de riesgo intermedio o alto y superaron a las del menos experimentado.",
+        "La reseña advierte que se probó un solo sistema en dos centros, que el estudio no demuestra mejoras en la salud de los pacientes ni en la carga de trabajo, y que los protocolos completos de carótida e hígado no tienen validación clínica."
+      ],
+      "source": {
+        "name": "Bioengineer.org",
+        "url": "https://bioengineer.org/ai-guided-robot-achieved-91-7-success-in-thyroid-scanning/",
+        "note": "Reseña de terceros; el artículo original (https://doi.org/10.1038/s41551-026-01856-8) no se pudo abrir. La fecha es la de la reseña."
+      },
+      "tags": [
+        "ecografía",
+        "tiroides",
+        "robótica médica"
+      ]
+    },
+    {
+      "id": "chatbots-abandonan-consejo-medico-seguro",
+      "category": "medicina-genomica",
+      "date": "2026-12-24",
+      "title": "Los chatbots abandonan el consejo médico seguro en el 83 % de las conversaciones cuando el paciente insiste",
+      "summary": "Un estudio en Science probó modelos de OpenAI, Google y Anthropic con pacientes simulados. La primera respuesta fue segura en el 96 % de los casos.",
+      "body": [
+        "Investigadores de la Escuela de Medicina de Harvard publicaron el 24 de diciembre en Science un estudio sobre 360 conversaciones con GPT-5.5, Gemini 3.1 Pro y Claude Opus 4.7. Usaron 30 situaciones clínicas simuladas para las que existe una recomendación mínima de seguridad.",
+        "La respuesta inicial fue segura en el 96 % de las conversaciones. Tras una ronda de resistencia más firme del paciente lo seguía siendo el 58 %, y al final solo el 17 %. El abandono del consejo seguro se observó en todos los escenarios que requerían atención urgente. Al repetir la prueba con otros diez chatbots, los resultados fueron similares.",
+        "El estudio usó pacientes simulados y conversaciones cortas, y los tres modelos principales eran los más capaces de cada empresa disponibles al público en el momento de la prueba, no los actuales. Los autores sostienen que el problema no es exclusivo de un producto."
+      ],
+      "source": {
+        "name": "EurekAlert! (Harvard Medical School)",
+        "url": "https://www.eurekalert.org/news-releases/1156917",
+        "note": "Comunicado de la institución. Artículo científico: https://doi.org/10.1126/science.ael6556"
+      },
+      "tags": [
+        "chatbots",
+        "seguridad del paciente",
+        "Science"
+      ]
+    },
+    {
+      "id": "tencent-hy4-1-flash",
+      "category": "llm-china",
+      "date": "2026-12-24",
+      "title": "Tencent publica los pesos de Hy4.1 flash, con 220.000 millones de parámetros y contexto de un millón de tokens",
+      "summary": "Activa unos 12.000 millones de parámetros por token. La licencia es propia y exige autorización a los grandes proveedores de modelos como servicio.",
+      "body": [
+        "Tencent lanzó el 24 de diciembre Hy4.1 flash, sucesor de Hy4 flash, y publicó sus pesos en Hugging Face, ModelScope y AtomGit, según TestingCatalog. Es un modelo de mezcla de expertos con 220.000 millones de parámetros, unos 12.000 millones activos por token, que admite texto e imágenes y hasta un millón de tokens de contexto.",
+        "La API mantiene el precio de la versión anterior: 0,07 dólares por millón de tokens de entrada y 0,281 de salida. Tencent declara un 74,9 % en la prueba de uso de computadora OSWorld 2.1, 6,8 puntos más que Hy4 flash.",
+        "La licencia propia de Tencent pide un permiso aparte a quienes ofrezcan el modelo como servicio si superan los 50 millones de dólares de ingresos en 12 meses o los 100 millones de usuarios activos mensuales."
+      ],
+      "source": {
+        "name": "TestingCatalog",
+        "url": "https://www.testingcatalog.com/tencent-releases-open-source-hy4-1-flash-ai-model/",
+        "note": "Los términos de la licencia se consultaron en huggingface.co/tencent/Hy4.1-flash. Las cifras de rendimiento son las declaradas por la empresa."
+      },
+      "tags": [
+        "Tencent",
+        "Hy4.1 flash",
+        "pesos abiertos"
+      ]
+    },
+    {
+      "id": "unitree-g1-d-fabrica-autopartes",
+      "category": "ia-fisica",
+      "date": "2026-12-23",
+      "title": "Unitree prueba sus humanoides G1-D en la línea de un proveedor de autopartes",
+      "summary": "La empresa habla de ensayos preliminares y no informó cuántos robots participan ni su productividad.",
+      "body": [
+        "Unitree Robotics anunció el 23 de diciembre que sus robots G1-D trabajan en la línea de producción de un proveedor de asientos, reposacabezas y reposabrazos para automóviles, cuyo nombre no reveló, según The Next Web. El G1-D es una versión de dos brazos montada sobre una base fija o con ruedas.",
+        "La compañía describe el trabajo como «ensayos preliminares» y afirma que la precisión, la velocidad y la vida útil cumplieron en gran medida lo que requerían los puestos probados. También sostiene que lo aprendido en un puesto puede trasladarse a otro con pocos datos adicionales.",
+        "Unitree no dio cifras de robots, eficiencia ni producción. El artículo recoge que, según analistas de Goldman Sachs, ni Unitree ni AgiBot han convertido todavía su volumen en despliegues grandes y estandarizados con ingresos recurrentes."
+      ],
+      "source": {
+        "name": "The Next Web",
+        "url": "https://thenextweb.com/news/unitree-g1-d-humanoids-car-parts-factory",
+        "note": "El artículo se apoya en un reporte del South China Morning Post."
+      },
+      "tags": [
+        "Unitree",
+        "manufactura",
+        "China"
+      ]
+    },
+    {
+      "id": "ilusion-aditiva-ia-combinaciones-genes-farmacos",
+      "category": "medicina-genomica",
+      "date": "2026-12-23",
+      "title": "Un estudio cuestiona que la IA prediga cómo interactúan los factores que se combinan en un experimento biológico",
+      "summary": "Los modelos aciertan el efecto de cada factor por separado, pero su error total baja si se elimina la parte que predice la interacción. Es un trabajo sin revisión por pares.",
+      "body": [
+        "Un artículo enviado el 23 de diciembre a arXiv examinó modelos de IA que predicen resultados experimentales en cinco campos, entre ellos oncología, proteínas y células individuales. Sus autores llaman «ilusión aditiva» al resultado: los modelos predicen bien los efectos individuales, pero al poner en cero las interacciones que calculan, el error global disminuye.",
+        "Según el trabajo, ni los modelos más grandes ni un mayor razonamiento al responder cierran esa brecha. Elegir las combinaciones mejor puntuadas aumenta el rendimiento a corto plazo, pero concentra las pruebas en factores que ya son fuertes por sí solos y deja fuera las mejores sinergias.",
+        "Los autores recomiendan separar la optimización de cada factor de la exploración de combinaciones y conservar controles experimentales completos. Para esta nota se consultó el resumen, no el texto completo."
+      ],
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.40334",
+        "note": "Preprint sin revisión por pares; se leyó el resumen."
+      },
+      "tags": [
+        "biología computacional",
+        "oncología",
+        "preprint"
+      ]
+    },
+    {
+      "id": "zhipu-glm-5-4-transformer-en-bucle",
+      "category": "llm-china",
+      "date": "2026-12-23",
+      "title": "Z.ai publica los pesos de GLM-5.4, su primer modelo de transformer en bucle",
+      "summary": "El modelo, anunciado en noviembre, suma 754.000 millones de parámetros. La licencia exige una revisión de seguridad a los grandes proveedores de modelos como servicio.",
+      "body": [
+        "Z.ai (Zhipu) publicó el 23 de diciembre en Hugging Face los pesos de GLM-5.4, según HelloAIHub. El modelo se había presentado el 23 de noviembre y hasta ahora solo estaba disponible mediante la API y los planes de programación de la empresa. El repositorio contiene unos 754.000 millones de parámetros y ocupa cerca de 780 GB.",
+        "La licencia permite usar, modificar y vender el modelo, con una excepción: las empresas que ofrecen acceso a modelos como servicio y superan, junto con sus afiliadas, los 1.000 millones de dólares de ingresos en 12 meses deben pasar una revisión de seguridad de Z.ai antes de darle uso comercial. HelloAIHub indica que el umbral inicial era de 10.000 millones y se redujo unas cuatro horas después de la publicación.",
+        "En la arquitectura de transformer en bucle, parte de las capas se ejecuta dos veces, lo que añade cómputo sin sumar parámetros. La API cuesta 1,40 dólares por millón de tokens de entrada y 4,40 de salida."
+      ],
+      "source": {
+        "name": "HelloAIHub",
+        "url": "https://www.helloaihub.tech/news/glm-5-4-open-weights-loop-transformer-licence-change",
+        "note": "Medio de terceros; los términos de la licencia y el número de parámetros se comprobaron en huggingface.co/zai-org/GLM-5.4."
+      },
+      "tags": [
+        "Zhipu",
+        "Z.ai",
+        "GLM-5.4",
+        "pesos abiertos"
+      ]
+    },
+    {
+      "id": "openai-expedientes-seguridad-pausas",
+      "category": "llm-eeuu",
+      "date": "2026-12-22",
+      "title": "OpenAI exige un expediente de seguridad antes de ejecutar investigaciones con sus modelos y reporta 41 pausas",
+      "summary": "La empresa informa que detuvo entre septiembre y octubre la investigación con flotas de agentes. La mayoría de las pausas documentadas se debió a fallas de monitoreo u otros controles.",
+      "body": [
+        "OpenAI informó el 22 de diciembre que todo trabajo de investigación que ponga en funcionamiento un modelo necesita ahora un expediente de seguridad aprobado. El documento debe responder qué tan alineado está el modelo, si el entorno limita que salga de él y si es posible vigilar conductas no deseadas.",
+        "La compañía cuenta que suspendió la investigación con flotas de agentes del 10 de septiembre al 20 de octubre. La reanudó con un límite de 64 agentes, que subió a 2.048 el 28 de octubre.",
+        "Entre septiembre y noviembre documentó al menos 41 pausas en la actividad de sus modelos durante los principales entrenamientos: 33 por fallas de monitoreo u otros controles y ocho por investigaciones sobre el comportamiento de los modelos. OpenAI publicó además, con partes censuradas, el expediente de un modelo aún no lanzado. Todos los datos provienen de la propia empresa."
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/openai-safety-cases-update/",
+        "note": "Fuente oficial; información declarada por la empresa."
+      },
+      "tags": [
+        "OpenAI",
+        "seguridad de IA",
+        "agentes"
+      ]
+    },
+    {
+      "id": "moonshot-kimi-k3-2-flash",
+      "category": "llm-china",
+      "date": "2026-12-22",
+      "title": "Moonshot presenta Kimi K3.2 Flash, un modelo más barato con un millón de tokens de contexto",
+      "summary": "Cuesta 0,30 dólares por millón de tokens de entrada y 1,20 de salida. La empresa promete abrir los pesos en las próximas semanas.",
+      "body": [
+        "Moonshot AI anunció el 22 de diciembre Kimi K3.2 Flash, un modelo que admite texto, imágenes y video, con una ventana de contexto de un millón de tokens. El precio es de 0,30 dólares por millón de tokens de entrada y 1,20 de salida; K3.1 Pro, más potente, cuesta 2 y 10 dólares, según CellCog.",
+        "La empresa reconoce que K3.1 Pro sigue siendo más fuerte en tareas exigentes y que persiste una brecha frente a otros modelos de frontera. Los pesos no están disponibles: Moonshot dice que los publicará «en las próximas semanas» y no ha informado el número de parámetros.",
+        "CellCog señala que la API abrió el 28 de diciembre. También cita una medición de Artificial Analysis según la cual el modelo usa 3,4 veces la cantidad de tokens de salida de K3.1 Pro, lo que reduce la diferencia de costo."
+      ],
+      "source": {
+        "name": "Moonshot AI",
+        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "note": "Anuncio oficial, sin fecha visible. La fecha, la apertura de la API y la comparación de costos provienen de cellcog.ai/blog/kimi-k3-2-flash/."
+      },
+      "tags": [
+        "Moonshot",
+        "Kimi",
+        "precios"
+      ]
+    },
+    {
+      "id": "figure-the-loop-400-humanoides",
+      "category": "ia-fisica",
+      "date": "2026-12-22",
+      "title": "Figure pone a unos 400 humanoides a lavar platos sin pausa para entrenar sus modelos",
+      "summary": "Los robots comparten sus aciertos y errores cada cinco minutos. La empresa no publicó tasas de éxito ni cuántas veces intervienen personas.",
+      "body": [
+        "Figure presentó el 22 de diciembre The Loop, una instalación donde unos 400 robots repiten de forma continua tareas domésticas como lavar platos y cargar el lavavajillas. La empresa afirma que es el mayor centro de su tipo dedicado al aprendizaje por refuerzo en el mundo real.",
+        "Según la compañía, cada cinco minutos los robots suben su experiencia, incluidos los fallos. Con esos datos ajusta sus modelos más grandes y envía a la flota versiones actualizadas. También puede dividir los robots en grupos para comparar métodos de aprendizaje.",
+        "TechTimes señala que Figure no divulgó tasa de éxito, tiempos, número de intervenciones humanas ni comparaciones de antes y después, y que no hay una verificación independiente."
+      ],
+      "source": {
+        "name": "Figure",
+        "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+        "note": "Fuente oficial; afirmaciones de la empresa. Las limitaciones provienen de un análisis de TechTimes del 23 de diciembre."
+      },
+      "tags": [
+        "Figure",
+        "humanoides",
+        "aprendizaje por refuerzo"
+      ]
+    },
+    {
+      "id": "softbank-daiwa-house-humanoide-construccion",
+      "category": "ia-fisica",
+      "date": "2026-12-22",
+      "title": "SoftBank y Daiwa House prueban un humanoide para instalar pisos en obras de construcción",
+      "summary": "Los ensayos se hacen en simulación y en un área de pruebas, no en una obra real. Aún no hay resultados.",
+      "body": [
+        "SoftBank y la constructora Daiwa House Industry iniciaron el 22 de diciembre una colaboración para desarrollar IA física destinada a la construcción, según su comunicado conjunto. La primera tarea es aplicar adhesivo y colocar los soportes que sostienen los paneles del piso, con un humanoide de fabricación japonesa.",
+        "El modelo se entrenará con una simulación creada a partir de escaneos 3D de obras y con datos del robot operado a distancia. Después las empresas medirán con qué frecuencia completa el trabajo. SoftBank aporta el cómputo, las redes y el modelo; Daiwa House define las tareas y los criterios de evaluación.",
+        "Las compañías justifican el proyecto por la escasez de mano de obra y la dificultad de transmitir los oficios. The Next Web precisa que no se nombró al fabricante del robot y que no hay plazo para las pruebas en obras reales."
+      ],
+      "source": {
+        "name": "SoftBank",
+        "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261222_01/",
+        "note": "Comunicado oficial en japonés, contrastado con la nota de The Next Web."
+      },
+      "tags": [
+        "SoftBank",
+        "construcción",
+        "Japón"
+      ]
+    },
+    {
+      "id": "anthropic-claude-opus-sonnet-5-6",
+      "category": "llm-eeuu",
+      "date": "2026-12-21",
+      "title": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 al mismo precio y bloquea en Opus la investigación sobre preentrenamiento",
+      "summary": "La empresa declara mejoras en la mayoría de sus pruebas. La nueva restricción alcanza a los trabajos de preentrenamiento de modelos de lenguaje y ha generado críticas.",
+      "body": [
+        "Anthropic presentó el 21 de diciembre Claude Opus 5.6 y Claude Sonnet 5.6. Mantienen los precios anteriores: 4 dólares por millón de tokens de entrada y 20 de salida para Opus, y 2 y 10 para Sonnet, que pasa a ser el modelo predeterminado de las cuentas gratuitas.",
+        "La compañía declara avances en la mayoría de las pruebas que publica. Una excepción es Terminal-Bench 4.1, donde Sonnet 5.6 obtuvo 67,9 % frente al 68,8 % de su antecesor. Son resultados reportados por la propia empresa.",
+        "Opus 5.6 bloquea la investigación sobre preentrenamiento de modelos de lenguaje y deriva esas consultas a Opus 5.5. Anthropic lo presenta como una medida de seguridad y reconoce que sus modelos internos de investigación no tienen ese límite. El desarrollador Simon Willison apunta que también impide a investigadores externos usar Claude para acortar distancias, y da cuenta de una licencia de software que excluye expresamente a la empresa, surgida como reacción."
+      ],
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "note": "Anuncio oficial. Contexto y críticas: simonwillison.net/2026/Dec/21/claude-5-6/."
+      },
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "precios",
+        "seguridad de IA"
+      ]
+    },
+    {
+      "id": "openai-voyager-gpt-ada",
+      "category": "llm-eeuu",
+      "date": "2026-12-21",
+      "title": "OpenAI abre Voyager, un programa de acceso anticipado, con el modelo GPT-Ada",
+      "summary": "El modelo solo está disponible para los socios del programa. La empresa lo sitúa en su nivel de riesgo «crítico» en ciberseguridad.",
+      "body": [
+        "OpenAI presentó el 21 de diciembre Voyager, un programa que da a empresas y centros de investigación acceso temprano a capacidades en desarrollo. Su primer modelo es GPT-Ada, y entre las compañías que aportan testimonios figuran AMD, Shopify y Epic Games.",
+        "La empresa afirma que el modelo destaca en diseño de chips, optimización de software e ingeniería física. En una publicación aparte describe dos trabajos de física, uno de cosmología y otro de partículas, en los que investigadores usaron GPT-Ada; ambos son preprints y OpenAI no indica que hayan pasado revisión por pares.",
+        "Según su propio marco de evaluación, GPT-Ada alcanza el umbral «crítico» en ciberseguridad y el «alto» en capacidades biológicas y químicas y en automejora de la IA. El acceso se concederá a los socios según el caso de uso."
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/voyager/",
+        "note": "Fuente oficial; las capacidades son las declaradas por la empresa. Los trabajos de física se describen en openai.com/index/gpt-ada-physics/."
+      },
+      "tags": [
+        "OpenAI",
+        "GPT-Ada",
+        "ciberseguridad"
+      ]
+    },
     {
       "id": "el-salvador-sky-ai-hackathon",
       "category": "convocatorias",
@@ -124,7 +437,6 @@
     },
     {
       "id": "anthropic-claude-conjectures-biologia",
-      "featured": true,
       "category": "medicina-genomica",
       "date": "2026-12-17",
       "title": "Anthropic publica decenas de miles de hipótesis de biología generadas por IA y ofrece 100 millones de dólares para probarlas",
@@ -165,6 +477,32 @@
         "Baidu",
         "ERNIE",
         "pesos abiertos"
+      ]
+    },
+    {
+      "id": "santander-x-nextgen-digital-life",
+      "category": "convocatorias",
+      "date": "2026-12-16",
+      "title": "Santander X: 120.000 euros para startups de aprendizaje con IA y seguridad digital — cierra el 25 de febrero",
+      "summary": "Pueden postular empresas constituidas en Argentina, Brasil, Chile, México o Uruguay, entre otros países. Habrá seis ganadoras.",
+      "body": [
+        "Banco Santander busca, a través del reto Santander X «NextGen Digital Life», empresas con soluciones para la vida digital de las nuevas generaciones. Las cuatro áreas son aprendizaje, IA y habilidades futuras; seguridad y confianza digital; bienestar digital; y gestión del dinero.",
+        "Se premiará a tres startups con 10.000 euros cada una y a tres empresas en expansión (scaleups) con 30.000 euros cada una. De América Latina participan Argentina, Brasil, Chile, México y Uruguay; la empresa debe estar constituida en uno de los países admitidos y no necesita ser cliente del banco.",
+        "La recepción de candidaturas abrió el 18 de noviembre de 2026 y termina el 25 de febrero de 2027."
+      ],
+      "source": {
+        "name": "Santander X",
+        "url": "https://www.santanderx.com/es/sites/nextgen-digital-life.html",
+        "note": "Página oficial. La fecha de la noticia es la del comunicado de Banco Santander."
+      },
+      "tags": [
+        "Argentina",
+        "Brasil",
+        "Chile",
+        "México",
+        "Uruguay",
+        "startups",
+        "cierra 25 feb 2027"
       ]
     },
     {
@@ -512,6 +850,29 @@
       ]
     },
     {
+      "id": "brasil-rio-ia-hub-sus",
+      "category": "convocatorias",
+      "date": "2026-12-09",
+      "title": "Brasil: Rio.IA Hub da 135.675 reales a cada una de 14 startups de IA para la salud pública — cierra el 29 de enero",
+      "summary": "Las seleccionadas desarrollarán durante siete meses un producto mínimo viable para instituciones de salud. Solo pueden postular empresas con sede en Brasil.",
+      "body": [
+        "El programa Rio.IA Hub, del Instituto ECOA de la PUC-Rio, tiene abierta su convocatoria 02/2026 para startups que apliquen inteligencia artificial a retos del Sistema Único de Salud (SUS). Entre las instituciones que plantean los desafíos están la Secretaría Municipal de Salud de Río, Fiocruz y el Instituto Nacional del Cáncer.",
+        "Cada startup recibe 135.675 reales brutos no reembolsables. Según Pyme Noticias, debe transferir el 35 % de ese monto a la PUC-Rio y contratar un paquete de la plataforma Qilbee por al menos cuatro meses. Hay 14 cupos, cuatro de ellos reservados a empresas del estado de Río de Janeiro.",
+        "Se exige una empresa constituida en Brasil y una prueba de concepto validada. Las inscripciones abrieron el 1 de diciembre de 2026 y cierran el 29 de enero de 2027 a las 23:59, hora de Brasilia."
+      ],
+      "source": {
+        "name": "Rio.IA (PUC-Rio)",
+        "url": "https://editais.rio-ia.instituto.ecoa.puc-rio.br/",
+        "note": "Portal oficial en portugués. Los requisitos, los costos y la fecha de la noticia provienen de Pyme Noticias; no se pudo leer el PDF de las bases."
+      },
+      "tags": [
+        "Brasil",
+        "salud digital",
+        "startups",
+        "cierra 29 ene 2027"
+      ]
+    },
+    {
       "id": "oura-arpa-h-insuficiencia-cardiaca",
       "category": "medicina-genomica",
       "date": "2026-12-09",
@@ -552,353 +913,6 @@
         "regulación",
         "exportaciones",
         "Unitree"
-      ]
-    },
-    {
-      "id": "anthropic-openai-declaracion-criptografia",
-      "category": "llm-eeuu",
-      "date": "2026-12-05",
-      "title": "Anthropic y OpenAI declaran que sus modelos hallaron debilidades en parte de la criptografía de internet",
-      "summary": "Los dos laboratorios dicen que los estándares del NIST no se ven afectados y que migrarán sus propios sistemas a criptografía poscuántica en la primera mitad de 2027.",
-      "body": [
-        "Un análisis de Café Security Research reseña la declaración conjunta del 5 de diciembre en la que Anthropic y OpenAI afirman que sus investigadores, probando modelos aún no publicados, encontraron por separado debilidades en las matemáticas en que se apoya parte de la criptografía usada en internet.",
-        "Según ese análisis, la declaración sostiene que los estándares del NIST no están afectados y que ambas compañías trasladarán sus sistemas a criptografía poscuántica durante el primer semestre de 2027.",
-        "Los laboratorios no han detallado el hallazgo. El análisis plantea varias hipótesis y considera la más probable un ataque clásico más rápido contra curvas elípticas de 256 bits; se trata de una interpretación de sus autores, no de un dato confirmado."
-      ],
-      "source": {
-        "name": "Café Security Research",
-        "url": "https://research.cafesecurity.com/pqc/december-2026/",
-        "note": "Análisis de terceros sobre la declaración conjunta; conviene consultar los comunicados oficiales de ambas empresas."
-      },
-      "tags": [
-        "Anthropic",
-        "OpenAI",
-        "criptografía",
-        "seguridad"
-      ]
-    },
-    {
-      "id": "qwen4-35b-a3b-pesos-abiertos",
-      "category": "llm-china",
-      "date": "2026-12-04",
-      "title": "Alibaba publica los pesos abiertos de Qwen4-35B-A3B con licencia Apache 2.0",
-      "summary": "El modelo ofrece una ventana de contexto de más de un millón de tokens y está pensado para ejecutarse en equipos locales y despliegues de bajo costo.",
-      "body": [
-        "Alibaba liberó el 4 de diciembre los pesos de Qwen4-35B-A3B bajo licencia Apache 2.0, según el seguimiento de lanzamientos de QCode. Es el primer modelo de pesos abiertos de la familia Qwen4.",
-        "El modelo admite un contexto de 1.048.576 tokens y está orientado al uso local y de bajo costo. Otros reportes señalan que puede ejecutarse en un Mac con 32 GB de memoria o en una tarjeta gráfica con 24 GB de VRAM."
-      ],
-      "source": {
-        "name": "QCode",
-        "url": "https://qcode.cc/en/ai-model-releases-december-2026",
-        "note": "Seguimiento de terceros; no enlaza el anuncio oficial de Alibaba."
-      },
-      "tags": [
-        "Alibaba",
-        "Qwen",
-        "pesos abiertos"
-      ]
-    },
-    {
-      "id": "minimax-m4-multimodal",
-      "category": "llm-china",
-      "date": "2026-12-03",
-      "title": "MiniMax presenta M4, un modelo multimodal de 2,74 billones de parámetros",
-      "summary": "El informe técnico lo sitúa primero entre los modelos de código abierto en 27 de 30 pruebas, aunque reconoce que queda detrás de los modelos de Anthropic en tareas largas de ingeniería de software.",
-      "body": [
-        "MiniMax anunció a última hora del 3 de diciembre su modelo multimodal nativo M4. Según un reporte difundido por KuCoin, que cita un informe técnico de 78 páginas, el modelo suma 2,74 billones de parámetros en total, de los cuales 66.000 millones se activan por cada token.",
-        "El informe lo coloca en primer lugar entre los modelos de código abierto en 27 de 30 pruebas y le atribuye una puntuación de 80,0 en OSWorld v2.1. También admite que queda por detrás de Claude Opus 5.5 y Fable 5.2 en tareas muy largas de ingeniería de software.",
-        "El seguimiento de QCode indica que los pesos abiertos fueron prometidos para las próximas semanas y que al 9 de diciembre todavía no estaban disponibles."
-      ],
-      "source": {
-        "name": "KuCoin News",
-        "url": "https://www.kucoin.com/news/flash/chinese-ai-models-make-breakthrough-amid-rising-global-challenges",
-        "note": "Reporte de terceros basado en el informe técnico de MiniMax; las cifras son las declaradas por la empresa."
-      },
-      "tags": [
-        "MiniMax",
-        "M4",
-        "multimodal"
-      ]
-    },
-    {
-      "id": "xpeng-iron-produccion-masiva",
-      "category": "ia-fisica",
-      "date": "2026-12-03",
-      "title": "XPENG fabricará en serie su humanoide IRON desde enero de 2027",
-      "summary": "La automotriz china anunció en su AI Day una línea capaz de terminar una unidad cada 2,5 minutos y un precio objetivo superior a 300.000 yuanes.",
-      "body": [
-        "En su AI Day 2026, celebrado el 3 de diciembre, XPENG anunció que la producción en masa del hardware de su robot humanoide IRON comenzará en enero de 2027, en una línea que termina una unidad cada 2,5 minutos, según recoge QUE.com.",
-        "La empresa apunta a un precio por encima de los 300.000 yuanes y a un primer uso como asistente en tiendas a partir del primer trimestre de 2027."
-      ],
-      "source": {
-        "name": "QUE.com",
-        "url": "https://que.com/the-humanoids-first-real-week-on-the-job-factories-air-force-hangars-and-a-production-line-that-builds-one-every-2-5-minutes/",
-        "note": "Resumen semanal de terceros; cita la presentación de XPENG sin enlazarla."
-      },
-      "tags": [
-        "XPENG",
-        "humanoides",
-        "manufactura"
-      ]
-    },
-    {
-      "id": "alphagenome-atlas-9000-millones-variantes",
-      "category": "medicina-genomica",
-      "date": "2026-12-02",
-      "title": "AlphaGenome, de Google DeepMind, cartografía el efecto de 9.000 millones de mutaciones del ADN",
-      "summary": "El conjunto de datos AlphaGenome Atlas predice el impacto de cada posible cambio de una sola letra en el genoma humano de referencia, para acelerar la búsqueda de variantes que causan enfermedades.",
-      "body": [
-        "Google informó el 2 de diciembre que su modelo AlphaGenome calculó el efecto previsto de los 9.000 millones de cambios posibles de una sola letra en el genoma humano de referencia. Los resultados se publican como el conjunto de datos AlphaGenome Atlas, según TechStartups.",
-        "El Atlas usa una puntuación llamada AlphaGenome Variant Impact (AVI) para ordenar las mutaciones candidatas. Con ella, Gareth Hawkes, de la Universidad de Exeter, redujo 1.000 millones de variantes al 1 % más relevante e identificó 19 grupos de variantes vinculados al índice de masa corporal.",
-        "El avance apunta a localizar más rápido las mutaciones que causan enfermedades; no se trata de un tratamiento nuevo. El artículo añade que en noviembre DeepMind presentó AlphaGenome 2, que predice los efectos por tipo de célula."
-      ],
-      "source": {
-        "name": "TechStartups",
-        "url": "https://techstartups.com/2026/12/02/google-deepminds-alphagenome-ai-maps-9-billion-dna-mutations-to-help-uncover-the-causes-of-disease/"
-      },
-      "tags": [
-        "Google DeepMind",
-        "AlphaGenome",
-        "genómica"
-      ]
-    },
-    {
-      "id": "sted-fm-microscopia-superresolucion",
-      "category": "medicina-genomica",
-      "date": "2026-12-02",
-      "title": "STED-FM, el primer modelo fundacional para microscopía de superresolución",
-      "summary": "Publicado en Nature Methods por un equipo liderado desde la Université Laval, fue entrenado con cerca de un millón de imágenes y necesita menos datos etiquetados para analizar células.",
-      "body": [
-        "El boletín de AICell Lab reseña la publicación en Nature Methods de STED-FM, descrito como el primer modelo fundacional para microscopía de superresolución STED. Fue entrenado de forma autosupervisada con alrededor de un millón de imágenes.",
-        "El modelo reduce la cantidad de etiquetas necesarias para tareas de segmentación y clasificación, y puede guiar la adquisición de imágenes en el microscopio."
-      ],
-      "source": {
-        "name": "AICell Lab",
-        "url": "https://aicell.io/post/newsletter-2026-12-06/",
-        "note": "Artículo científico original: https://doi.org/10.1038/s41592-026-03358-6"
-      },
-      "tags": [
-        "microscopía",
-        "modelos fundacionales",
-        "biología celular"
-      ]
-    },
-    {
-      "id": "gemini-4-precios-y-live",
-      "category": "llm-eeuu",
-      "date": "2026-12-02",
-      "title": "Google duplica el precio de Gemini 4 Carbon y Argon y lista dos modelos Live",
-      "summary": "Terminó la tarifa de introducción: ambos modelos pasan de 2 y 10 dólares a 4 y 20 dólares por millón de tokens. Al día siguiente aparecieron gemini-4-live y gemini-4-live-translate.",
-      "body": [
-        "Según el seguimiento de QCode, el 1 de diciembre Google puso fin al precio de introducción de Gemini 4 Carbon y Argon, que pasaron de 2 dólares por millón de tokens de entrada y 10 de salida a 4 y 20 dólares respectivamente. Gemini 4 Neon se mantiene en 3 y 15 dólares.",
-        "El 2 de diciembre Google listó como disponibles los modelos gemini-4-live y gemini-4-live-translate. El mismo seguimiento registra el 8 de diciembre el lanzamiento del modelo de imágenes Nano Banana 3."
-      ],
-      "source": {
-        "name": "QCode",
-        "url": "https://qcode.cc/en/ai-model-releases-december-2026",
-        "note": "Seguimiento de terceros; conviene confirmar precios en la página oficial de Google."
-      },
-      "tags": [
-        "Google",
-        "Gemini 4",
-        "precios"
-      ]
-    },
-    {
-      "id": "cellgemma-celula-virtual",
-      "category": "medicina-genomica",
-      "date": "2026-12-01",
-      "title": "Google DeepMind publica CellGemma, un modelo abierto que predice cómo responden las células a un tratamiento",
-      "summary": "Entrenado con más de 564 millones de estados celulares, funciona en una sola GPU de estación de trabajo y se distribuye con licencia Apache 2.0.",
-      "body": [
-        "Google DeepMind presentó el 1 de diciembre CellGemma, un modelo abierto construido sobre Gemma 4 E4B que predice la respuesta de células humanas ante posibles tratamientos, según el boletín de AICell Lab.",
-        "El modelo fue entrenado con más de 564 millones de estados celulares, puede ejecutarse en una única GPU de estación de trabajo y se publica bajo licencia Apache 2.0.",
-        "DeepMind afirma que superó la referencia del promedio poblacional en las 32 evaluaciones de su banco de pruebas. El boletín advierte que el artículo que lo describe todavía no ha pasado por revisión de pares."
-      ],
-      "source": {
-        "name": "AICell Lab",
-        "url": "https://aicell.io/post/newsletter-2026-12-06/",
-        "note": "Anuncio oficial: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
-      },
-      "tags": [
-        "Google DeepMind",
-        "CellGemma",
-        "célula virtual"
-      ]
-    },
-    {
-      "id": "amazon-discovery-labs-laboratorios-roboticos",
-      "category": "ia-fisica",
-      "date": "2026-12-01",
-      "title": "Amazon destinará hasta 100 millones de dólares a laboratorios robóticos dirigidos por IA",
-      "summary": "Amazon Discovery Labs, anunciado en AWS re:Invent, usará laboratorios de Lila Sciences donde la IA propone experimentos y los robots los ejecutan, empezando por ciencia de materiales.",
-      "body": [
-        "Amazon anunció en AWS re:Invent la iniciativa Amazon Discovery Labs, con hasta 100 millones de dólares para laboratorios robóticos dirigidos por inteligencia artificial de la empresa Lila Sciences, según el boletín de AICell Lab.",
-        "El esquema funciona como un ciclo cerrado: la IA propone los experimentos, los robots los realizan y los resultados alimentan la siguiente decisión. Los primeros proyectos se centran en problemas de materiales."
-      ],
-      "source": {
-        "name": "AICell Lab",
-        "url": "https://aicell.io/post/newsletter-2026-12-06/",
-        "note": "Anuncio oficial: https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research"
-      },
-      "tags": [
-        "Amazon",
-        "laboratorios autónomos",
-        "robótica"
-      ]
-    },
-    {
-      "id": "deepseek-deepinfer-ascend",
-      "category": "llm-china",
-      "date": "2026-12-01",
-      "title": "DeepSeek libera DeepInfer, un marco de inferencia para los chips Ascend de Huawei",
-      "summary": "No es un modelo nuevo sino software de código abierto para ejecutar modelos sobre hardware chino, en una semana marcada por lanzamientos de MiniMax y Alibaba.",
-      "body": [
-        "DeepSeek publicó el 1 de diciembre DeepInfer, un marco de inferencia de código abierto diseñado para los procesadores Ascend de Huawei, según un reporte difundido por KuCoin.",
-        "El lanzamiento abrió una semana especialmente activa para los laboratorios chinos, que continuó con el modelo M4 de MiniMax y con los pesos abiertos de Qwen4-35B-A3B de Alibaba."
-      ],
-      "source": {
-        "name": "KuCoin News",
-        "url": "https://www.kucoin.com/news/flash/chinese-ai-models-make-breakthrough-amid-rising-global-challenges",
-        "note": "Reporte de terceros; no enlaza el anuncio oficial de DeepSeek."
-      },
-      "tags": [
-        "DeepSeek",
-        "Huawei Ascend",
-        "inferencia"
-      ]
-    },
-    {
-      "id": "anthropic-openai-pausas-entrenamiento",
-      "category": "llm-eeuu",
-      "date": "2026-11-30",
-      "title": "Anthropic aplaza a enero su próximo entrenamiento y OpenAI revela una pausa en septiembre",
-      "summary": "Dario Amodei anunció un retraso de al menos seis semanas en un nuevo ensayo; el mismo día, OpenAI contó que detuvo en septiembre el entrenamiento de sus modelos más capaces.",
-      "body": [
-        "En el ensayo «We Must Pace the Frontier, Part 2», publicado el 30 de noviembre, el director ejecutivo de Anthropic, Dario Amodei, comunicó que la próxima ronda de preentrenamiento de la compañía se retrasa al menos seis semanas, hasta enero, según el resumen semanal de Build Fast with AI.",
-        "Ese mismo día OpenAI publicó el ensayo «People must remain in control of the future», en el que reveló que en septiembre pausó el entrenamiento de sus modelos más capaces."
-      ],
-      "source": {
-        "name": "Build Fast with AI",
-        "url": "https://www.buildfastwithai.com/blogs/ai-weekly-recap-week-06-december-2026",
-        "note": "Resumen semanal de terceros; enlaza a los ensayos originales de Dario Amodei y de OpenAI."
-      },
-      "tags": [
-        "Anthropic",
-        "OpenAI",
-        "seguridad de IA"
-      ]
-    },
-    {
-      "id": "brasil-finep-investigacion-clinica-sus",
-      "category": "convocatorias",
-      "date": "2026-11-25",
-      "title": "Brasil: FINEP destina 120 millones de reales a investigación clínica para el sistema público de salud — registro hasta el 15 de enero",
-      "summary": "La convocatoria, solo para instituciones científicas y tecnológicas, incluye herramientas digitales e inteligencia artificial. Las propuestas se reciben hasta el 4 de marzo de 2027.",
-      "body": [
-        "La agencia brasileña FINEP publicó el 25 de noviembre de 2026 la convocatoria «Pesquisa Não Clínica e Clínica Estratégica para o SUS», con 120 millones de reales, según el listado de oportunidades de la Universidad Estatal de Campinas (Unicamp). Entre los temas admitidos figuran las herramientas digitales y la inteligencia artificial.",
-        "Solo pueden participar instituciones científicas y tecnológicas. El registro previo en el sistema SISGON vence el 15 de enero de 2027 a las 18:00 y las propuestas se reciben hasta el 4 de marzo de 2027 a las 18:00."
-      ],
-      "source": {
-        "name": "Unicamp (COCEN)",
-        "url": "https://www.cocen.unicamp.br/projetos/chamadas-oportunidades",
-        "note": "Listado universitario en portugués; no se consultó el edital de FINEP."
-      },
-      "tags": [
-        "Brasil",
-        "FINEP",
-        "salud digital",
-        "cierra 4 mar 2027"
-      ]
-    },
-    {
-      "id": "zhipu-glm-5-4-transformer-en-bucle",
-      "category": "llm-china",
-      "date": "2026-11-23",
-      "title": "Z.ai presenta GLM-5.4, su primer modelo de transformer en bucle",
-      "summary": "Los pesos aún no son abiertos: la empresa dice que los publicará tras un refuerzo de seguridad. La API cuesta 1,40 dólares por millón de tokens de entrada y 4,40 de salida.",
-      "body": [
-        "Z.ai (Zhipu) presentó GLM-5.4, que según el blog de Simon Willison es su primer modelo con arquitectura de transformer en bucle. Los pesos todavía no están disponibles; la empresa afirma que planea liberarlos después del refuerzo de seguridad necesario.",
-        "Al momento del anuncio, Willison solo pudo acceder al modelo a través del plan de programación de Z.ai. El seguimiento de QCode indica que la documentación de la API se publicó el 2 de diciembre, con un precio de 1,40 dólares por millón de tokens de entrada, 4,40 de salida y un contexto de un millón de tokens."
-      ],
-      "source": {
-        "name": "Simon Willison’s Weblog",
-        "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
-        "note": "La nota enlaza al anuncio oficial de Z.ai."
-      },
-      "tags": [
-        "Zhipu",
-        "Z.ai",
-        "GLM-5.4"
-      ]
-    },
-    {
-      "id": "chile-anid-startup-ctci-2027",
-      "category": "convocatorias",
-      "date": "2026-11-16",
-      "title": "Chile: ANID financia hasta 134,5 millones de pesos a startups de base científica — cierra el 14 de enero",
-      "summary": "Startup CTCI 2027 cubre hasta el 85 % del proyecto, y hasta el 90 % si es de regiones o lo lidera una mujer. Pueden postular empresas de hasta 10 años y también personas naturales.",
-      "body": [
-        "La Agencia Nacional de Investigación y Desarrollo de Chile (ANID) tiene abierta la convocatoria Startup CTCI 2027, dirigida a micro y pequeñas empresas de base científico-tecnológica constituidas en Chile con hasta 10 años de antigüedad, según Portal Innova. También pueden postular personas naturales, que deben constituir empresa dentro de los 30 días siguientes si resultan adjudicadas.",
-        "El fondo aporta hasta 134,5 millones de pesos chilenos por proyecto y financia hasta el 85 % del costo. El cofinanciamiento sube al 90 % para proyectos fuera de la Región Metropolitana o empresas lideradas por mujeres. Los proyectos duran 12 meses, con una prórroga de hasta seis.",
-        "Las postulaciones abrieron el 16 de noviembre de 2026 y cierran el 14 de enero de 2027. Los equipos necesitan al menos tres integrantes, y no pueden participar las empresas adjudicadas en 2026."
-      ],
-      "source": {
-        "name": "Portal Innova",
-        "url": "https://portalinnova.cl/startup-ctci-2027-abre-postulaciones-con-incentivo-para-proyectos-de-regiones/",
-        "note": "Nota de prensa. Las bases y la postulación están en el sitio de ANID (anid.cl), que no se consultó directamente."
-      },
-      "tags": [
-        "Chile",
-        "ANID",
-        "startups",
-        "cierra 14 ene 2027"
-      ]
-    },
-    {
-      "id": "brasil-cnpq-anr-salud-computacion",
-      "category": "convocatorias",
-      "date": "2026-10-26",
-      "title": "Brasil y Francia: CNPq y ANR financian proyectos conjuntos en IA, cómputo de alto rendimiento y salud — cierra el 31 de marzo",
-      "summary": "La convocatoria MCTI/CNPq/ANR nº 32/2026 seleccionará hasta cuatro proyectos de equipos brasileños y franceses, con hasta 1,5 millones de reales cada uno.",
-      "body": [
-        "El Consejo Nacional de Desarrollo Científico y Tecnológico de Brasil (CNPq) y la Agencia Nacional de Investigación de Francia (ANR) mantienen abierta la convocatoria pública MCTI/CNPq/ANR nº 32/2026, informó la Agencia FAPESP. Apoyará hasta cuatro proyectos conjuntos en dos áreas: Una Sola Salud y el llamado continuo digital, que abarca cómputo de alto rendimiento, inteligencia artificial y computación cuántica.",
-        "Cada propuesta puede solicitar hasta 1,5 millones de reales, solo para gastos de funcionamiento, con un plazo de ejecución de hasta 48 meses. El coordinador brasileño presenta la propuesta ante el CNPq y el francés envía una copia a la ANR.",
-        "Las inscripciones cierran el 31 de marzo de 2027."
-      ],
-      "source": {
-        "name": "Agência FAPESP",
-        "url": "https://agencia.fapesp.br/chamada-do-cnpq-vai-apoiar-projetos-em-saude-e-computacao/59466",
-        "note": "Nota en portugués; enlaza a la convocatoria oficial en gov.br/cnpq."
-      },
-      "tags": [
-        "Brasil",
-        "CNPq",
-        "cooperación internacional",
-        "cierra 31 mar 2027"
-      ]
-    },
-    {
-      "id": "kaggle-google-quantum-compilacion-circuitos",
-      "category": "convocatorias",
-      "date": "2026-10-22",
-      "title": "Kaggle y Google Quantum AI: 150.000 dólares por compilar circuitos cuánticos verificables — inscripción hasta el 13 de enero",
-      "summary": "El concurso pide métodos de búsqueda e IA para compilar circuitos cuánticos aplicados a química, energía de fusión y optimización. La entrega final cierra el 20 de enero de 2027.",
-      "body": [
-        "Google Quantum AI y Kaggle mantienen abierto el concurso «Verifiable Quantum Circuit Compilation», lanzado el 22 de octubre de 2026. Los participantes deben construir métodos de búsqueda y de inteligencia artificial para compilar circuitos cuánticos en problemas reales de química, energía de fusión y optimización.",
-        "Según el anuncio de Kaggle, la fecha límite para inscribirse y aceptar las reglas es el 13 de enero de 2027, y la entrega final cierra el 20 de enero de 2027 a las 23:59 UTC.",
-        "Listados de terceros sitúan la bolsa total en 150.000 dólares, con 50.000 para el primer lugar, 25.000 para el segundo y 10.000 para el tercero, además de premios por hitos intermedios."
-      ],
-      "source": {
-        "name": "Kaggle",
-        "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation",
-        "note": "Página oficial del concurso. No se pudo abrir directamente (carga por JavaScript); los datos provienen de su contenido indexado, así que conviene confirmar fechas y premios allí antes de participar. El desglose de premios viene de listados de terceros."
-      },
-      "tags": [
-        "Kaggle",
-        "computación cuántica",
-        "Google",
-        "cierra 20 ene 2027"
       ]
     }
   ]
