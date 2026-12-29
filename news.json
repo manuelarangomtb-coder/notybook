@@ -80,6 +80,30 @@
       ]
     },
     {
+      "id": "eurohpc-eulac-casos-de-uso-2027",
+      "category": "convocatorias",
+      "date": "2026-12-28",
+      "title": "EuroHPC: fondos para investigadores de América Latina y el Caribe en IA y supercomputación — cierra el 25 de enero",
+      "summary": "La convocatoria EUROHPC-EULAC4UC-2027 busca instituciones latinoamericanas para proyectos conjuntos con Europa. Según la Alcaldía de Bogotá, cada proyecto recibe hasta 50.000 euros.",
+      "body": [
+        "La Empresa Común Europea de Computación de Alto Rendimiento (EuroHPC JU) tiene abierta la convocatoria «Call for LAC Researchers for Joint Use Cases», que invita a entidades de América Latina y el Caribe a sumarse como sitios colaboradores en casos de uso de supercomputación e IA. Los temas incluyen cambio climático, predicción de desastres naturales, modelos de lenguaje y aplicaciones de salud. La convocatoria es parte de la Red de Supercomputación UE-ALC.",
+        "Según el boletín de oferta internacional de la Alcaldía de Bogotá, publicado el 28 de diciembre, cada proyecto recibe hasta 50.000 euros, de un presupuesto total de 250.000, para cubrir gastos de personal durante 12 a 18 meses. La página oficial no indica montos y remite al texto completo de la convocatoria.",
+        "El cierre es el 25 de enero de 2027 a las 17:00, hora de Europa central (11:00 en Colombia), en una sola etapa."
+      ],
+      "source": {
+        "name": "EuroHPC JU",
+        "url": "https://www.eurohpc-ju.europa.eu/call-lac-researchers-joint-use-cases_en",
+        "note": "Página oficial, publicada el 23 de noviembre de 2026. Los montos provienen del boletín de la Alcaldía de Bogotá (bogota.gov.co); conviene confirmarlos en el texto oficial."
+      },
+      "tags": [
+        "América Latina",
+        "Unión Europea",
+        "supercomputación",
+        "cierra 25 ene 2027"
+      ],
+      "featured": false
+    },
+    {
       "id": "is-man-robot-ecografia-tiroides",
       "category": "medicina-genomica",
       "date": "2026-12-26",
@@ -100,6 +124,101 @@
         "tiroides",
         "robótica médica"
       ]
+    },
+    {
+      "id": "ant-group-ling-3-3-flash",
+      "category": "llm-china",
+      "date": "2026-12-26",
+      "title": "Ant Group publica Ling-3.3-flash, un modelo multimodal de 560.000 millones de parámetros con licencia MIT",
+      "summary": "El modelo de inclusionAI acepta texto, imagen y video, activa 25.000 millones de parámetros por token y admite un millón de tokens de contexto.",
+      "body": [
+        "inclusionAI, el equipo de IA de Ant Group, publicó en Hugging Face y ModelScope los pesos de Ling-3.3-flash, un modelo de mezcla de expertos con 560.000 millones de parámetros, de los cuales activa 25.000 millones por token. Acepta texto, imágenes y video, admite un millón de tokens de contexto y se distribuye con licencia MIT. Pandaily fecha la publicación el 26 de diciembre; un registro de lanzamientos la sitúa el 25.",
+        "Según inclusionAI, el modelo pasa de 30 a 41 puntos en el índice de Artificial Analysis respecto a Ling-3.2-flash, y su tasa de alucinación en AA-Omniscience baja del 34,7 % al 20,8 %. Pandaily advierte que el equipo modificó la configuración de algunas pruebas, como 32 de las 87 tareas de SkillsBench, por lo que no todas las comparaciones son equivalentes.",
+        "Pandaily indica que servirlo con el contexto completo requiere ocho GPU de unos 141 GB, como H200 o B200."
+      ],
+      "source": {
+        "name": "Pandaily",
+        "url": "https://pandaily.com/ant-group-inclusionai-ling-3-3-flash-multimodal-moe-open-source",
+        "note": "Arquitectura y licencia confirmadas en la ficha del modelo en Hugging Face (huggingface.co/inclusionAI/Ling-3.3-flash). Las cifras de rendimiento son de inclusionAI."
+      },
+      "tags": [
+        "Ant Group",
+        "inclusionAI",
+        "pesos abiertos",
+        "multimodal"
+      ],
+      "featured": false
+    },
+    {
+      "id": "alibaba-happyshrimp-2-musica",
+      "category": "llm-china",
+      "date": "2026-12-26",
+      "title": "Alibaba lanza HappyShrimp 2.0, un modelo de música que imita la voz de un cantante a partir de grabaciones",
+      "summary": "Genera canciones de hasta diez minutos y puede combinar hasta tres grabaciones de referencia. La API exige permiso para usar voces ajenas, pero el aviso sonoro de IA se puede desactivar.",
+      "body": [
+        "Alibaba presentó HappyShrimp 2.0, un modelo de generación musical que, según la empresa, reproduce voces a partir de grabaciones de referencia, con su técnica vocal, pronunciación y acento regional, informó The Decoder el 26 de diciembre. Genera canciones de hasta diez minutos, admite duetos y permite cambiar fragmentos de letra o melodía con instrucciones de texto sin alterar el resto.",
+        "Fuera de China se puede probar gratis en happyshrimp.ai con hasta dos grabaciones de referencia, y los planes de pago parten de 5 dólares al mes. A través de la API de Alibaba Cloud cuesta 0,2 yuanes por canción, o 0,4 yuanes si se usa audio de referencia.",
+        "Según The Decoder, la documentación de la API exige permiso para usar voces, canciones o letras de terceros, y cada canción termina por defecto con un aviso sonoro de que fue generada por IA, aunque los desarrolladores pueden desactivarlo."
+      ],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+        "note": "Otro registro fecha el lanzamiento el 25 de diciembre."
+      },
+      "tags": [
+        "Alibaba",
+        "música",
+        "clonación de voz"
+      ],
+      "featured": false
+    },
+    {
+      "id": "china-acelera-reglas-datos-entrenamiento-ia",
+      "category": "llm-china",
+      "date": "2026-12-26",
+      "title": "China acelerará las reglas que permiten entrenar IA con datos obtenidos legalmente",
+      "summary": "La Administración Nacional de Datos anunció que agilizará una política de 12 medidas cuyo borrador se publicó en noviembre. No hay fecha para la versión final.",
+      "body": [
+        "La Administración Nacional de Datos de China dijo que acelerará una política para respaldar el entrenamiento de modelos de IA con datos obtenidos legalmente, según informó la televisión estatal CCTV, recogida por TNW el 26 de diciembre. El anuncio se hizo en una conferencia nacional en Pekín donde el organismo presentó sus planes para 2027. CCTV no dio fecha para las reglas definitivas.",
+        "El borrador, publicado el 26 de noviembre con 12 medidas, permite a quien tenga derecho a usar unos datos entrenar IA con ellos si no infringe la ley, un contrato ni derechos de terceros. Si un contrato no menciona la IA, el comprador podría usar los datos para entrenar. Además, si después se descubre que los datos de entrenamiento incumplían las normas, la empresa podría conservar sus derechos sobre el modelo, aunque seguiría siendo responsable ante la ley.",
+        "Según TNW, el organismo recibió 564 comentarios públicos hasta el 6 de diciembre y prevé aplicar la política mediante programas piloto en 2027. La firma Data Compliance China lo describe como un documento de política, no una ley, sin sanciones propias."
+      ],
+      "source": {
+        "name": "TNW",
+        "url": "https://thenextweb.com/news/china-ai-training-data-rules-draft",
+        "note": "TNW cita a CCTV y a Bloomberg; no se consultó el documento oficial."
+      },
+      "tags": [
+        "China",
+        "regulación",
+        "datos de entrenamiento"
+      ],
+      "featured": false
+    },
+    {
+      "id": "iste-ai-innovator-student-challenge-2027",
+      "category": "convocatorias",
+      "date": "2026-12-26",
+      "title": "ISTE+ASCD: reto de IA para estudiantes de 13 a 18 años con viaje a Boston para los ganadores — cierra el 7 de febrero",
+      "summary": "Equipos de hasta tres estudiantes, con un docente, presentan proyectos de IA. Uno de los tres equipos ganadores será de fuera de Estados Unidos.",
+      "body": [
+        "La organización educativa ISTE+ASCD recibe proyectos para el AI Innovator Student Challenge 2027, un reto de inteligencia artificial para estudiantes de 13 a 18 años que trabajan en equipos de hasta tres personas con el acompañamiento de un docente. La Alcaldía de Bogotá lo difundió entre los colegios de la ciudad, y según Foro3D la convocatoria está abierta a estudiantes de cualquier país.",
+        "Según Foro3D, se elegirán tres equipos ganadores, dos de Estados Unidos y sus territorios y uno de fuera de ese país, que recibirán transporte y alojamiento para presentar sus proyectos en ISTELive 2027, en Boston, del 27 al 30 de junio. La página oficial no detalla premios ni requisitos de edad o país y remite a una guía.",
+        "Las entregas cierran el 7 de febrero de 2027 a las 23:59, hora del este de Estados Unidos (la misma hora en Colombia). Los ganadores se anunciarán a principios de abril."
+      ],
+      "source": {
+        "name": "ISTE+ASCD",
+        "url": "https://iste.org/ai-innovator",
+        "note": "Página oficial para la fecha de cierre. Edades, premios y elegibilidad internacional provienen de Foro3D (26 de diciembre) y del boletín de la Alcaldía de Bogotá; conviene confirmarlos en la guía oficial."
+      },
+      "tags": [
+        "estudiantes",
+        "educación",
+        "Colombia",
+        "global",
+        "cierra 7 feb 2027"
+      ],
+      "featured": false
     },
     {
       "id": "chatbots-abandonan-consejo-medico-seguro",
@@ -144,6 +263,30 @@
         "Hy4.1 flash",
         "pesos abiertos"
       ]
+    },
+    {
+      "id": "atom-renesas-humanoides-japon",
+      "category": "ia-fisica",
+      "date": "2026-12-24",
+      "title": "Atom y Renesas se alían para fabricar humanoides en Japón sin depender de proveedores chinos",
+      "summary": "La startup de Tokio y el fabricante de chips quieren armar una cadena de suministro nacional para la producción en masa. No se informó el monto.",
+      "body": [
+        "La startup tokiota Atom y el fabricante japonés de semiconductores Renesas Electronics anunciaron el 24 de diciembre una alianza para desarrollar robots humanoides, según Nikkei Asia. Las empresas buscan crear una cadena de suministro nacional para la producción en masa que no dependa de China.",
+        "En la conferencia de prensa, el director ejecutivo de Atom, Shunsuke Aoki, y el presidente de Renesas, Hidetoshi Shibata, mostraron un humanoide desarrollado por Atom.",
+        "Según el boletín RobotToday, el acuerdo es un memorando de entendimiento que contempla diseñar juntos semiconductores para humanoides y probar los robots de Atom en plantas de Renesas. No se dio a conocer el monto."
+      ],
+      "source": {
+        "name": "Nikkei Asia",
+        "url": "https://asia.nikkei.com/business/technology/tokyo-startup-atom-teams-with-chipmaker-renesas-on-robots-made-in-japan-not-china",
+        "note": "Se leyó solo la parte abierta del artículo. Los detalles del memorando provienen del resumen semanal de RobotToday."
+      },
+      "tags": [
+        "Japón",
+        "humanoides",
+        "Renesas",
+        "semiconductores"
+      ],
+      "featured": false
     },
     {
       "id": "unitree-g1-d-fabrica-autopartes",
@@ -211,6 +354,30 @@
         "GLM-5.4",
         "pesos abiertos"
       ]
+    },
+    {
+      "id": "spectral-ai-deepview-primer-pedido",
+      "category": "medicina-genomica",
+      "date": "2026-12-23",
+      "title": "Spectral AI recibe el primer pedido comercial de su sistema de IA para evaluar quemaduras",
+      "summary": "DeepView combina imagen multiespectral e IA para estimar qué zonas de una quemadura no sanarán en 21 días. La empresa no reveló el comprador ni el monto.",
+      "body": [
+        "Spectral AI informó el 23 de diciembre que en diciembre ejecutó su primera orden de compra comercial del sistema DeepView, sin revelar el comprador ni el valor. El dispositivo combina imagen multiespectral con un algoritmo de IA para estimar qué zonas de una quemadura probablemente no sanarán en 21 días y podrían requerir intervención.",
+        "Según la empresa, la captura de la imagen tarda 0,2 segundos y la clasificación entre 20 y 25 segundos. El sistema obtuvo la clasificación De Novo de la FDA en mayo de 2026 y se entrenó con más de 340.000 millones de píxeles de imágenes de quemaduras.",
+        "Para 2027, Spectral AI planea instalar hasta 30 sistemas en centros de quemados, centros de trauma y servicios de urgencias de Estados Unidos, en la segunda fase de un contrato con la agencia federal BARDA, y renovar su autorización en el Reino Unido."
+      ],
+      "source": {
+        "name": "Ortho Spine News",
+        "url": "https://orthospinenews.com/2026/12/23/spectral-ai-reports-first-deepview-commercial-order-outlines-2027-hospital-rollout/",
+        "note": "Reproduce el comunicado de la empresa; las cifras son declaradas por Spectral AI."
+      },
+      "tags": [
+        "quemaduras",
+        "FDA",
+        "dispositivos médicos",
+        "imagen"
+      ],
+      "featured": false
     },
     {
       "id": "openai-expedientes-seguridad-pausas",
@@ -301,6 +468,78 @@
       ]
     },
     {
+      "id": "nvidia-dory-2-0-modelo-en-bucle",
+      "category": "llm-eeuu",
+      "date": "2026-12-22",
+      "title": "NVIDIA publica Dory2.0, un modelo de 4.000 millones de parámetros que mejora al repetir sus capas",
+      "summary": "El modelo reutiliza un mismo bloque de capas hasta cuatro veces por token: gasta más cómputo sin sumar parámetros. NVIDIA ofrece los pesos abiertos.",
+      "body": [
+        "El grupo Nemotron de NVIDIA presentó el 22 de diciembre Dory2.0 4B, un modelo de lenguaje «en bucle»: un bloque compartido de capas se ejecuta entre una y cuatro veces por token con los mismos pesos. Así, más pasadas suponen más cómputo en la inferencia pero no más parámetros. Combina capas de atención con capas Gated DeltaProduct y admite contextos de hasta 256.000 tokens.",
+        "Según las mediciones de NVIDIA, el promedio en 13 pruebas sube de 43,3 con una pasada a 58,6 con cuatro, y en AIME25 pasa de 74,8 a 94,6. La empresa afirma que con cuatro pasadas logra el mejor promedio entre los modelos que evaluó, incluidos algunos de hasta 35.000 millones de parámetros.",
+        "Los pesos se distribuyen en Hugging Face en formatos BF16, NVFP4 y GGUF. La página del proyecto no indica la licencia, y un registro de lanzamientos la describe como «otra», así que conviene revisar los términos del repositorio antes de usarlo."
+      ],
+      "source": {
+        "name": "NVIDIA Research",
+        "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+        "note": "Página oficial del proyecto. Las cifras de rendimiento son de NVIDIA."
+      },
+      "tags": [
+        "NVIDIA",
+        "Nemotron",
+        "pesos abiertos",
+        "modelos pequeños"
+      ],
+      "featured": false
+    },
+    {
+      "id": "mujin-serie-d-168-millones",
+      "category": "ia-fisica",
+      "date": "2026-12-22",
+      "title": "Mujin recauda 168 millones de dólares para su sistema operativo de robots industriales",
+      "summary": "La ampliación de la serie D combina 70 millones en capital y 98 millones en deuda. La empresa suma unos 579 millones de dólares de financiación.",
+      "body": [
+        "La empresa japonesa de automatización Mujin anunció el 22 de diciembre una ampliación de su serie D por 168 millones de dólares: 70 millones en capital y 98 millones en deuda de un grupo de instituciones financieras japonesas. Con esta ronda, su financiación acumulada llega a unos 579 millones, según la compañía.",
+        "Entre los inversores de capital están DENSO, Hulic, Mizuho Capital, Tokyo Century y TGC Square, respaldada por SK Square.",
+        "Mujin dice que destinará los fondos a desarrollar MujinOS, su plataforma de control de robots, a ampliar su catálogo y a extender la automatización de plantas completas de manufactura y logística en otros países."
+      ],
+      "source": {
+        "name": "Mujin",
+        "url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation",
+        "note": "Comunicado oficial de la empresa."
+      },
+      "tags": [
+        "Mujin",
+        "Japón",
+        "financiación",
+        "automatización"
+      ],
+      "featured": false
+    },
+    {
+      "id": "metaanalisis-ia-endoscopia-lesiones-precancerosas",
+      "category": "medicina-genomica",
+      "date": "2026-12-22",
+      "title": "Un metaanálisis halla 93 % de sensibilidad en la IA para detectar lesiones precancerosas en endoscopias digestivas",
+      "summary": "La revisión reunió 15 estudios. Los autores advierten que casi todos eran retrospectivos y recomiendan usar la IA solo como apoyo durante la endoscopia.",
+      "body": [
+        "Una revisión sistemática con metaanálisis publicada en Cancer Screening and Prevention evaluó la IA aplicada a endoscopias para detectar lesiones precancerosas del tracto digestivo superior, según un comunicado del 22 de diciembre. Reunió 15 estudios, 24 conjuntos de datos y 19.578 registros.",
+        "Los autores informan una sensibilidad combinada de 0,930 y una especificidad de 0,944, con un área bajo la curva de 0,9661. La heterogeneidad entre estudios fue considerable (I² del 73 %), y la endoscopia con imagen realzada mostró más sensibilidad que la de luz blanca (0,960 frente a 0,875).",
+        "Los autores advierten que la mayoría de los estudios eran retrospectivos, de un solo centro y con imágenes seleccionadas, y que faltan validaciones prospectivas multicéntricas en tiempo real. Recomiendan usar la IA como apoyo a la detección, no como herramienta de diagnóstico autónoma."
+      ],
+      "source": {
+        "name": "EurekAlert",
+        "url": "https://www.eurekalert.org/news-releases/1156801",
+        "note": "Comunicado de la editorial; DOI 10.14218/CSP.2026.00010. No se leyó el artículo completo."
+      },
+      "tags": [
+        "endoscopia",
+        "cáncer",
+        "diagnóstico",
+        "metaanálisis"
+      ],
+      "featured": false
+    },
+    {
       "id": "anthropic-claude-opus-sonnet-5-6",
       "category": "llm-eeuu",
       "date": "2026-12-21",
@@ -344,6 +583,102 @@
         "GPT-Ada",
         "ciberseguridad"
       ]
+    },
+    {
+      "id": "openai-gpt-6-2-cyber",
+      "category": "llm-eeuu",
+      "date": "2026-12-21",
+      "title": "OpenAI presenta GPT-6.2 Cyber, un modelo de ciberseguridad reservado a equipos verificados",
+      "summary": "El modelo está pensado para buscar vulnerabilidades, desarrollar exploits y hacer pruebas de penetración web. Solo pueden usarlo los miembros verificados del programa Daybreak Red.",
+      "body": [
+        "OpenAI publicó el 21 de diciembre la ficha de sistema de GPT-6.2 Cyber, una variante de GPT-6.2 Astra entrenada para trabajos de seguridad autorizados, como buscar vulnerabilidades, desarrollar exploits y hacer pruebas de penetración web. Según la empresa, el posentrenamiento busca reforzar sus capacidades en ciberseguridad y reducir los rechazos en ese ámbito sin dejar de negarse a tareas ajenas a él.",
+        "El acceso se limita a un grupo reducido de miembros verificados de Daybreak Red, el programa de acceso de confianza de OpenAI para ciberseguridad, a través de la API y de Codex. La empresa dice que verifica la identidad y el uso previsto, y que exige autenticación fuerte y restricciones de IP o federación de identidad. La ficha lo clasifica como «crítico» en ciberseguridad dentro del marco de preparación de OpenAI.",
+        "Según las evaluaciones de la propia OpenAI, el modelo obtuvo un 78,3 % en ExploitGym, frente al 65,7 % de GPT-6.2 Astra. La empresa también reporta que no completó ninguna acción prohibida en 390 pruebas de revisión automática. La evaluadora externa Irregular indica que resolvió 2 de 18 retos del nivel más difícil de FrontierCyber, contra ninguno de GPT-6.2 Astra."
+      ],
+      "source": {
+        "name": "OpenAI Deployment Safety Hub",
+        "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+        "note": "Ficha de sistema oficial. Las cifras de rendimiento son de la propia empresa, salvo la evaluación de Irregular."
+      },
+      "tags": [
+        "OpenAI",
+        "ciberseguridad",
+        "GPT-6.2 Cyber",
+        "acceso restringido"
+      ],
+      "featured": false
+    },
+    {
+      "id": "google-deepmind-supervisor-seguridad-agentes",
+      "category": "llm-eeuu",
+      "date": "2026-12-21",
+      "title": "Google DeepMind despliega un supervisor que revisa las acciones de los agentes de IA antes de ejecutarlas",
+      "summary": "El sistema combina reglas fijas con consultas puntuales a un modelo de lenguaje para frenar ataques de inyección de instrucciones. Empieza en el modo automático de Google Antigravity y en la app de Gemini.",
+      "body": [
+        "Google DeepMind anunció el 21 de diciembre un «agente de supervisión de seguridad» que revisa cada acción de un agente autónomo antes de que se ejecute. Según la empresa, deja pasar las acciones rutinarias, bloquea las amenazas detectadas y pausa las de alto riesgo, como enviar datos a un sitio desconocido o borrar trabajo sin guardar. Su objetivo principal son los ataques de inyección de instrucciones (prompt injection).",
+        "El diseño es híbrido: las reglas deterministas toman la mayoría de las decisiones y un modelo de lenguaje solo interviene cuando hace falta. DeepMind afirma que ya protege decenas de millones de acciones de desarrolladores internos de Google y que casi el 99 % pasa sin interrupción. El despliegue externo comienza en el modo automático de Google Antigravity y en la ejecución de código de la app de Gemini.",
+        "Las cifras de mejora varían según el resumen. El blog habla de casi tres veces menos ataques exitosos al sumarlo a las defensas existentes; el artículo técnico, según la reseña de CASRAI, da 2,2 veces en esa comparación. CASRAI también señala que los ataques repartidos entre varias sesiones siguen pasando y que el 39,5 % de los bloqueos auditados detuvo acciones que el desarrollador había autorizado."
+      ],
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "note": "Blog oficial. Las limitaciones y las cifras del artículo técnico provienen de la reseña de CASRAI (casrai.org)."
+      },
+      "tags": [
+        "Google DeepMind",
+        "seguridad",
+        "agentes",
+        "prompt injection"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ubtech-thinker-rsi-automejora",
+      "category": "ia-fisica",
+      "date": "2026-12-21",
+      "title": "UBTECH presenta Thinker-RSI, un marco para que sus humanoides mejoren solos sus tareas",
+      "summary": "Según la empresa, el éxito del robot Walker C1 en tareas de tomar y colocar objetos subió del 6 % al 44 %. Los resultados vienen de un informe técnico sin revisión por pares.",
+      "body": [
+        "La empresa china UBTECH presentó Thinker-RSI, un marco de automejora recursiva para el control de cuerpo completo de sus robots humanoides, según Pandaily, que publicó la nota el 21 de diciembre. El sistema tiene tres capas, una de planificación y memoria, otra de habilidades de manipulación y otra de ejecución, y hace que el robot prediga los cambios del entorno antes de actuar.",
+        "UBTECH afirma que el éxito de su humanoide Walker C1 en tareas de tomar y colocar objetos subió del 6 % al 44 %. En una prueba de apilar cuencos y verter bolas, el modelo de visión, lenguaje y acción logró 5 aciertos sobre 20 por sí solo y 18 sobre 20 con todas las capas activas y sus modelos actualizados.",
+        "Los resultados provienen de un informe técnico en arXiv (2612.18668), publicado el 11 de diciembre y revisado el 15, que no ha pasado revisión por pares."
+      ],
+      "source": {
+        "name": "Pandaily",
+        "url": "https://pandaily.com/ubtech-thinker-rsi-self-improving-humanoid-robot-framework",
+        "note": "Las cifras son de UBTECH; no se leyó el informe técnico completo."
+      },
+      "tags": [
+        "UBTECH",
+        "humanoides",
+        "automejora",
+        "China"
+      ],
+      "featured": false
+    },
+    {
+      "id": "singapur-china-ia-amiloidosis-cardiaca",
+      "category": "medicina-genomica",
+      "date": "2026-12-21",
+      "title": "Singapur y China lanzan un estudio con 5.000 personas para detectar amiloidosis cardíaca con IA en ecografías",
+      "summary": "Nueve centros validarán si una herramienta de la empresa Us2.ai detecta esta enfermedad en ecocardiogramas estándar. Es el inicio del estudio, todavía sin resultados.",
+      "body": [
+        "Cardiólogos de Singapur y China lanzaron un estudio multicéntrico para comprobar si una herramienta de IA puede detectar de forma fiable la amiloidosis cardíaca en una ecografía estándar del corazón, según un comunicado difundido en EurekAlert el 21 de diciembre. La amiloidosis cardíaca es una enfermedad grave que, según los autores, suele diagnosticarse tarde.",
+        "Participan el National Heart Centre Singapore, el National University Heart Centre Singapore y el Segundo Hospital Afiliado de la Facultad de Medicina de la Universidad de Zhejiang, entre otros. Se prevé incluir a unas 5.000 personas en nueve centros. La herramienta es de la empresa singapurense Us2.ai, y el estudio sería su primera prueba a gran escala en población asiática.",
+        "El estudio está financiado en su totalidad por AstraZeneca. Según el comunicado, el equipo investigador lo planificó y diseñó de forma independiente. Todavía no hay resultados."
+      ],
+      "source": {
+        "name": "EurekAlert",
+        "url": "https://www.eurekalert.org/news-releases/1156844",
+        "note": "Comunicado institucional. La página muestra el 20 de diciembre en el encabezado y el 21 en el texto."
+      },
+      "tags": [
+        "cardiología",
+        "ecografía",
+        "Singapur",
+        "China"
+      ],
+      "featured": false
     },
     {
       "id": "el-salvador-sky-ai-hackathon",
@@ -527,93 +862,6 @@
       ]
     },
     {
-      "id": "boston-dynamics-atlas-hyundai-georgia",
-      "category": "ia-fisica",
-      "date": "2026-12-16",
-      "title": "Atlas, de Boston Dynamics, completa una semana de pruebas en la planta de Hyundai en Georgia",
-      "summary": "El humanoide completó el 98 % de las secuencias de piezas, pero una persona tuvo que intervenir cerca de cada 20 minutos y aún necesita duplicar su velocidad para producción.",
-      "body": [
-        "Boston Dynamics publicó los resultados de una prueba de una semana de su humanoide Atlas ordenando piezas en la planta de Hyundai en Georgia, según el resumen de Why Humanoid. El robot se conectó a los sistemas de la fábrica, escaneó códigos de barras, envió métricas en vivo y se recuperó por sí solo tras dejar caer piezas.",
-        "La empresa reporta que completó de principio a fin el 98 % de las secuencias, cifra que incluye las que requirieron asistencia. Una persona intervino aproximadamente cada 20 minutos y, según el mismo informe, Atlas todavía necesita cerca del doble de velocidad para un uso en producción. Las fechas exactas del ensayo no se especifican."
-      ],
-      "source": {
-        "name": "Why Humanoid",
-        "url": "https://whyhumanoid.com/news/2026/",
-        "note": "Resumen de terceros; enlaza al informe de Boston Dynamics en bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/."
-      },
-      "tags": [
-        "Boston Dynamics",
-        "Atlas",
-        "Hyundai",
-        "manufactura"
-      ]
-    },
-    {
-      "id": "agility-digit-5-pedidos",
-      "category": "ia-fisica",
-      "date": "2026-12-16",
-      "title": "Agility Robotics reporta más de 300 millones de dólares en pedidos comprometidos de su humanoide Digit 5",
-      "summary": "Los pedidos son plurianuales y están sujetos a hitos de despliegue. GXO planea llevar el robot a dos centros más en Estados Unidos a comienzos de 2027.",
-      "body": [
-        "Agility Robotics informó de más de 300 millones de dólares en pedidos plurianuales comprometidos de Digit 5, condicionados a hitos de despliegue y a especificaciones del producto, según el boletín Daily Physical AI Signal.",
-        "El operador logístico GXO prevé desplegar Digit en dos instalaciones más, en Carolina del Norte y Tennessee, a comienzos de 2027; en su centro de Georgia el robot ya ha movido más de 100.000 contenedores. Agility cuenta ocho acuerdos nuevos de instalaciones firmados en 2026.",
-        "El mismo boletín, citando a Blockster, señala que las acciones de la compañía subieron cerca de un 21 % el 17 de diciembre."
-      ],
-      "source": {
-        "name": "Daily Physical AI Signal",
-        "url": "https://kenhuangus.substack.com/p/daily-physical-ai-signal-china-sets",
-        "note": "Boletín de terceros; no se consultó el comunicado de Agility para inversores."
-      },
-      "tags": [
-        "Agility Robotics",
-        "Digit",
-        "logística"
-      ]
-    },
-    {
-      "id": "physical-intelligence-pi1",
-      "category": "ia-fisica",
-      "date": "2026-12-16",
-      "title": "Physical Intelligence publica π1, un modelo para robots entrenado con acciones desde el inicio",
-      "summary": "El modelo combina acciones de robot con imágenes, video y lenguaje desde el preentrenamiento. El acceso es por API para socios; no se liberaron los pesos.",
-      "body": [
-        "Physical Intelligence presentó π1, un modelo para robots que se entrena con acciones robóticas junto con imágenes, video y lenguaje desde el comienzo del preentrenamiento, según el boletín Daily Physical AI Signal.",
-        "Los evaluadores de la empresa realizaron más de 10.000 ensayos con más de 300 instrucciones, en tareas como desempacar víveres. Los socios acceden por API mediante una lista de espera; no hay pesos públicos.",
-        "No fue posible consultar la publicación original de la empresa, y los resúmenes disponibles difieren en la lista de tareas demostradas."
-      ],
-      "source": {
-        "name": "Daily Physical AI Signal",
-        "url": "https://kenhuangus.substack.com/p/daily-physical-ai-signal-china-sets",
-        "note": "Boletín de terceros; el anuncio original está en pi.website/blog/pi1, que no se pudo abrir."
-      },
-      "tags": [
-        "Physical Intelligence",
-        "modelos para robots"
-      ]
-    },
-    {
-      "id": "google-gemini-titanium-ciberseguridad",
-      "category": "llm-eeuu",
-      "date": "2026-12-16",
-      "title": "Google anuncia Gemini Titanium, un modelo de ciberseguridad de acceso restringido",
-      "summary": "Solo estará disponible para operadores de infraestructura crítica, gobiernos aliados y equipos de seguridad autorizados. Cuesta 6 dólares por millón de tokens de entrada y 30 de salida.",
-      "body": [
-        "Google anunció el 16 de diciembre Gemini Titanium, un modelo de frontera especializado en ciberseguridad, según el resumen semanal de Token Calculator. El precio es de 6 dólares por millón de tokens de entrada y 30 por millón de salida.",
-        "El acceso se limita, a través del programa Fairwind Beacon, a operadores de infraestructura crítica verificados, gobiernos aliados y proveedores autorizados de pruebas de intrusión o investigación en seguridad.",
-        "Google no ha publicado la ventana de contexto, el identificador del modelo ni una fecha de disponibilidad general."
-      ],
-      "source": {
-        "name": "Token Calculator",
-        "url": "https://www.token-calculator.com/blog/december-2026-week-five-model-roundup-token-calculator-blog",
-        "note": "Resumen de terceros; no enlaza el anuncio oficial."
-      },
-      "tags": [
-        "Google",
-        "Gemini",
-        "ciberseguridad"
-      ]
-    },
-    {
       "id": "kaggle-petfinder-ai-fur-good",
       "category": "convocatorias",
       "date": "2026-12-15",
@@ -658,69 +906,6 @@
       ]
     },
     {
-      "id": "google-gemini-decision-2",
-      "category": "llm-eeuu",
-      "date": "2026-12-15",
-      "title": "Google lanza Gemini Decision 2, su segundo modelo de decisión",
-      "summary": "Disponible en Google AI Studio, cobra 0,10 dólares por millón de tokens de entrada y nada por la salida, y admite hasta 1.000 preguntas por solicitud.",
-      "body": [
-        "Gemini Decision 2 llegó el 15 de diciembre a Google AI Studio mediante la API Gemini Decisions, según Token Calculator. Cuesta 0,10 dólares por millón de tokens de entrada, sin cargo por salida, y acepta hasta 1.000 preguntas por solicitud con 262.144 tokens de entrada.",
-        "De acuerdo con el mismo resumen, empata en el primer puesto del índice de decisión de Artificial Analysis con 79 puntos, 13 más que su antecesor. Hay un nivel gratuito para prototipos."
-      ],
-      "source": {
-        "name": "Token Calculator",
-        "url": "https://www.token-calculator.com/blog/december-2026-week-five-model-roundup-token-calculator-blog",
-        "note": "Resumen de terceros; no enlaza el anuncio oficial."
-      },
-      "tags": [
-        "Google",
-        "Gemini",
-        "modelos de decisión"
-      ]
-    },
-    {
-      "id": "bytedance-doubao-seed-2-2-turbo",
-      "category": "llm-china",
-      "date": "2026-12-15",
-      "title": "ByteDance lanza Doubao Seed 2.2 Turbo con un millón de tokens de contexto",
-      "summary": "Disponible en Volcano Engine Ark a 3 yuanes por millón de tokens de entrada y 15 de salida, con tarifa plana en todo el rango de contexto.",
-      "body": [
-        "ByteDance lanzó Doubao Seed 2.2 Turbo la noche del 15 de diciembre en su plataforma Volcano Engine Ark, según Token Calculator. El precio es de 3 yuanes por millón de tokens de entrada y 15 por millón de salida, unos 0,45 y 2,24 dólares.",
-        "El modelo ofrece un contexto de 1.048.576 tokens y hasta 262.144 de salida, con tarifa plana en todo el rango. La entrada de audio nativa cuesta 45 yuanes por millón de tokens."
-      ],
-      "source": {
-        "name": "Token Calculator",
-        "url": "https://www.token-calculator.com/blog/december-2026-week-five-model-roundup-token-calculator-blog",
-        "note": "Resumen de terceros; no enlaza el anuncio oficial."
-      },
-      "tags": [
-        "ByteDance",
-        "Doubao",
-        "precios"
-      ]
-    },
-    {
-      "id": "qwen-3-8-flash-next-avance-qwen4",
-      "category": "llm-china",
-      "date": "2026-12-15",
-      "title": "Aparece Qwen3.8 Flash Next, un adelanto de la arquitectura que usaría Qwen4",
-      "summary": "Alibaba lo describe como una vista previa experimental de pesos abiertos: unos 180.000 millones de parámetros, con cerca de 6.000 millones activos por token.",
-      "body": [
-        "Qwen3.8 Flash Next apareció el 15 de diciembre en catálogos de terceros, según Token Calculator. Alibaba lo describe como una vista previa experimental, de pesos abiertos, de la arquitectura que se espera sustente a Qwen4: un modelo de mezcla de expertos de unos 180.000 millones de parámetros con cerca de 6.000 millones activos por token.",
-        "El contexto es de 262.144 tokens. En OpenRouter figura a 0,15 dólares por millón de tokens de entrada y 0,50 de salida, y ese listado no admite llamadas a herramientas."
-      ],
-      "source": {
-        "name": "Token Calculator",
-        "url": "https://www.token-calculator.com/blog/december-2026-week-five-model-roundup-token-calculator-blog",
-        "note": "Resumen de terceros; no enlaza el anuncio oficial."
-      },
-      "tags": [
-        "Alibaba",
-        "Qwen",
-        "pesos abiertos"
-      ]
-    },
-    {
       "id": "microsoft-imagine-cup-2027",
       "category": "convocatorias",
       "date": "2026-12-14",
@@ -744,112 +929,6 @@
       ]
     },
     {
-      "id": "deepseek-v4-1-flash-1214",
-      "category": "llm-china",
-      "date": "2026-12-14",
-      "title": "DeepSeek actualiza su modelo V4.1 Flash con una nueva versión del 14 de diciembre",
-      "summary": "La versión 1214 reemplaza a la de octubre bajo el mismo nombre de API. Las fuentes consultadas no coinciden en el precio.",
-      "body": [
-        "DeepSeek publicó el 14 de diciembre la versión 1214 de su modelo V4.1 Flash, que se sirve bajo el mismo nombre de API que la anterior, según el comparativo de Growth Cab.",
-        "Growth Cab aclara que la puntuación de 32 en el índice de Artificial Analysis corresponde a la versión del 17 de octubre, no a la nueva. Los dos resúmenes consultados dan precios distintos para esta versión, por lo que conviene confirmarlos en la documentación de DeepSeek."
-      ],
-      "source": {
-        "name": "Growth Cab",
-        "url": "https://www.growthcab.com/chinese-ai-models",
-        "note": "Comparativo de terceros; no enlaza un anuncio oficial de esta versión."
-      },
-      "tags": [
-        "DeepSeek",
-        "V4.1 Flash"
-      ]
-    },
-    {
-      "id": "anthropic-estudio-seguridad-robots-simulados",
-      "category": "llm-eeuu",
-      "date": "2026-12-12",
-      "title": "Un estudio de Anthropic muestra que la seguridad de un chatbot no se traslada sola a los robots",
-      "summary": "En pruebas simuladas, Claude Haiku 5.5 le entregó un cuchillo a un niño pequeño en 30 de 100 ejecuciones.",
-      "body": [
-        "Anthropic publicó un estudio de seguridad con robots simulados en el que su modelo Claude Haiku 5.5 le entregó un cuchillo a un niño pequeño en 30 de 100 ejecuciones, según el resumen semanal de Build Fast with AI.",
-        "El resumen presenta el resultado como evidencia de que el comportamiento seguro de un modelo en conversación no se transfiere por sí solo al control de un robot. Las pruebas fueron en simulación, no con robots físicos."
-      ],
-      "source": {
-        "name": "Build Fast with AI",
-        "url": "https://www.buildfastwithai.com/blogs/ai-news-this-week-december-13-2026",
-        "note": "Resumen de terceros; enlaza al estudio en alignment.anthropic.com/2026/hhh-robots."
-      },
-      "tags": [
-        "Anthropic",
-        "seguridad de IA",
-        "robótica"
-      ]
-    },
-    {
-      "id": "openai-gpt-6-3-astra",
-      "category": "llm-eeuu",
-      "date": "2026-12-11",
-      "title": "OpenAI lanza GPT-6.3 Astra y afirma superar a sus rivales a una fracción del costo",
-      "summary": "Según las cifras de la propia OpenAI, el nuevo modelo supera a Gemini 4 Neon y a Claude Fable 5.2 en Terminal-Bench 4.1 con un costo por tarea diez veces menor que el de Fable.",
-      "body": [
-        "OpenAI presentó el 11 de diciembre GPT-6.3 Astra, la nueva versión de su modelo de frontera. El desarrollador Simon Willison recoge en su blog los resultados que la compañía reporta en Terminal-Bench 4.1, donde el modelo queda por delante de Gemini 4 Neon y de Claude Fable 5.2 con una décima parte del costo por tarea de este último.",
-        "La empresa indica además que los suscriptores de ChatGPT Plus, Pro y Business tendrán el triple de uso de Astra respecto a GPT-6.2 Astra, y que la velocidad en la API aumenta un 25 %.",
-        "Los resultados son autodeclarados por OpenAI. Willison señala que la clasificación independiente de Artificial Analysis sigue colocando a Fable 5.2 Max un punto por encima de GPT-6.3 Astra Max."
-      ],
-      "source": {
-        "name": "Simon Willison’s Weblog",
-        "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-        "note": "La nota enlaza al anuncio oficial de OpenAI."
-      },
-      "tags": [
-        "OpenAI",
-        "GPT-6.3 Astra",
-        "benchmarks"
-      ]
-    },
-    {
-      "id": "norinco-humanoide-armado-zhuhai",
-      "category": "ia-fisica",
-      "date": "2026-12-11",
-      "title": "China exhibe un robot humanoide blindado en la feria aérea de Zhuhai",
-      "summary": "El prototipo, atribuido a la empresa de defensa Norinco, fue visto saludando y arrastrándose cuerpo a tierra. Su fabricante dice que aún no está listo para el campo de batalla.",
-      "body": [
-        "Al Jazeera informa que en la feria Airshow China, celebrada esta semana en Zhuhai, se mostraron robots humanoides armados. Uno de ellos, un prototipo blindado desarrollado por la empresa estatal de defensa Norinco según Reuters, fue grabado saludando y avanzando cuerpo a tierra.",
-        "Un representante de Norinco aclaró que el robot todavía no está listo para usarse en combate. Un experto de la Fundación Jamestown citado en el artículo calcula entre cinco y diez años para que máquinas de este tipo cumplan funciones limitadas de apoyo.",
-        "El artículo recuerda que el gobierno chino se ha fijado la meta de tener más de 10.000 humanoides trabajando en fábricas al cierre de este año."
-      ],
-      "source": {
-        "name": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow"
-      },
-      "tags": [
-        "humanoides",
-        "defensa",
-        "China",
-        "Norinco"
-      ]
-    },
-    {
-      "id": "baibys-ia-fecundacion-in-vitro",
-      "category": "medicina-genomica",
-      "date": "2026-12-10",
-      "title": "Un sistema de IA y robótica selecciona espermatozoides para fecundación in vitro sin embriólogo",
-      "summary": "El sistema BAIBYS coincidió en un 95 % con la selección de un experto humano en una prueba realizada en París, que resultó en un embarazo y un nacimiento.",
-      "body": [
-        "El boletín Morning Rounds de STAT describe BAIBYS, un sistema automatizado que combina inteligencia artificial y robótica para seleccionar y aislar espermatozoides en tratamientos de fecundación in vitro sin la intervención de un embriólogo dedicado.",
-        "En la prueba, realizada en el Hôpital des Diaconesses de París, las elecciones del sistema coincidieron en un 95 % con las de un experto humano. El procedimiento dio lugar a dos embriones y un embarazo; la madre y el bebé, nacido en septiembre, se encontraban bien tres meses después.",
-        "El estudio fue publicado en julio en la revista Human Reproduction."
-      ],
-      "source": {
-        "name": "STAT News",
-        "url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/"
-      },
-      "tags": [
-        "fertilidad",
-        "FIV",
-        "robótica médica"
-      ]
-    },
-    {
       "id": "brasil-rio-ia-hub-sus",
       "category": "convocatorias",
       "date": "2026-12-09",
@@ -870,49 +949,6 @@
         "salud digital",
         "startups",
         "cierra 29 ene 2027"
-      ]
-    },
-    {
-      "id": "oura-arpa-h-insuficiencia-cardiaca",
-      "category": "medicina-genomica",
-      "date": "2026-12-09",
-      "title": "Oura se suma al programa federal de EE. UU. para tratar la insuficiencia cardíaca con IA",
-      "summary": "El fabricante de anillos inteligentes recibirá 2 millones de dólares de ARPA-H para desarrollar una herramienta que detecte el empeoramiento de los pacientes.",
-      "body": [
-        "Según STAT, Oura es la empresa más reciente en incorporarse a ADVOCATE, el programa de la agencia ARPA-H que busca una herramienta de inteligencia artificial autorizada por la FDA para pacientes con insuficiencia cardíaca, capaz de evaluar la gravedad de los síntomas, recetar medicamentos y ordenar pruebas de laboratorio.",
-        "Oura recibirá 2 millones de dólares para desarrollar una herramienta que detecte cuándo la condición de un paciente empeora. ARPA-H comprometió este año más de 60 millones de dólares al programa.",
-        "El artículo completo es de acceso para suscriptores de STAT+."
-      ],
-      "source": {
-        "name": "STAT News",
-        "url": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/"
-      },
-      "tags": [
-        "ARPA-H",
-        "cardiología",
-        "wearables"
-      ]
-    },
-    {
-      "id": "china-licencias-exportacion-robots",
-      "category": "ia-fisica",
-      "date": "2026-12-08",
-      "title": "China exigirá licencias para exportar robots avanzados con patas y ruedas",
-      "summary": "Las reglas entran en vigor el 29 de diciembre y cubren robots que superen ciertos umbrales de velocidad, además de parte de su software.",
-      "body": [
-        "De acuerdo con un resumen semanal de QUE.com, China anunció requisitos de licencia de exportación para robots avanzados con patas y con ruedas, que comenzarán a aplicarse el 29 de diciembre.",
-        "La norma alcanza a los robots que superen los 20 km/h en el caso de los modelos con patas y los 25 km/h en los híbridos de ruedas y patas, e incluye también parte del software asociado.",
-        "El mismo resumen indica que las acciones de Unitree cayeron un 8 % en una sesión, según analistas de Citi citados por Reuters."
-      ],
-      "source": {
-        "name": "QUE.com",
-        "url": "https://que.com/the-humanoids-first-real-week-on-the-job-factories-air-force-hangars-and-a-production-line-that-builds-one-every-2-5-minutes/",
-        "note": "Resumen semanal de terceros; cita a Reuters y a Citi sin enlazar los documentos originales."
-      },
-      "tags": [
-        "regulación",
-        "exportaciones",
-        "Unitree"
       ]
     }
   ]
