@@ -289,12 +289,35 @@ a.etiqueta:hover { text-decoration: underline; }
 .footer-links a { text-decoration: none; color: var(--tinta-2); }
 .footer-links a:hover { color: var(--acento); }
 .footer-credit {
-    margin-top: 28px; padding-top: 18px;
+    margin-top: 28px; padding-top: 20px;
     border-top: 1px solid var(--linea);
-    font-family: var(--ui); font-size: 13px; letter-spacing: 0.04em; color: var(--tinta-2);
+    display: flex; align-items: center; justify-content: center; gap: 16px;
+    font-family: var(--ui); font-size: 13px; letter-spacing: 0.02em; color: var(--tinta-2);
 }
 .footer-credit a { color: var(--tinta); font-weight: 600; text-underline-offset: 3px; }
 .footer-credit a:hover { color: var(--acento); }
+.footer-credit strong { color: var(--tinta); font-weight: 600; }
+.credito-texto { margin: 0; max-width: none; font-size: 13px; line-height: 1.55; }
+.credito-linea { display: block; color: var(--tinta-3); }
+
+.sello {
+    flex: none; width: 64px; height: 64px;
+    color: var(--acento);
+    transform: rotate(-8deg);
+    transition: transform 0.6s ease;
+}
+.footer-credit:hover .sello { transform: rotate(8deg); }
+.sello-borde { fill: none; stroke: currentColor; stroke-width: 2.2; }
+.sello-fino { fill: none; stroke: currentColor; stroke-width: 0.8; }
+.sello-arco {
+    fill: currentColor;
+    font-family: var(--ui); font-size: 9px; font-weight: 600;
+}
+.sello-estrella { fill: currentColor; }
+.sello-anio {
+    fill: currentColor; text-anchor: middle;
+    font-family: var(--titular); font-size: 7px; font-weight: 700; letter-spacing: 0.12em;
+}
 
 /* ---------- Adaptación ---------- */
 
@@ -317,4 +340,5 @@ a.etiqueta:hover { text-decoration: underline; }
 
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
+    .sello { transition: none; }
 }
