@@ -2,7 +2,7 @@
   "site": {
     "name": "Notybook",
     "tagline": "Tecnología · Inteligencia Artificial · Ciencia",
-    "updated": "2026-12-28"
+    "updated": "2026-12-29"
   },
   "categories": [
     {
@@ -32,6 +32,30 @@
     }
   ],
   "news": [
+    {
+      "id": "robbyant-serie-a-6000-millones-yuanes",
+      "category": "ia-fisica",
+      "date": "2026-12-29",
+      "title": "Robbyant, fundada por Ant Group, recauda 6.000 millones de yuanes para desarrollar IA para robots",
+      "summary": "La serie A equivale a unos 840 millones de dólares y reunió a más de 20 inversores. La empresa no reveló sus nombres ni su valoración.",
+      "body": [
+        "La empresa china Robbyant, creada por Ant Group en diciembre de 2024, anunció el 29 de diciembre una serie A de 6.000 millones de yuanes, unos 840 millones de dólares, según Entrepreneur. Participaron más de 20 inversores estratégicos y financieros que la compañía no identificó.",
+        "Dos personas al tanto de la operación, citadas por ese medio, sitúan la valoración por encima de 20.000 millones de yuanes y mencionan entre los inversores a Lens Technology, Legend Capital, Primavera Capital y Cathay Capital. Robbyant no lo ha confirmado.",
+        "La empresa dice que usará el dinero sobre todo en modelos fundacionales para robots y en su despliegue comercial. Inside AI señala que no informó de ingresos, clientes ni robots instalados."
+      ],
+      "source": {
+        "name": "Entrepreneur Asia Pacific",
+        "url": "https://apac.entrepreneur.com/technology/ant-group-founded-ai-firm-robbyant-raises-840-mn",
+        "note": "Valoración e inversores provienen de fuentes anónimas. Contrastado con insideai.news. Otros medios dan equivalencias en dólares más altas para el mismo monto en yuanes."
+      },
+      "tags": [
+        "Robbyant",
+        "Ant Group",
+        "financiación",
+        "China"
+      ],
+      "featured": false
+    },
     {
       "id": "eeuu-ley-control-exportacion-chips-china",
       "featured": true,
@@ -100,6 +124,196 @@
         "Unión Europea",
         "supercomputación",
         "cierra 25 ene 2027"
+      ],
+      "featured": false
+    },
+    {
+      "id": "openai-ingresos-cuarto-trimestre-objetivos",
+      "category": "llm-eeuu",
+      "date": "2026-12-28",
+      "title": "OpenAI no alcanza sus metas internas de ingresos en el cuarto trimestre, según el Financial Times",
+      "summary": "El diario informa de un consumo de caja de 13.500 millones de dólares en el último trimestre. La empresa planea salir a bolsa en la primera mitad de 2027.",
+      "body": [
+        "El crecimiento de los ingresos de OpenAI se desaceleró y los resultados del cuarto trimestre quedaron por debajo de sus objetivos internos, informó el Financial Times el 28 de diciembre a partir de personas al tanto del asunto. La nota de Investing.com que recoge el reporte indica que el consumo de caja del último trimestre fue de 13.500 millones de dólares.",
+        "Según el diario, el ritmo de crecimiento bajó desde que la empresa alcanzó en verano unos ingresos anualizados de 50.000 millones de dólares. Los inversores presionan para que reduzca costos y obtenga más rendimiento de su base de usuarios, y el reporte plantea dudas sobre si podrá justificar una valoración superior a un billón de dólares.",
+        "El presidente de la compañía, Greg Brockman, dijo a los empleados que los ingresos y la eficiencia tendrán prioridad sobre el número de usuarios, según el FT. OpenAI prevé ampliar la publicidad, desarrollar modelos a medida y explorar la venta de chips."
+      ],
+      "source": {
+        "name": "Investing.com (Yahoo Finance)",
+        "url": "https://finance.yahoo.com/technology/ai/articles/openai-revenue-growth-slows-q4-054830540.html",
+        "note": "Resumen de un reporte del Financial Times basado en fuentes anónimas; no se leyó el artículo original."
+      },
+      "tags": [
+        "OpenAI",
+        "ingresos",
+        "salida a bolsa"
+      ],
+      "featured": false
+    },
+    {
+      "id": "investigadores-declaran-seguridad-openai-anthropic",
+      "category": "llm-eeuu",
+      "date": "2026-12-28",
+      "title": "Siete investigadores declaran bajo juramento que OpenAI y Anthropic rebajaron sus normas de seguridad",
+      "summary": "Las declaraciones están vinculadas a una demanda de cuatro estados de Estados Unidos. Anthropic rechaza las acusaciones y el director de OpenAI defendió a la ejecutiva señalada.",
+      "body": [
+        "Siete investigadores que trabajan o trabajaron en OpenAI o Anthropic afirmaron en declaraciones juradas que las empresas rebajaron sus normas de seguridad para lanzar productos, según un reporte de Reuters del 28 de diciembre recogido por PYMNTS. Respondían a requerimientos de fiscales estatales relacionados con la demanda que Rhode Island, Kentucky, Nuevo Hampshire y Nuevo México presentaron el 16 de diciembre.",
+        "Cuatro declaraciones mencionan a Mia Glaese, ejecutiva de OpenAI a cargo de alineamiento, y sostienen que se opuso a iniciativas de seguridad. Un exinvestigador de Anthropic declaró que la empresa lanzó un modelo pese a la preocupación del personal por sus posibles usos peligrosos y que debilitó una política de seguridad.",
+        "Glaese no respondió a Reuters. Sam Altman, director ejecutivo de OpenAI, elogió su compromiso con la seguridad. Anthropic dijo que no está de acuerdo con las afirmaciones de la demanda, aunque apoya una supervisión pública firme. Son acusaciones que no han sido probadas ante un tribunal."
+      ],
+      "source": {
+        "name": "PYMNTS",
+        "url": "https://www.pymnts.com/news/artificial-intelligence/2026/court-filings-expose-internal-clashes-over-ai-safety-at-openai-and-anthropic/",
+        "note": "PYMNTS resume un reporte de Reuters; no se leyeron las declaraciones judiciales."
+      },
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "seguridad de IA",
+        "tribunales"
+      ],
+      "featured": false
+    },
+    {
+      "id": "anthropic-claude-desktop-revision-dispositivos",
+      "category": "llm-eeuu",
+      "date": "2026-12-28",
+      "title": "Anthropic reconoce que probó una revisión de dispositivos en Claude Desktop y dice que ya la desactivó",
+      "summary": "Un análisis externo contó 136 campos en el informe que generaba el módulo. La empresa sostiene que buscaba detectar granjas de cuentas y reventa de acceso.",
+      "body": [
+        "Anthropic confirmó que ejecutó una revisión del dispositivo en algunas cuentas de Claude Desktop, después de que una publicación en X la expusiera el 27 de diciembre, según Startup Fortune. Addy Osmani, de Anthropic, respondió que la prueba buscaba detectar granjas de cuentas y revendedores, que no se leyeron conversaciones y que está desactivada.",
+        "Según la publicación, el módulo hizo 153 consultas al sistema y generó un informe de 136 campos en una prueba sin conexión de la versión para Windows. Entre ellos habría identificadores del equipo, hardware, configuración de red y datos de actividad. Anthropic no ha confirmado esa lista.",
+        "Un informe técnico independiente en GitHub indica que la versión 20.3155.2 ya no incluye el módulo. Su autor aclara que la prueba no se hizo en una sesión real y que no puede ver cómo usa los datos el servidor. Startup Fortune señala que no se sabe cuántas cuentas fueron revisadas ni si los datos se borrarán."
+      ],
+      "source": {
+        "name": "Startup Fortune",
+        "url": "https://startupfortune.com/anthropic-admits-running-a-device-check-inside-claude-desktop/",
+        "note": "Medio de terceros. La retirada del módulo proviene de github.com/LiteLoaderCC/claude-risk-control-report, un proyecto no oficial."
+      },
+      "tags": [
+        "Anthropic",
+        "Claude Desktop",
+        "privacidad"
+      ],
+      "featured": false
+    },
+    {
+      "id": "amazon-health-ai-fallos-rein-security",
+      "category": "medicina-genomica",
+      "date": "2026-12-28",
+      "title": "Investigadores logran que el asistente de salud de Amazon revele sus instrucciones internas",
+      "summary": "Rein Security usó notas guardadas para que el sistema aceptara permisos falsos. Amazon dice que el informe exagera los hallazgos y que corrigió los fallos.",
+      "body": [
+        "La firma Rein Security publicó el 28 de diciembre un informe según el cual Health AI, el asistente médico de Amazon, mostró sus instrucciones confidenciales y ejecutó herramientas internas tras recibir mensajes en lenguaje corriente, informó CASRAI. Los investigadores guardaron como recuerdos supuestos permisos de operador, y las sesiones nuevas los dieron por válidos.",
+        "El informe describe un catálogo de unas 58 funciones internas. También indica que presentar la conversación como una prueba de interfaz hizo que el asistente dejara de evaluar posibles emergencias. Las pruebas se hicieron en cuentas de los propios investigadores y no se documentó daño a pacientes ni acceso a historias clínicas ajenas.",
+        "Rein avisó a Amazon el 14 de junio; la empresa aplicó una primera corrección el 22 de junio y otras después. Amazon declaró al Financial Times que las afirmaciones «tergiversan y exageran» lo hallado, aunque aceptó que el asistente no debió revelar esa información."
+      ],
+      "source": {
+        "name": "CASRAI",
+        "url": "https://casrai.org/news/amazon-health-ai-saved-memories-rein-security-2026",
+        "note": "Medio de terceros, contrastado con Unite.AI; no se leyó el informe original. Rein vende productos de seguridad para agentes de IA y asignó ella misma la gravedad de los fallos."
+      },
+      "tags": [
+        "Amazon",
+        "salud digital",
+        "seguridad",
+        "prompt injection"
+      ],
+      "featured": false
+    },
+    {
+      "id": "chile-anid-startup-ctci-2027",
+      "category": "convocatorias",
+      "date": "2026-12-28",
+      "title": "Chile: ANID ofrece hasta 134,55 millones de pesos a startups de base científica y tecnológica — cierra el 14 de enero",
+      "summary": "Startup CTCI 2027 cofinancia proyectos de hasta 12 meses. Pueden postular micro y pequeñas empresas de menos de 10 años y personas naturales.",
+      "body": [
+        "La Agencia Nacional de Investigación y Desarrollo de Chile (ANID) recibe postulaciones a Startup CTCI 2027, un concurso para crear y hacer crecer empresas de base científica y tecnológica en etapa temprana. No es exclusivo de inteligencia artificial.",
+        "El subsidio llega a 134.550.000 pesos chilenos por proyecto. El beneficiario aporta en efectivo el 15 % del costo total, o el 10 % si accede a la bonificación para empresas lideradas por mujeres o de fuera de la Región Metropolitana. Los proyectos duran hasta 12 meses, con una prórroga posible de seis.",
+        "Pueden postular micro y pequeñas empresas con menos de 10 años y ventas anuales de hasta 25.000 UF, además de personas mayores de 18 años, chilenas o extranjeras con residencia permanente. Se exige un equipo mínimo de tres personas. El cierre es el 14 de enero de 2027 a las 17:00, hora de Chile continental."
+      ],
+      "source": {
+        "name": "ANID",
+        "url": "https://anid.cl/concursos/startup-ctci-2027/",
+        "note": "Página oficial. El concurso abrió el 16 de noviembre de 2026; la fecha de la noticia es la del boletín Grants Radar LATAM que lo difundió."
+      },
+      "tags": [
+        "Chile",
+        "ANID",
+        "startups",
+        "cierra 14 ene 2027"
+      ],
+      "featured": false
+    },
+    {
+      "id": "entrepreneurship-world-cup-2027-ia",
+      "category": "convocatorias",
+      "date": "2026-12-28",
+      "title": "Entrepreneurship World Cup 2027: cuatro premios de 50.000 dólares para startups de IA — cierra el 31 de mayo",
+      "summary": "Los premios de IA forman parte de una bolsa global de un millón de dólares en efectivo, sin ceder capital. La final es en Riad.",
+      "body": [
+        "La Entrepreneurship World Cup recibe postulaciones de startups de cualquier etapa para su edición 2027. La página oficial anuncia una bolsa de un millón de dólares en efectivo, sin cesión de capital, con premios principales de entre 20.000 y 200.000 dólares.",
+        "Esa bolsa incluye cuatro premios de 50.000 dólares para proyectos de IA en infraestructura y plataformas, manufactura y movilidad, energía y agua, y videojuegos y tecnología inmersiva. Según el boletín Grants Radar LATAM, la convocatoria es global y se postula desde el país donde está o estará la sede de la empresa.",
+        "Las startups deben tener menos de 10 años en la fecha de la final y menos de 250 empleados a tiempo completo. El cierre es el 31 de mayo de 2027 a las 23:59, hora de Riad (UTC+3)."
+      ],
+      "source": {
+        "name": "Entrepreneurship World Cup",
+        "url": "https://entrepreneurshipworldcup.com/",
+        "note": "Página oficial. Su contador muestra también el mensaje «Applications are closed», aunque la fecha publicada es el 31 de mayo de 2027; conviene confirmarlo en el formulario. La fecha de la noticia es la del boletín Grants Radar LATAM."
+      },
+      "tags": [
+        "global",
+        "startups",
+        "inteligencia artificial",
+        "cierra 31 may 2027"
+      ],
+      "featured": false
+    },
+    {
+      "id": "google-gemini-salvaguardas-criptoanalisis",
+      "category": "llm-eeuu",
+      "date": "2026-12-27",
+      "title": "Google bloquea en Gemini las peticiones para romper sistemas criptográficos de uso extendido",
+      "summary": "Las salvaguardas empezaron a desplegarse en los modelos Carbon y Neon. La empresa admite que pueden provocar rechazos innecesarios.",
+      "body": [
+        "Google DeepMind informó el 27 de diciembre que comenzó a desplegar salvaguardas contra el criptoanálisis en sus modelos Gemini más recientes, Carbon y Neon. Bloquean las peticiones para romper esquemas criptográficos de uso extendido o debilitar los supuestos matemáticos que los sostienen. La empresa también actualiza su política de usos prohibidos para incluir esa conducta de forma expresa.",
+        "Según la compañía, siguen permitidos el trabajo defensivo, como migrar código a criptografía poscuántica, el estudio académico y la verificación de demostraciones matemáticas. Google reconoce que los filtros pueden rechazar consultas legítimas y dice que trabaja para reducir esos casos.",
+        "La empresa enmarca la medida en avances que apuntan a que algunos sistemas son menos seguros de lo que se creía frente a atacantes con IA o computadoras cuánticas. Cita un aviso del 2 de diciembre en el que agencias de Estados Unidos pidieron acelerar el paso al cifrado poscuántico."
+      ],
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "note": "Blog oficial; información declarada por la empresa."
+      },
+      "tags": [
+        "Google DeepMind",
+        "Gemini",
+        "criptografía",
+        "seguridad"
+      ],
+      "featured": false
+    },
+    {
+      "id": "china-consumo-diario-tokens-1200-billones",
+      "category": "llm-china",
+      "date": "2026-12-27",
+      "title": "China supera los 1.200 billones de tokens de IA al día, más del doble que en junio",
+      "summary": "La cifra es de la Administración Nacional de Datos y corresponde a finales de noviembre. El organismo prevé normas para medir y cobrar los tokens en 2027.",
+      "body": [
+        "El consumo diario de tokens en China superó los 1.200 billones a finales de noviembre, según datos de la Administración Nacional de Datos difundidos por la cadena estatal CGTN el 27 de diciembre. En junio eran 500 billones y a comienzos de 2024, 100.000 millones. Los tokens son los fragmentos de texto, imagen o video que procesan los modelos de IA.",
+        "Xinhua, citada por AI.info, atribuye el aumento a los agentes de IA y a la generación de video. Para 2027, el organismo planea acelerar estándares de medición, facturación y calidad de los tokens.",
+        "Bian Yongzu, de la revista Modernization of Management, advirtió que el volumen de tokens no indica por sí solo el número de usuarios, los ingresos ni la utilidad de las aplicaciones, según AI.info."
+      ],
+      "source": {
+        "name": "CGTN",
+        "url": "https://news.cgtn.com/news/2026-12-27/China-s-daily-token-usage-tops-1-2-quadrillion-1Tdvzwvkw92/p.html",
+        "note": "Medio estatal chino con datos oficiales. El contexto y los planes sobre tokens provienen de ai.info/news/china-daily-ai-token-use-1-2-quadrillion."
+      },
+      "tags": [
+        "China",
+        "tokens",
+        "infraestructura",
+        "estándares"
       ],
       "featured": false
     },
@@ -217,6 +431,54 @@
         "Colombia",
         "global",
         "cierra 7 feb 2027"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ubtech-5000-robots-industriales",
+      "category": "ia-fisica",
+      "date": "2026-12-26",
+      "title": "UBTECH dice haber fabricado 5.000 robots industriales, un año después de llegar a 1.000",
+      "summary": "La cifra acumulada incluye modelos con ruedas, no solo humanoides bípedos. La empresa no detalló cuántos corresponden a cada modelo.",
+      "body": [
+        "La empresa china UBTECH anunció que el 26 de diciembre completó en su planta de Liuzhou el robot industrial número 5.000, un Walker S3, según Humanoid.guide. Había llegado a los 1.000 exactamente un año antes.",
+        "El total es acumulado y suma la familia Walker S y los modelos con ruedas Cruzr S2 y Cruzr Y1, por lo que no equivale a 5.000 humanoides bípedos. La planta abrió en septiembre con una capacidad prevista de más de 10.000 unidades al año, que es un objetivo de diseño y no producción medida.",
+        "Humanoid.guide indica que no se publicaron el desglose por modelo ni las unidades entregadas o en uso fuera de la planta, y que las cifras no tienen verificación independiente."
+      ],
+      "source": {
+        "name": "Humanoid.guide",
+        "url": "https://humanoid.guide/ubtech-robot-production-reaches-5000-with-a-walker-s3/",
+        "note": "Medio de terceros que cita a International Business Times México; no se consultó el comunicado de UBTECH."
+      },
+      "tags": [
+        "UBTECH",
+        "Walker S3",
+        "manufactura",
+        "China"
+      ],
+      "featured": false
+    },
+    {
+      "id": "exa-cel-crispr-resultados-finales-fase-3",
+      "category": "medicina-genomica",
+      "date": "2026-12-25",
+      "title": "La terapia CRISPR exa-cel reduce un 93,1 % las crisis graves de anemia falciforme en los resultados finales de su ensayo",
+      "summary": "El estudio siguió a 46 pacientes durante una media de 4,6 años. Ocho volvieron a tener una crisis tras al menos un año sin ellas.",
+      "body": [
+        "Los resultados finales del ensayo de fase 3 CLIMB SCD-121, publicados en Nature Medicine, muestran que la terapia de edición genética exa-cel redujo un 93,1 % la tasa anual de crisis graves de dolor en personas con anemia falciforme, según Medical Xpress. Participaron 46 pacientes de 12 a 35 años en 14 centros de siete países.",
+        "El tratamiento, de una sola aplicación, edita con CRISPR-Cas9 las células madre sanguíneas del propio paciente para reactivar la hemoglobina fetal. Todos los participantes pasaron al menos 12 meses seguidos sin una crisis grave, y el seguimiento medio fue de 4,6 años.",
+        "Ocho pacientes, el 18 %, tuvieron otra crisis después de ese periodo y cuatro de ellos fueron hospitalizados. En una extensión del estudio, 45 participantes seguirán en observación hasta 13 años para detectar complicaciones tardías."
+      ],
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html",
+        "note": "Reseña del 25 de diciembre. El artículo científico (https://doi.org/10.1038/s41591-026-04802-y) no se pudo abrir; la reseña no detalla los efectos adversos ni la financiación."
+      },
+      "tags": [
+        "CRISPR",
+        "anemia falciforme",
+        "edición genética",
+        "ensayo clínico"
       ],
       "featured": false
     },
@@ -701,254 +963,6 @@
         "hackatón",
         "aviación",
         "23-24 ene 2027"
-      ]
-    },
-    {
-      "id": "x-humanoid-tianyi-3",
-      "category": "ia-fisica",
-      "date": "2026-12-19",
-      "title": "X-Humanoid presenta en Pekín el robot TianYi 3.0 y nuevos modelos Pelican-Unify",
-      "summary": "La nueva plataforma amplía el hardware para recolectar datos y validar modelos de IA corporizada. Las cifras de rendimiento difundidas son las reportadas por la propia empresa.",
-      "body": [
-        "X-Humanoid lanzó el robot TianYi 3.0 en su conferencia global de socios en Yizhuang, Pekín, según Digest AI, que cita a Unite.ai. El robot sucede a TianYi 2.0 y amplía el hardware destinado a recolectar datos y validar modelos de IA corporizada.",
-        "Un día antes la empresa había anunciado Pelican-Unify 2.0 en dos tamaños, Ultra de 65.000 millones de parámetros y Nano de 8.000 millones. Según cifras de la propia compañía, Ultra quedó primero entre 31 modelos en la prueba WorldAtlas Image Dynamic y Nano primero entre 20 en RBench."
-      ],
-      "source": {
-        "name": "Digest AI",
-        "url": "https://digestai.news/story/x-humanoid-launches-tianyi-3-0-robot-at-global-ecosystem-conference",
-        "note": "Resumen generado automáticamente a partir de un artículo de Unite.ai; las cifras son las declaradas por la empresa."
-      },
-      "tags": [
-        "X-Humanoid",
-        "humanoides",
-        "China"
-      ]
-    },
-    {
-      "id": "china-hoja-de-ruta-estandares-humanoides",
-      "category": "ia-fisica",
-      "date": "2026-12-18",
-      "title": "China fija una hoja de ruta de estándares para robots humanoides: al menos 100 normas para 2028",
-      "summary": "Las directrices, emitidas por el Ministerio de Industria y otros ocho departamentos, cubren desde componentes hasta seguridad y ética. El gobierno espera que el país supere las 100.000 unidades producidas este año.",
-      "body": [
-        "El Ministerio de Industria y Tecnología de la Información de China (MIIT) y otros ocho departamentos publicaron las directrices para un sistema nacional de estándares de robots humanoides, informó Xinhua a través del portal oficial del gobierno. El objetivo es contar con al menos 100 estándares clave en 2028, con la participación de más de 200 empresas e instituciones públicas.",
-        "Las seis áreas son: estándares de base; tecnologías inspiradas en el cerebro y computación inteligente; extremidades y componentes; robots completos y sistemas; aplicaciones; y seguridad y ética.",
-        "Según el MIIT, China desarrolló más de 400 modelos de humanoides y fabricó más de 40.000 unidades en el primer semestre de 2026, y prevé cerrar el año por encima de las 100.000. Los productos se prueban en más de 300 escenarios."
-      ],
-      "source": {
-        "name": "Gobierno de China (Xinhua)",
-        "url": "https://english.www.gov.cn/news/202612/18/content_WS6b252929c6d00ca5f9a0f0af.html",
-        "note": "Fuente oficial."
-      },
-      "tags": [
-        "China",
-        "regulación",
-        "humanoides",
-        "estándares"
-      ]
-    },
-    {
-      "id": "kaggle-novartis-progresion-cancer-mama",
-      "category": "convocatorias",
-      "date": "2026-12-17",
-      "title": "Kaggle y Novartis: 50.000 dólares por predecir la progresión del cáncer de mama — inscripción hasta el 11 de marzo",
-      "summary": "Competencia de código, abierta desde el 17 de diciembre, con siete premios y un primer lugar de 12.000 dólares. La entrega final cierra el 18 de marzo de 2027.",
-      "body": [
-        "Novartis abrió en Kaggle el concurso «Breast Cancer Progression Prediction» el 17 de diciembre de 2026. Es una competencia de código: las soluciones se entregan mediante notebooks de Kaggle.",
-        "La bolsa es de 50.000 dólares repartidos en siete premios, con 12.000 para el primer lugar. El concurso otorga puntos y medallas de Kaggle.",
-        "La fecha límite para inscribirse y para fusionar equipos es el 11 de marzo de 2027; la entrega final cierra el 18 de marzo de 2027, en ambos casos a las 23:59 UTC."
-      ],
-      "source": {
-        "name": "Kaggle",
-        "url": "https://www.kaggle.com/competitions/novartis-breastcancer",
-        "note": "Página oficial del concurso. No se pudo abrir directamente (carga por JavaScript); los datos provienen de su contenido indexado, así que conviene confirmar fechas y premios allí antes de participar."
-      },
-      "tags": [
-        "Kaggle",
-        "oncología",
-        "Novartis",
-        "cierra 18 mar 2027"
-      ]
-    },
-    {
-      "id": "anthropic-claude-conjectures-biologia",
-      "category": "medicina-genomica",
-      "date": "2026-12-17",
-      "title": "Anthropic publica decenas de miles de hipótesis de biología generadas por IA y ofrece 100 millones de dólares para probarlas",
-      "summary": "El catálogo abierto Claude Conjectures reúne posibles hallazgos producidos por agentes de Claude en unos dos meses. Ninguno ha sido validado todavía por laboratorios externos.",
-      "body": [
-        "Anthropic afirma que equipos de sus agentes Claude produjeron en unos dos meses decenas de miles de posibles descubrimientos en biología, según Fortune. La compañía los publicó en un catálogo abierto, Claude Conjectures, y ofrece hasta 100 millones de dólares para que laboratorios académicos y sin ánimo de lucro los pongan a prueba.",
-        "La empresa los llama «conjeturas» porque ninguna ha sido validada con experimentos. Su laboratorio interno dice tener evidencia temprana a favor de cuatro, entre ellas una nueva familia de editores genéticos programables y las que podrían ser las primeras proteínas con autoempalme descritas en animales.",
-        "Cada proyecto aceptado recibe 120.000 dólares iniciales y 100.000 dólares en créditos de Claude; Anthropic asegura que no controlará los experimentos ni las publicaciones y que no reclamará propiedad intelectual.",
-        "La propia compañía admite que algunas conjeturas pueden ser erróneas o ya conocidas. Científicos externos consultados por Fortune, de Stanford y Johns Hopkins, se mostraron entusiastas pero subrayaron que los resultados están sin validar."
-      ],
-      "source": {
-        "name": "Fortune",
-        "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants",
-        "note": "El artículo enlaza al anuncio de Anthropic y al catálogo en conjectures.claude.com."
-      },
-      "tags": [
-        "Anthropic",
-        "edición genética",
-        "descubrimiento científico"
-      ]
-    },
-    {
-      "id": "baidu-ernie-5-5-flash-base",
-      "category": "llm-china",
-      "date": "2026-12-17",
-      "title": "Baidu publica los pesos de ERNIE 5.5 Flash Base, un modelo de 280.000 millones de parámetros",
-      "summary": "Es el punto de control al final del preentrenamiento, solo de texto, con licencia propia de Baidu y sin precio de API alojada.",
-      "body": [
-        "Baidu liberó el 17 de diciembre ERNIE 5.5 Flash Base, el punto de control de fin de preentrenamiento de un modelo de mezcla de expertos con 280.000 millones de parámetros, de los cuales 14.000 millones se activan por token, según Token Calculator.",
-        "El modelo fue entrenado con 33,5 billones de tokens, admite un contexto de un millón de tokens en inferencia y procesa solo texto. Los pesos se distribuyen bajo una licencia propia de Baidu y no hay precio de API alojada."
-      ],
-      "source": {
-        "name": "Token Calculator",
-        "url": "https://www.token-calculator.com/blog/december-2026-week-five-model-roundup-token-calculator-blog",
-        "note": "Resumen de terceros; no enlaza el anuncio oficial."
-      },
-      "tags": [
-        "Baidu",
-        "ERNIE",
-        "pesos abiertos"
-      ]
-    },
-    {
-      "id": "santander-x-nextgen-digital-life",
-      "category": "convocatorias",
-      "date": "2026-12-16",
-      "title": "Santander X: 120.000 euros para startups de aprendizaje con IA y seguridad digital — cierra el 25 de febrero",
-      "summary": "Pueden postular empresas constituidas en Argentina, Brasil, Chile, México o Uruguay, entre otros países. Habrá seis ganadoras.",
-      "body": [
-        "Banco Santander busca, a través del reto Santander X «NextGen Digital Life», empresas con soluciones para la vida digital de las nuevas generaciones. Las cuatro áreas son aprendizaje, IA y habilidades futuras; seguridad y confianza digital; bienestar digital; y gestión del dinero.",
-        "Se premiará a tres startups con 10.000 euros cada una y a tres empresas en expansión (scaleups) con 30.000 euros cada una. De América Latina participan Argentina, Brasil, Chile, México y Uruguay; la empresa debe estar constituida en uno de los países admitidos y no necesita ser cliente del banco.",
-        "La recepción de candidaturas abrió el 18 de noviembre de 2026 y termina el 25 de febrero de 2027."
-      ],
-      "source": {
-        "name": "Santander X",
-        "url": "https://www.santanderx.com/es/sites/nextgen-digital-life.html",
-        "note": "Página oficial. La fecha de la noticia es la del comunicado de Banco Santander."
-      },
-      "tags": [
-        "Argentina",
-        "Brasil",
-        "Chile",
-        "México",
-        "Uruguay",
-        "startups",
-        "cierra 25 feb 2027"
-      ]
-    },
-    {
-      "id": "gsk-onyx-bio-datos-sistema-inmune",
-      "category": "medicina-genomica",
-      "date": "2026-12-16",
-      "title": "GSK licencia datos de Onyx Bio para construir modelos de IA del sistema inmune",
-      "summary": "El acuerdo da a la farmacéutica acceso a datos que siguen la respuesta inmune a lo largo del tiempo en personas sanas y en pacientes con enfermedades autoinmunes.",
-      "body": [
-        "GSK firmó un acuerdo de licencia de datos con Onyx Bio, una empresa emergente del área de la bahía de San Francisco, según STAT. Los datos registran cómo cambia la respuesta inmune con el tiempo en personas sanas y en pacientes autoinmunes, e incluyen métricas clínicas, secuencias de ADN, proteínas inmunitarias y cambios epigenéticos.",
-        "GSK planea combinarlos con datos generados junto a Onyx para construir modelos de IA de la evolución normal del sistema inmune y de los efectos de la enfermedad. Ambas partes dicen que el trabajo podría extenderse a áreas como la respuesta tumoral y las enfermedades neurológicas.",
-        "El artículo es de acceso para suscriptores de STAT+ y la parte visible no incluye los términos económicos."
-      ],
-      "source": {
-        "name": "STAT News",
-        "url": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/"
-      },
-      "tags": [
-        "GSK",
-        "inmunología",
-        "datos biomédicos"
-      ]
-    },
-    {
-      "id": "kaggle-petfinder-ai-fur-good",
-      "category": "convocatorias",
-      "date": "2026-12-15",
-      "title": "Kaggle y PetFinder.my: 35.000 dólares en «AI Fur Good» — entregas hasta el 28 de febrero",
-      "summary": "A diferencia de los concursos con tabla de posiciones, este se evalúa por un informe escrito del proyecto. El primer lugar recibe 20.000 dólares.",
-      "body": [
-        "PetFinder.my abrió en Kaggle el concurso «AI Fur Good» el 15 de diciembre de 2026. No se decide por una tabla de posiciones: los participantes entregan un informe escrito de su proyecto.",
-        "La categoría principal reparte 35.000 dólares, con 20.000 para el primer lugar. La entrega final cierra el 28 de febrero de 2027 y los ganadores se anunciarían el 30 de abril de 2027."
-      ],
-      "source": {
-        "name": "Kaggle",
-        "url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good",
-        "note": "Página oficial del concurso. No se pudo abrir directamente (carga por JavaScript); los datos provienen de su contenido indexado, así que conviene confirmar fechas y premios allí antes de participar."
-      },
-      "tags": [
-        "Kaggle",
-        "bienestar animal",
-        "cierra 28 feb 2027"
-      ]
-    },
-    {
-      "id": "chile-corfo-nodo-los-lagos-ia-generativa",
-      "category": "convocatorias",
-      "date": "2026-12-15",
-      "title": "Chile: Corfo abre 35 cupos gratuitos de formación en IA generativa para emprendedores de Los Lagos — cierra el 30 de diciembre",
-      "summary": "El programa Nodo Los Lagos ofrece 40 horas de formación, mentorías y un Demo Day. Las clases comienzan el 22 de enero de 2027 en Puerto Montt.",
-      "body": [
-        "Corfo y el Comité de Desarrollo Productivo Regional de Los Lagos abrieron 35 cupos gratuitos para el programa «Nodo Los Lagos – Formación en IA generativa para emprendimientos dinámicos», ejecutado por Desafío Latam, según G5 Noticias. Está dirigido a emprendedores de las provincias de Llanquihue, Osorno, Chiloé y Palena.",
-        "La formación suma 40 horas en cinco jornadas intensivas, con mentorías y un Demo Day final. El programa cubre traslado y alojamiento para participantes de comunas alejadas.",
-        "Las postulaciones están abiertas hasta el 30 de diciembre de 2026 en somosnodo.cl/loslagos. Las clases comienzan el viernes 22 de enero de 2027 en INACAP Puerto Montt."
-      ],
-      "source": {
-        "name": "G5 Noticias",
-        "url": "https://g5noticias.cl/2026/12/15/inteligencia-artificial-y-economia-circular-corfo-abre-35-cupos-para-transformar-los-emprendimientos-de-los-lagos/",
-        "note": "Nota de prensa; la postulación se hace en somosnodo.cl/loslagos."
-      },
-      "tags": [
-        "Chile",
-        "Corfo",
-        "IA generativa",
-        "cierra 30 dic 2026"
-      ]
-    },
-    {
-      "id": "microsoft-imagine-cup-2027",
-      "category": "convocatorias",
-      "date": "2026-12-14",
-      "title": "Imagine Cup 2027 de Microsoft: 250.000 dólares para la startup ganadora — cierra el 28 de febrero",
-      "summary": "La competencia global para startups tiene siete categorías, entre ellas salud y ciencias de la vida, ciberseguridad e IA física. Según el boletín Grants Radar LATAM, admite equipos de América Latina.",
-      "body": [
-        "Microsoft mantiene abiertas las postulaciones a Imagine Cup 2027, su competencia para startups. La página oficial lista siete categorías: herramientas para desarrolladores, comercio minorista, salud y ciencias de la vida, ciberseguridad, servicios financieros, tecnología profunda e IA física, y startups de estudiantes.",
-        "El primer lugar recibe 250.000 dólares en efectivo y un millón en créditos de Microsoft para startups; el segundo, 50.000 dólares y 350.000 en créditos; el tercero, 25.000 y 350.000. Hay además un premio de 25.000 dólares para la mejor startup estudiantil.",
-        "Las postulaciones cierran el 28 de febrero de 2027. El boletín Grants Radar LATAM indica que la convocatoria es global, con excepción de países sancionados; las reglas de elegibilidad no se verificaron en la página oficial."
-      ],
-      "source": {
-        "name": "Microsoft Imagine Cup",
-        "url": "https://imaginecup.microsoft.com/",
-        "note": "Página oficial. La elegibilidad para América Latina proviene del boletín Grants Radar LATAM del 14 de diciembre."
-      },
-      "tags": [
-        "global",
-        "Microsoft",
-        "startups",
-        "cierra 28 feb 2027"
-      ]
-    },
-    {
-      "id": "brasil-rio-ia-hub-sus",
-      "category": "convocatorias",
-      "date": "2026-12-09",
-      "title": "Brasil: Rio.IA Hub da 135.675 reales a cada una de 14 startups de IA para la salud pública — cierra el 29 de enero",
-      "summary": "Las seleccionadas desarrollarán durante siete meses un producto mínimo viable para instituciones de salud. Solo pueden postular empresas con sede en Brasil.",
-      "body": [
-        "El programa Rio.IA Hub, del Instituto ECOA de la PUC-Rio, tiene abierta su convocatoria 02/2026 para startups que apliquen inteligencia artificial a retos del Sistema Único de Salud (SUS). Entre las instituciones que plantean los desafíos están la Secretaría Municipal de Salud de Río, Fiocruz y el Instituto Nacional del Cáncer.",
-        "Cada startup recibe 135.675 reales brutos no reembolsables. Según Pyme Noticias, debe transferir el 35 % de ese monto a la PUC-Rio y contratar un paquete de la plataforma Qilbee por al menos cuatro meses. Hay 14 cupos, cuatro de ellos reservados a empresas del estado de Río de Janeiro.",
-        "Se exige una empresa constituida en Brasil y una prueba de concepto validada. Las inscripciones abrieron el 1 de diciembre de 2026 y cierran el 29 de enero de 2027 a las 23:59, hora de Brasilia."
-      ],
-      "source": {
-        "name": "Rio.IA (PUC-Rio)",
-        "url": "https://editais.rio-ia.instituto.ecoa.puc-rio.br/",
-        "note": "Portal oficial en portugués. Los requisitos, los costos y la fecha de la noticia provienen de Pyme Noticias; no se pudo leer el PDF de las bases."
-      },
-      "tags": [
-        "Brasil",
-        "salud digital",
-        "startups",
-        "cierra 29 ene 2027"
       ]
     }
   ]
