@@ -1,0 +1,16 @@
+{
+  "meta.title": "Notybook — Tecnología, inteligencia artificial y ciencia",
+  "meta.description": "Noticias verificables sobre modelos de lenguaje de Estados Unidos y China, IA física, medicina y genómica. Cada nota enlaza a su fuente original.",
+  "ui.skip": "Saltar al contenido",
+  "ui.language": "Idioma",
+  "ui.sections": "Secciones",
+  "ui.search_label": "Buscar noticias",
+  "ui.search_placeholder": "Buscar…",
+  "ui.loading": "Cargando noticias…",
+  "site.tagline": "Tecnología · Inteligencia Artificial · Ciencia",
+  "footer.about": "Resúmenes en español de noticias de tecnología. Cada nota enlaza a la publicación original, que es la fuente de referencia.",
+  "footer.seal_label": "Sello: creado por UmayuxLabs, mantenido por umy-studio",
+  "footer.seal_ring": "UMAYUXLABS · HECHO CON CUIDADO · UMY-STUDIO ·",
+  "footer.created_by": "Sitio creado por",
+  "footer.maintained_by": "y mantenido por la plataforma agéntica"
+}

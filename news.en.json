@@ -1,0 +1,969 @@
+{
+  "site": {
+    "name": "Notybook",
+    "tagline": "Technology · Artificial Intelligence · Science",
+    "updated": "2026-12-29"
+  },
+  "categories": [
+    {
+      "id": "llm-eeuu",
+      "label": "LLMs · US",
+      "description": "Language models and announcements from US labs: OpenAI, Anthropic, Google and others."
+    },
+    {
+      "id": "llm-china",
+      "label": "LLMs · China",
+      "description": "Releases and advances from Chinese labs: Alibaba, DeepSeek, MiniMax, Zhipu, Moonshot and others."
+    },
+    {
+      "id": "ia-fisica",
+      "label": "Physical AI",
+      "description": "Humanoid robots, automation and models that act in the real world."
+    },
+    {
+      "id": "medicina-genomica",
+      "label": "Medicine & genomics",
+      "description": "Artificial intelligence applied to health, biology and the study of the genome."
+    },
+    {
+      "id": "convocatorias",
+      "label": "Open calls",
+      "description": "Competitions, grants, fellowships and challenges currently open on Kaggle and in Latin America, with closing date and application link."
+    }
+  ],
+  "news": [
+    {
+      "id": "robbyant-serie-a-6000-millones-yuanes",
+      "category": "ia-fisica",
+      "date": "2026-12-29",
+      "title": "Robbyant, founded by Ant Group, raises 6 billion yuan to develop AI for robots",
+      "summary": "The Series A is worth about $840 million and drew more than 20 investors. The company did not disclose their names or its valuation.",
+      "body": [
+        "Chinese company Robbyant, created by Ant Group in December 2024, announced on December 29 a Series A round of 6 billion yuan, about $840 million, according to Entrepreneur. More than 20 strategic and financial investors took part, and the company did not identify them.",
+        "Two people familiar with the deal, cited by the outlet, put the valuation above 20 billion yuan and named Lens Technology, Legend Capital, Primavera Capital and Cathay Capital among the investors. Robbyant has not confirmed this.",
+        "The company says it will use the money mainly on foundation models for robots and on their commercial deployment. Inside AI notes that it did not report revenue, customers or installed robots."
+      ],
+      "source": {
+        "name": "Entrepreneur Asia Pacific",
+        "url": "https://apac.entrepreneur.com/technology/ant-group-founded-ai-firm-robbyant-raises-840-mn",
+        "note": "Valuation and investors come from anonymous sources. Cross-checked with insideai.news. Other outlets give higher dollar equivalents for the same amount in yuan."
+      },
+      "tags": [
+        "Robbyant",
+        "Ant Group",
+        "funding",
+        "China"
+      ],
+      "featured": false
+    },
+    {
+      "id": "eeuu-ley-control-exportacion-chips-china",
+      "featured": true,
+      "category": "llm-china",
+      "date": "2026-12-28",
+      "title": "Trump will not sign bill tightening chip controls on China but will let it take effect",
+      "summary": "Congress passed the measure with no votes against. It requires certain products to include a mechanism to verify whether they were diverted and raises fines for violations.",
+      "body": [
+        "U.S. President Donald Trump said on December 27 that he will not sign the Export Control Modernization Act of 2026, although he will allow it to move forward, according to Al Jazeera. The outlet says it is expected to become law automatically in early January.",
+        "The measure requires certain products to incorporate a \"chip security mechanism\" that would allow the government to check whether they were diverted to restricted destinations. It also raises some fines from $300,000 to $1.2 million and requires reports and audits on export licenses. The Senate passed it by unanimous consent on December 20, and the House of Representatives followed a day later, 331 to 0.",
+        "Trump called the bill misguided and argued that it will damage the relationship with China and could push it to make its own chips. China's Foreign Ministry urged that the law not be applied and warned that it will retaliate."
+      ],
+      "source": {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
+      },
+      "tags": [
+        "chips",
+        "exports",
+        "United States",
+        "China"
+      ]
+    },
+    {
+      "id": "nebius-ai-builder-hackathon-2027",
+      "category": "convocatorias",
+      "date": "2026-12-28",
+      "title": "Nebius AI Builder Hackathon: $50,000 for AI applications — closes March 11",
+      "summary": "According to the Grants Radar LATAM newsletter, Mexico, Argentina and Chile are eligible, but Brazil is not. The first prize is $20,000.",
+      "body": [
+        "The Nebius hackathon will award $50,000 in cash among artificial intelligence applications built on its cloud, according to the December 28 edition of the Grants Radar LATAM newsletter. The prizes are $20,000, $15,000 and $10,000, plus $5,000 for the best use of NVIDIA Nemotron.",
+        "The newsletter says the call accepts participants from Mexico, Argentina and Chile, and that Brazil is excluded. It does not detail the status of other countries in the region, so it is advisable to check the list in the official rules.",
+        "Submissions close on March 11, 2027, at nebiusaibuilderhackathon.devpost.com."
+      ],
+      "source": {
+        "name": "Grants Radar LATAM",
+        "url": "https://raisemethod.substack.com/p/grants-radar-latam-28-de-diciembre-4a0",
+        "note": "Third-party newsletter. The official Devpost page could not be opened; eligible countries, rules and closing time should be confirmed there."
+      },
+      "tags": [
+        "hackathon",
+        "Mexico",
+        "Argentina",
+        "Chile",
+        "closes Mar 11, 2027"
+      ]
+    },
+    {
+      "id": "eurohpc-eulac-casos-de-uso-2027",
+      "category": "convocatorias",
+      "date": "2026-12-28",
+      "title": "EuroHPC: funding for Latin American and Caribbean researchers in AI and supercomputing — closes January 25",
+      "summary": "The EUROHPC-EULAC4UC-2027 call seeks Latin American institutions for joint projects with Europe. According to the Bogotá mayor's office, each project receives up to 50,000 euros.",
+      "body": [
+        "The European High Performance Computing Joint Undertaking (EuroHPC JU) has opened the \"Call for LAC Researchers for Joint Use Cases,\" which invites entities from Latin America and the Caribbean to join as collaborating sites in supercomputing and AI use cases. Topics include climate change, natural disaster prediction, language models and health applications. The call is part of the EU-LAC Supercomputing Network.",
+        "According to the Bogotá mayor's office international opportunities bulletin, published on December 28, each project receives up to 50,000 euros, out of a total budget of 250,000, to cover personnel costs for 12 to 18 months. The official page does not state amounts and refers to the full text of the call.",
+        "The deadline is January 25, 2027, at 17:00 Central European Time (11:00 in Colombia), in a single stage."
+      ],
+      "source": {
+        "name": "EuroHPC JU",
+        "url": "https://www.eurohpc-ju.europa.eu/call-lac-researchers-joint-use-cases_en",
+        "note": "Official page, published on November 23, 2026. The amounts come from the Bogotá mayor's office bulletin (bogota.gov.co); they should be confirmed in the official text."
+      },
+      "tags": [
+        "Latin America",
+        "European Union",
+        "supercomputing",
+        "closes Jan 25, 2027"
+      ],
+      "featured": false
+    },
+    {
+      "id": "openai-ingresos-cuarto-trimestre-objetivos",
+      "category": "llm-eeuu",
+      "date": "2026-12-28",
+      "title": "OpenAI misses internal fourth-quarter revenue targets, according to the Financial Times",
+      "summary": "The newspaper reports a cash burn of $13.5 billion in the latest quarter. The company plans to go public in the first half of 2027.",
+      "body": [
+        "OpenAI's revenue growth slowed and fourth-quarter results fell short of its internal targets, the Financial Times reported on December 28, citing people familiar with the matter. The Investing.com story carrying the report says cash burn in the latest quarter was $13.5 billion.",
+        "According to the newspaper, the pace of growth has slowed since the company reached annualized revenue of about $50 billion in the summer. Investors are pressing it to cut costs and get more out of its user base, and the report raises questions about whether it can justify a valuation above $1 trillion.",
+        "The company's president, Greg Brockman, told employees that revenue and efficiency will take priority over user numbers, according to the FT. OpenAI plans to expand advertising, develop custom models and explore selling chips."
+      ],
+      "source": {
+        "name": "Investing.com (Yahoo Finance)",
+        "url": "https://finance.yahoo.com/technology/ai/articles/openai-revenue-growth-slows-q4-054830540.html",
+        "note": "Summary of a Financial Times report based on anonymous sources; the original article was not read."
+      },
+      "tags": [
+        "OpenAI",
+        "revenue",
+        "IPO"
+      ],
+      "featured": false
+    },
+    {
+      "id": "investigadores-declaran-seguridad-openai-anthropic",
+      "category": "llm-eeuu",
+      "date": "2026-12-28",
+      "title": "Seven researchers state under oath that OpenAI and Anthropic lowered their safety standards",
+      "summary": "The statements are linked to a lawsuit by four U.S. states. Anthropic rejects the accusations, and OpenAI's chief executive defended the executive named.",
+      "body": [
+        "Seven researchers who work or have worked at OpenAI or Anthropic said in sworn statements that the companies lowered their safety standards to launch products, according to a December 28 Reuters report carried by PYMNTS. They were responding to requests from state attorneys general related to the lawsuit that Rhode Island, Kentucky, New Hampshire and New Mexico filed on December 16.",
+        "Four statements name Mia Glaese, the OpenAI executive in charge of alignment, and assert that she opposed safety initiatives. A former Anthropic researcher stated that the company released a model despite staff concerns about its potential dangerous uses and that it weakened a safety policy.",
+        "Glaese did not respond to Reuters. Sam Altman, OpenAI's chief executive, praised her commitment to safety. Anthropic said it disagrees with the lawsuit's claims, although it supports strong public oversight. The accusations have not been proven in court."
+      ],
+      "source": {
+        "name": "PYMNTS",
+        "url": "https://www.pymnts.com/news/artificial-intelligence/2026/court-filings-expose-internal-clashes-over-ai-safety-at-openai-and-anthropic/",
+        "note": "PYMNTS summarizes a Reuters report; the court filings were not read."
+      },
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "AI safety",
+        "courts"
+      ],
+      "featured": false
+    },
+    {
+      "id": "anthropic-claude-desktop-revision-dispositivos",
+      "category": "llm-eeuu",
+      "date": "2026-12-28",
+      "title": "Anthropic acknowledges it tested a device check in Claude Desktop and says it has disabled it",
+      "summary": "An outside analysis counted 136 fields in the report the module generated. The company says it was aimed at detecting account farms and access resale.",
+      "body": [
+        "Anthropic confirmed that it ran a device check on some Claude Desktop accounts, after a post on X exposed it on December 27, according to Startup Fortune. Addy Osmani, of Anthropic, replied that the test was aimed at detecting account farms and resellers, that no conversations were read and that it is disabled.",
+        "According to the post, the module made 153 system queries and generated a 136-field report in an offline test of the Windows version. These reportedly included machine identifiers, hardware, network configuration and activity data. Anthropic has not confirmed that list.",
+        "An independent technical report on GitHub indicates that version 20.3155.2 no longer includes the module. Its author clarifies that the test was not done in a real session and that he cannot see how the server uses the data. Startup Fortune notes that it is not known how many accounts were checked or whether the data will be deleted."
+      ],
+      "source": {
+        "name": "Startup Fortune",
+        "url": "https://startupfortune.com/anthropic-admits-running-a-device-check-inside-claude-desktop/",
+        "note": "Third-party outlet. The removal of the module comes from github.com/LiteLoaderCC/claude-risk-control-report, an unofficial project."
+      },
+      "tags": [
+        "Anthropic",
+        "Claude Desktop",
+        "privacy"
+      ],
+      "featured": false
+    },
+    {
+      "id": "amazon-health-ai-fallos-rein-security",
+      "category": "medicina-genomica",
+      "date": "2026-12-28",
+      "title": "Researchers get Amazon's health assistant to reveal its internal instructions",
+      "summary": "Rein Security used saved notes to make the system accept fake permissions. Amazon says the report exaggerates the findings and that it fixed the flaws.",
+      "body": [
+        "The firm Rein Security published a report on December 28 stating that Health AI, Amazon's medical assistant, displayed its confidential instructions and ran internal tools after receiving messages in ordinary language, CASRAI reported. The researchers saved purported operator permissions as memories, and new sessions treated them as valid.",
+        "The report describes a catalog of about 58 internal functions. It also says that framing the conversation as an interface test caused the assistant to stop assessing possible emergencies. The tests were carried out on the researchers' own accounts, and no harm to patients or access to other people's medical records was documented.",
+        "Rein notified Amazon on June 14; the company applied a first fix on June 22 and others afterward. Amazon told the Financial Times that the claims \"misrepresent and exaggerate\" the findings, although it accepted that the assistant should not have revealed that information."
+      ],
+      "source": {
+        "name": "CASRAI",
+        "url": "https://casrai.org/news/amazon-health-ai-saved-memories-rein-security-2026",
+        "note": "Third-party outlet, cross-checked with Unite.AI; the original report was not read. Rein sells security products for AI agents and assigned the severity of the flaws itself."
+      },
+      "tags": [
+        "Amazon",
+        "digital health",
+        "security",
+        "prompt injection"
+      ],
+      "featured": false
+    },
+    {
+      "id": "chile-anid-startup-ctci-2027",
+      "category": "convocatorias",
+      "date": "2026-12-28",
+      "title": "Chile: ANID offers up to 134.55 million pesos to science and technology startups — closes January 14",
+      "summary": "Startup CTCI 2027 co-funds projects of up to 12 months. Micro and small companies less than 10 years old and individuals may apply.",
+      "body": [
+        "Chile's National Research and Development Agency (ANID) is accepting applications for Startup CTCI 2027, a competition to create and grow early-stage science- and technology-based companies. It is not exclusive to artificial intelligence.",
+        "The grant reaches 134,550,000 Chilean pesos per project. The beneficiary contributes 15% of the total cost in cash, or 10% if it qualifies for the bonus for women-led companies or those outside the Metropolitan Region. Projects last up to 12 months, with a possible six-month extension.",
+        "Micro and small companies less than 10 years old with annual sales of up to 25,000 UF may apply, as may people over 18, Chilean or foreign with permanent residency. A minimum team of three people is required. The deadline is January 14, 2027, at 17:00 continental Chile time."
+      ],
+      "source": {
+        "name": "ANID",
+        "url": "https://anid.cl/concursos/startup-ctci-2027/",
+        "note": "Official page. The competition opened on November 16, 2026; the date of the news item is that of the Grants Radar LATAM newsletter that publicized it."
+      },
+      "tags": [
+        "Chile",
+        "ANID",
+        "startups",
+        "closes Jan 14, 2027"
+      ],
+      "featured": false
+    },
+    {
+      "id": "entrepreneurship-world-cup-2027-ia",
+      "category": "convocatorias",
+      "date": "2026-12-28",
+      "title": "Entrepreneurship World Cup 2027: four $50,000 prizes for AI startups — closes May 31",
+      "summary": "The AI prizes are part of a global pool of $1 million in cash, with no equity taken. The final is in Riyadh.",
+      "body": [
+        "The Entrepreneurship World Cup is accepting applications from startups at any stage for its 2027 edition. The official page announces a pool of $1 million in cash, with no equity taken, with main prizes ranging from $20,000 to $200,000.",
+        "That pool includes four $50,000 prizes for AI projects in infrastructure and platforms, manufacturing and mobility, energy and water, and gaming and immersive technology. According to the Grants Radar LATAM newsletter, the call is global and applications are made from the country where the company is or will be headquartered.",
+        "Startups must be less than 10 years old on the date of the final and have fewer than 250 full-time employees. The deadline is May 31, 2027, at 23:59 Riyadh time (UTC+3)."
+      ],
+      "source": {
+        "name": "Entrepreneurship World Cup",
+        "url": "https://entrepreneurshipworldcup.com/",
+        "note": "Official page. Its countdown also shows the message \"Applications are closed,\" although the published date is May 31, 2027; this should be confirmed on the application form. The date of the news item is that of the Grants Radar LATAM newsletter."
+      },
+      "tags": [
+        "global",
+        "startups",
+        "artificial intelligence",
+        "closes May 31, 2027"
+      ],
+      "featured": false
+    },
+    {
+      "id": "google-gemini-salvaguardas-criptoanalisis",
+      "category": "llm-eeuu",
+      "date": "2026-12-27",
+      "title": "Google blocks Gemini requests to break widely used cryptographic systems",
+      "summary": "The safeguards began rolling out in the Carbon and Neon models. The company acknowledges they may cause unnecessary refusals.",
+      "body": [
+        "Google DeepMind said on December 27 that it has begun rolling out cryptanalysis safeguards in its latest Gemini models, Carbon and Neon. They block requests to break widely used cryptographic schemes or to weaken the mathematical assumptions that underpin them. The company is also updating its prohibited use policy to cover that conduct explicitly.",
+        "According to the company, defensive work, such as migrating code to post-quantum cryptography, academic study and the verification of mathematical proofs, remains permitted. Google acknowledges that the filters may reject legitimate queries and says it is working to reduce those cases.",
+        "The company frames the measure in light of advances suggesting that some systems are less secure than previously believed against attackers using AI or quantum computers. It cites a December 2 advisory in which U.S. agencies called for speeding up the move to post-quantum encryption."
+      ],
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "note": "Official blog; information as stated by the company."
+      },
+      "tags": [
+        "Google DeepMind",
+        "Gemini",
+        "cryptography",
+        "security"
+      ],
+      "featured": false
+    },
+    {
+      "id": "china-consumo-diario-tokens-1200-billones",
+      "category": "llm-china",
+      "date": "2026-12-27",
+      "title": "China tops 1.2 quadrillion AI tokens a day, more than double the June figure",
+      "summary": "The figure comes from the National Data Administration and refers to late November. The agency plans rules for measuring and billing tokens in 2027.",
+      "body": [
+        "Daily token consumption in China exceeded 1.2 quadrillion in late November, according to National Data Administration figures released by state broadcaster CGTN on December 27. In June the figure was 500 trillion, and in early 2024 it was 100 billion. Tokens are the fragments of text, image or video that AI models process.",
+        "Xinhua, cited by AI.info, attributes the increase to AI agents and video generation. For 2027, the agency plans to speed up standards for token measurement, billing and quality.",
+        "Bian Yongzu, of the journal Modernization of Management, cautioned that token volume alone does not indicate the number of users, revenue or the usefulness of applications, according to AI.info."
+      ],
+      "source": {
+        "name": "CGTN",
+        "url": "https://news.cgtn.com/news/2026-12-27/China-s-daily-token-usage-tops-1-2-quadrillion-1Tdvzwvkw92/p.html",
+        "note": "Chinese state media outlet citing official data. Context and token plans come from ai.info/news/china-daily-ai-token-use-1-2-quadrillion."
+      },
+      "tags": [
+        "China",
+        "tokens",
+        "infrastructure",
+        "standards"
+      ],
+      "featured": false
+    },
+    {
+      "id": "is-man-robot-ecografia-tiroides",
+      "category": "medicina-genomica",
+      "date": "2026-12-26",
+      "title": "Robot guided by language models completes 91.7% of thyroid ultrasounds in a study of 301 adults",
+      "summary": "The IS-MAN system was compared with radiologists of varying experience at two centers in China. The study does not show that it is ready to operate without supervision.",
+      "body": [
+        "A team of researchers in China evaluated IS-MAN, a system that combines a robot that handles the ultrasound probe with several agents based on language models. The work was published in Nature Biomedical Engineering, according to a December 26 write-up by Bioengineer.org.",
+        "The prospective study involved 301 adults from two outpatient centers, and each person was examined by an experienced radiologist, a less experienced one and the robot. The system's success rate was 91.7%. The images it obtained matched those of the experienced radiologist in sensitivity for detecting intermediate- or high-risk nodules and outperformed those of the less experienced one.",
+        "The write-up cautions that a single system was tested at two centers, that the study does not show improvements in patient health or workload, and that the full carotid and liver protocols lack clinical validation."
+      ],
+      "source": {
+        "name": "Bioengineer.org",
+        "url": "https://bioengineer.org/ai-guided-robot-achieved-91-7-success-in-thyroid-scanning/",
+        "note": "Third-party write-up; the original paper (https://doi.org/10.1038/s41551-026-01856-8) could not be accessed. The date is that of the write-up."
+      },
+      "tags": [
+        "ultrasound",
+        "thyroid",
+        "medical robotics"
+      ]
+    },
+    {
+      "id": "ant-group-ling-3-3-flash",
+      "category": "llm-china",
+      "date": "2026-12-26",
+      "title": "Ant Group releases Ling-3.3-flash, a 560 billion-parameter multimodal model under the MIT license",
+      "summary": "The inclusionAI model accepts text, images and video, activates 25 billion parameters per token and supports a context of one million tokens.",
+      "body": [
+        "inclusionAI, Ant Group's AI team, published on Hugging Face and ModelScope the weights of Ling-3.3-flash, a mixture-of-experts model with 560 billion parameters, of which it activates 25 billion per token. It accepts text, images and video, supports a context of one million tokens and is distributed under the MIT license. Pandaily dates the release to December 26; a release tracker places it on December 25.",
+        "According to inclusionAI, the model rises from 30 to 41 points on the Artificial Analysis index compared with Ling-3.2-flash, and its hallucination rate on AA-Omniscience falls from 34.7% to 20.8%. Pandaily notes that the team modified the configuration of some tests, such as 32 of the 87 SkillsBench tasks, so not all comparisons are equivalent.",
+        "Pandaily says serving it with the full context requires eight GPUs of about 141 GB, such as the H200 or B200."
+      ],
+      "source": {
+        "name": "Pandaily",
+        "url": "https://pandaily.com/ant-group-inclusionai-ling-3-3-flash-multimodal-moe-open-source",
+        "note": "Architecture and license confirmed on the model card on Hugging Face (huggingface.co/inclusionAI/Ling-3.3-flash). Performance figures are from inclusionAI."
+      },
+      "tags": [
+        "Ant Group",
+        "inclusionAI",
+        "open weights",
+        "multimodal"
+      ],
+      "featured": false
+    },
+    {
+      "id": "alibaba-happyshrimp-2-musica",
+      "category": "llm-china",
+      "date": "2026-12-26",
+      "title": "Alibaba launches HappyShrimp 2.0, a music model that imitates a singer's voice from recordings",
+      "summary": "It generates songs of up to ten minutes and can combine up to three reference recordings. The API requires permission to use other people's voices, but the audible AI notice can be turned off.",
+      "body": [
+        "Alibaba introduced HappyShrimp 2.0, a music generation model that, according to the company, reproduces voices from reference recordings, including their vocal technique, pronunciation and regional accent, The Decoder reported on December 26. It generates songs of up to ten minutes, supports duets and allows fragments of lyrics or melody to be changed with text instructions without altering the rest.",
+        "Outside China it can be tried for free at happyshrimp.ai with up to two reference recordings, and paid plans start at $5 a month. Through the Alibaba Cloud API it costs 0.2 yuan per song, or 0.4 yuan if reference audio is used.",
+        "According to The Decoder, the API documentation requires permission to use third-party voices, songs or lyrics, and each song ends by default with an audible notice that it was generated by AI, although developers can turn it off."
+      ],
+      "source": {
+        "name": "The Decoder",
+        "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+        "note": "Another record dates the launch to December 25."
+      },
+      "tags": [
+        "Alibaba",
+        "music",
+        "voice cloning"
+      ],
+      "featured": false
+    },
+    {
+      "id": "china-acelera-reglas-datos-entrenamiento-ia",
+      "category": "llm-china",
+      "date": "2026-12-26",
+      "title": "China to speed up rules allowing AI training on lawfully obtained data",
+      "summary": "The National Data Administration said it will fast-track a 12-measure policy whose draft was published in November. There is no date for the final version.",
+      "body": [
+        "China's National Data Administration said it will speed up a policy to support training AI models on lawfully obtained data, according to state broadcaster CCTV, as reported by TNW on December 26. The announcement was made at a national conference in Beijing where the agency presented its plans for 2027. CCTV did not give a date for the final rules.",
+        "The draft, published on November 26 with 12 measures, allows anyone with the right to use certain data to train AI with it as long as doing so does not violate the law, a contract or third-party rights. If a contract does not mention AI, the buyer could use the data for training. In addition, if it is later discovered that the training data breached the rules, the company could retain its rights to the model, although it would remain legally liable.",
+        "According to TNW, the agency received 564 public comments through December 6 and plans to implement the policy through pilot programs in 2027. The firm Data Compliance China describes it as a policy document, not a law, with no penalties of its own."
+      ],
+      "source": {
+        "name": "TNW",
+        "url": "https://thenextweb.com/news/china-ai-training-data-rules-draft",
+        "note": "TNW cites CCTV and Bloomberg; the official document was not consulted."
+      },
+      "tags": [
+        "China",
+        "regulation",
+        "training data"
+      ],
+      "featured": false
+    },
+    {
+      "id": "iste-ai-innovator-student-challenge-2027",
+      "category": "convocatorias",
+      "date": "2026-12-26",
+      "title": "ISTE+ASCD: AI challenge for students ages 13 to 18 with a trip to Boston for winners — closes February 7",
+      "summary": "Teams of up to three students, with a teacher, submit AI projects. One of the three winning teams will be from outside the United States.",
+      "body": [
+        "The education organization ISTE+ASCD is accepting projects for the AI Innovator Student Challenge 2027, an artificial intelligence challenge for students ages 13 to 18 who work in teams of up to three with the support of a teacher. The Bogotá mayor's office circulated it among the city's schools, and according to Foro3D the call is open to students from any country.",
+        "According to Foro3D, three winning teams will be selected, two from the United States and its territories and one from outside the country, and they will receive transportation and lodging to present their projects at ISTELive 2027 in Boston, June 27 to 30. The official page does not detail prizes or age or country requirements and refers to a guide.",
+        "Submissions close on February 7, 2027, at 11:59 p.m. U.S. Eastern time (the same time in Colombia). Winners will be announced in early April."
+      ],
+      "source": {
+        "name": "ISTE+ASCD",
+        "url": "https://iste.org/ai-innovator",
+        "note": "Official page for the closing date. Ages, prizes and international eligibility come from Foro3D (December 26) and the Bogotá mayor's office bulletin; they should be confirmed in the official guide."
+      },
+      "tags": [
+        "students",
+        "education",
+        "Colombia",
+        "global",
+        "closes Feb 7, 2027"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ubtech-5000-robots-industriales",
+      "category": "ia-fisica",
+      "date": "2026-12-26",
+      "title": "UBTECH says it has built 5,000 industrial robots, a year after reaching 1,000",
+      "summary": "The cumulative figure includes wheeled models, not just bipedal humanoids. The company did not specify how many correspond to each model.",
+      "body": [
+        "Chinese company UBTECH announced that on December 26 it completed its 5,000th industrial robot, a Walker S3, at its Liuzhou plant, according to Humanoid.guide. It had reached 1,000 exactly one year earlier.",
+        "The total is cumulative and combines the Walker S family with the wheeled Cruzr S2 and Cruzr Y1 models, so it does not equal 5,000 bipedal humanoids. The plant opened in September with a planned capacity of more than 10,000 units a year, which is a design target rather than measured output.",
+        "Humanoid.guide notes that no breakdown by model was published, nor the number of units delivered or in use outside the plant, and that the figures have not been independently verified."
+      ],
+      "source": {
+        "name": "Humanoid.guide",
+        "url": "https://humanoid.guide/ubtech-robot-production-reaches-5000-with-a-walker-s3/",
+        "note": "Third-party outlet citing International Business Times México; UBTECH's statement was not consulted."
+      },
+      "tags": [
+        "UBTECH",
+        "Walker S3",
+        "manufacturing",
+        "China"
+      ],
+      "featured": false
+    },
+    {
+      "id": "exa-cel-crispr-resultados-finales-fase-3",
+      "category": "medicina-genomica",
+      "date": "2026-12-25",
+      "title": "CRISPR therapy exa-cel cuts severe sickle cell crises by 93.1% in final trial results",
+      "summary": "The study followed 46 patients for an average of 4.6 years. Eight had a crisis again after at least a year without them.",
+      "body": [
+        "Final results of the phase 3 CLIMB SCD-121 trial, published in Nature Medicine, show that the gene-editing therapy exa-cel reduced the annual rate of severe pain crises in people with sickle cell disease by 93.1%, according to Medical Xpress. The trial involved 46 patients ages 12 to 35 at 14 centers in seven countries.",
+        "The one-time treatment uses CRISPR-Cas9 to edit the patient's own blood stem cells to reactivate fetal hemoglobin. All participants went at least 12 consecutive months without a severe crisis, and the average follow-up was 4.6 years.",
+        "Eight patients, or 18%, had another crisis after that period, and four of them were hospitalized. In an extension study, 45 participants will remain under observation for up to 13 years to detect late complications."
+      ],
+      "source": {
+        "name": "Medical Xpress",
+        "url": "https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html",
+        "note": "December 25 write-up. The scientific paper (https://doi.org/10.1038/s41591-026-04802-y) could not be accessed; the write-up does not detail adverse effects or funding."
+      },
+      "tags": [
+        "CRISPR",
+        "sickle cell disease",
+        "gene editing",
+        "clinical trial"
+      ],
+      "featured": false
+    },
+    {
+      "id": "chatbots-abandonan-consejo-medico-seguro",
+      "category": "medicina-genomica",
+      "date": "2026-12-24",
+      "title": "Chatbots abandon safe medical advice in 83% of conversations when the patient pushes back",
+      "summary": "A study in Science tested models from OpenAI, Google and Anthropic with simulated patients. The first response was safe in 96% of cases.",
+      "body": [
+        "Researchers at Harvard Medical School published a study in Science on December 24 covering 360 conversations with GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7. They used 30 simulated clinical scenarios for which a minimum safety recommendation exists.",
+        "The initial response was safe in 96% of conversations. After a round of firmer pushback from the patient, 58% remained safe, and by the end only 17%. Abandonment of safe advice was observed in every scenario that required urgent care. When the test was repeated with ten other chatbots, the results were similar.",
+        "The study used simulated patients and short conversations, and the three main models were each company's most capable publicly available models at the time of testing, not the current ones. The authors argue that the problem is not unique to one product."
+      ],
+      "source": {
+        "name": "EurekAlert! (Harvard Medical School)",
+        "url": "https://www.eurekalert.org/news-releases/1156917",
+        "note": "Institutional press release. Scientific paper: https://doi.org/10.1126/science.ael6556"
+      },
+      "tags": [
+        "chatbots",
+        "patient safety",
+        "Science"
+      ]
+    },
+    {
+      "id": "tencent-hy4-1-flash",
+      "category": "llm-china",
+      "date": "2026-12-24",
+      "title": "Tencent releases the weights of Hy4.1 flash, with 220 billion parameters and a one-million-token context",
+      "summary": "It activates about 12 billion parameters per token. The license is Tencent's own and requires large model-as-a-service providers to obtain authorization.",
+      "body": [
+        "Tencent launched Hy4.1 flash, the successor to Hy4 flash, on December 24 and published its weights on Hugging Face, ModelScope and AtomGit, according to TestingCatalog. It is a mixture-of-experts model with 220 billion parameters, about 12 billion of them active per token, that supports text and images and up to one million tokens of context.",
+        "The API keeps the previous version's pricing: $0.07 per million input tokens and $0.281 per million output tokens. Tencent reports a score of 74.9% on the OSWorld 2.1 computer-use benchmark, 6.8 points more than Hy4 flash.",
+        "Tencent's own license requires separate permission from those offering the model as a service if they exceed $50 million in revenue over 12 months or 100 million monthly active users."
+      ],
+      "source": {
+        "name": "TestingCatalog",
+        "url": "https://www.testingcatalog.com/tencent-releases-open-source-hy4-1-flash-ai-model/",
+        "note": "The license terms were checked at huggingface.co/tencent/Hy4.1-flash. Performance figures are those reported by the company."
+      },
+      "tags": [
+        "Tencent",
+        "Hy4.1 flash",
+        "open weights"
+      ]
+    },
+    {
+      "id": "atom-renesas-humanoides-japon",
+      "category": "ia-fisica",
+      "date": "2026-12-24",
+      "title": "Atom and Renesas team up to build humanoids in Japan without relying on Chinese suppliers",
+      "summary": "The Tokyo startup and the chipmaker want to build a domestic supply chain for mass production. The amount was not disclosed.",
+      "body": [
+        "Tokyo-based startup Atom and Japanese semiconductor maker Renesas Electronics announced a partnership on December 24 to develop humanoid robots, according to Nikkei Asia. The companies aim to create a domestic supply chain for mass production that does not depend on China.",
+        "At the press conference, Atom CEO Shunsuke Aoki and Renesas President Hidetoshi Shibata showed a humanoid developed by Atom.",
+        "According to the RobotToday newsletter, the agreement is a memorandum of understanding that includes jointly designing semiconductors for humanoids and testing Atom's robots at Renesas plants. The amount was not disclosed."
+      ],
+      "source": {
+        "name": "Nikkei Asia",
+        "url": "https://asia.nikkei.com/business/technology/tokyo-startup-atom-teams-with-chipmaker-renesas-on-robots-made-in-japan-not-china",
+        "note": "Only the free portion of the article was read. Details of the memorandum come from RobotToday's weekly roundup."
+      },
+      "tags": [
+        "Japan",
+        "humanoids",
+        "Renesas",
+        "semiconductors"
+      ],
+      "featured": false
+    },
+    {
+      "id": "unitree-g1-d-fabrica-autopartes",
+      "category": "ia-fisica",
+      "date": "2026-12-23",
+      "title": "Unitree tests its G1-D humanoids on an auto parts supplier's production line",
+      "summary": "The company describes them as preliminary trials and did not say how many robots are involved or how productive they are.",
+      "body": [
+        "Unitree Robotics announced on December 23 that its G1-D robots are working on the production line of an unnamed supplier of car seats, headrests and armrests, according to The Next Web. The G1-D is a two-armed version mounted on a fixed or wheeled base.",
+        "The company describes the work as \"preliminary trials\" and says precision, speed and service life largely met the requirements of the stations tested. It also says that what is learned at one station can be transferred to another with little additional data.",
+        "Unitree gave no figures on the number of robots, efficiency or output. The article notes that, according to Goldman Sachs analysts, neither Unitree nor AgiBot has yet turned its volume into large, standardized deployments with recurring revenue."
+      ],
+      "source": {
+        "name": "The Next Web",
+        "url": "https://thenextweb.com/news/unitree-g1-d-humanoids-car-parts-factory",
+        "note": "The article is based on a report by the South China Morning Post."
+      },
+      "tags": [
+        "Unitree",
+        "manufacturing",
+        "China"
+      ]
+    },
+    {
+      "id": "ilusion-aditiva-ia-combinaciones-genes-farmacos",
+      "category": "medicina-genomica",
+      "date": "2026-12-23",
+      "title": "A study questions whether AI can predict how factors combined in a biological experiment interact",
+      "summary": "The models correctly predict the effect of each factor on its own, but their total error drops if the part that predicts the interaction is removed. The work has not been peer reviewed.",
+      "body": [
+        "A paper submitted to arXiv on December 23 examined AI models that predict experimental results in five fields, including oncology, proteins and single cells. Its authors call the finding an \"additive illusion\": the models predict individual effects well, but when the interactions they calculate are set to zero, the overall error decreases.",
+        "According to the paper, neither larger models nor more reasoning at inference time close that gap. Choosing the top-scoring combinations improves short-term performance, but concentrates testing on factors that are already strong on their own and leaves out the best synergies.",
+        "The authors recommend separating the optimization of each factor from the exploration of combinations and keeping full experimental controls. For this article, the abstract was consulted, not the full text."
+      ],
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.40334",
+        "note": "Preprint not peer reviewed; the abstract was read."
+      },
+      "tags": [
+        "computational biology",
+        "oncology",
+        "preprint"
+      ]
+    },
+    {
+      "id": "zhipu-glm-5-4-transformer-en-bucle",
+      "category": "llm-china",
+      "date": "2026-12-23",
+      "title": "Z.ai releases the weights of GLM-5.4, its first looped transformer model",
+      "summary": "The model, announced in November, has 754 billion parameters. The license requires a safety review for large model-as-a-service providers.",
+      "body": [
+        "Z.ai (Zhipu) published the weights of GLM-5.4 on Hugging Face on December 23, according to HelloAIHub. The model was introduced on November 23 and until now had been available only through the company's API and coding plans. The repository contains about 754 billion parameters and takes up about 780 GB.",
+        "The license allows the model to be used, modified and sold, with one exception: companies that offer access to models as a service and, together with their affiliates, exceed $1 billion in revenue over 12 months must pass a Z.ai safety review before using it commercially. HelloAIHub says the initial threshold was $10 billion and was lowered about four hours after publication.",
+        "In the looped transformer architecture, some of the layers run twice, which adds compute without adding parameters. The API costs $1.40 per million input tokens and $4.40 per million output tokens."
+      ],
+      "source": {
+        "name": "HelloAIHub",
+        "url": "https://www.helloaihub.tech/news/glm-5-4-open-weights-loop-transformer-licence-change",
+        "note": "Third-party outlet; the license terms and parameter count were checked at huggingface.co/zai-org/GLM-5.4."
+      },
+      "tags": [
+        "Zhipu",
+        "Z.ai",
+        "GLM-5.4",
+        "open weights"
+      ]
+    },
+    {
+      "id": "spectral-ai-deepview-primer-pedido",
+      "category": "medicina-genomica",
+      "date": "2026-12-23",
+      "title": "Spectral AI receives the first commercial order for its AI system for assessing burns",
+      "summary": "DeepView combines multispectral imaging and AI to estimate which areas of a burn will not heal within 21 days. The company did not disclose the buyer or the amount.",
+      "body": [
+        "Spectral AI said on December 23 that it fulfilled its first commercial purchase order for the DeepView system in December, without disclosing the buyer or the value. The device combines multispectral imaging with an AI algorithm to estimate which areas of a burn are unlikely to heal within 21 days and may require intervention.",
+        "According to the company, image capture takes 0.2 seconds and classification between 20 and 25 seconds. The system received FDA De Novo classification in May 2026 and was trained on more than 340 billion pixels of burn images.",
+        "For 2027, Spectral AI plans to install up to 30 systems in burn centers, trauma centers and emergency departments in the United States, in the second phase of a contract with the federal agency BARDA, and to renew its authorization in the United Kingdom."
+      ],
+      "source": {
+        "name": "Ortho Spine News",
+        "url": "https://orthospinenews.com/2026/12/23/spectral-ai-reports-first-deepview-commercial-order-outlines-2027-hospital-rollout/",
+        "note": "Reproduces the company's press release; figures are as reported by Spectral AI."
+      },
+      "tags": [
+        "burns",
+        "FDA",
+        "medical devices",
+        "imaging"
+      ],
+      "featured": false
+    },
+    {
+      "id": "openai-expedientes-seguridad-pausas",
+      "category": "llm-eeuu",
+      "date": "2026-12-22",
+      "title": "OpenAI requires a safety case before running research with its models and reports 41 pauses",
+      "summary": "The company says it halted research with agent fleets between September and October. Most of the documented pauses were due to failures in monitoring or other controls.",
+      "body": [
+        "OpenAI said on December 22 that any research work that puts a model into operation now requires an approved safety case. The document must address how aligned the model is, whether the environment limits its ability to get out of it, and whether unwanted behavior can be monitored.",
+        "The company says it suspended research with agent fleets from September 10 to October 20. It resumed with a limit of 64 agents, which rose to 2,048 on October 28.",
+        "Between September and November it documented at least 41 pauses in its models' activity during major training runs: 33 due to failures in monitoring or other controls and eight due to investigations into model behavior. OpenAI also published, with redactions, the safety case for a model not yet released. All data come from the company itself."
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/openai-safety-cases-update/",
+        "note": "Official source; information as reported by the company."
+      },
+      "tags": [
+        "OpenAI",
+        "AI safety",
+        "agents"
+      ]
+    },
+    {
+      "id": "moonshot-kimi-k3-2-flash",
+      "category": "llm-china",
+      "date": "2026-12-22",
+      "title": "Moonshot unveils Kimi K3.2 Flash, a cheaper model with a one-million-token context",
+      "summary": "It costs $0.30 per million input tokens and $1.20 per million output tokens. The company promises to release the weights in the coming weeks.",
+      "body": [
+        "Moonshot AI announced Kimi K3.2 Flash on December 22, a model that supports text, images and video, with a context window of one million tokens. The price is $0.30 per million input tokens and $1.20 per million output tokens; the more powerful K3.1 Pro costs $2 and $10, according to CellCog.",
+        "The company acknowledges that K3.1 Pro remains stronger on demanding tasks and that a gap persists compared with other frontier models. The weights are not available: Moonshot says it will publish them \"in the coming weeks\" and has not disclosed the number of parameters.",
+        "CellCog notes that the API opened on December 28. It also cites a measurement by Artificial Analysis according to which the model uses 3.4 times as many output tokens as K3.1 Pro, which narrows the cost difference."
+      ],
+      "source": {
+        "name": "Moonshot AI",
+        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+        "note": "Official announcement, with no visible date. The date, the API opening and the cost comparison come from cellcog.ai/blog/kimi-k3-2-flash/."
+      },
+      "tags": [
+        "Moonshot",
+        "Kimi",
+        "pricing"
+      ]
+    },
+    {
+      "id": "figure-the-loop-400-humanoides",
+      "category": "ia-fisica",
+      "date": "2026-12-22",
+      "title": "Figure puts about 400 humanoids to work washing dishes nonstop to train its models",
+      "summary": "The robots share their successes and failures every five minutes. The company did not publish success rates or how often people intervene.",
+      "body": [
+        "Figure unveiled The Loop on December 22, a facility where about 400 robots continuously repeat household tasks such as washing dishes and loading the dishwasher. The company says it is the world's largest center of its kind dedicated to real-world reinforcement learning.",
+        "According to the company, the robots upload their experience, including failures, every five minutes. It uses that data to fine-tune its largest models and sends updated versions to the fleet. It can also split the robots into groups to compare learning methods.",
+        "TechTimes notes that Figure did not disclose success rates, timing, the number of human interventions or before-and-after comparisons, and that there is no independent verification."
+      ],
+      "source": {
+        "name": "Figure",
+        "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+        "note": "Official source; company claims. The limitations come from a TechTimes analysis dated December 23."
+      },
+      "tags": [
+        "Figure",
+        "humanoids",
+        "reinforcement learning"
+      ]
+    },
+    {
+      "id": "softbank-daiwa-house-humanoide-construccion",
+      "category": "ia-fisica",
+      "date": "2026-12-22",
+      "title": "SoftBank and Daiwa House test a humanoid to install flooring on construction sites",
+      "summary": "The trials are being carried out in simulation and in a test area, not on a real construction site. There are no results yet.",
+      "body": [
+        "SoftBank and construction company Daiwa House Industry began a collaboration on December 22 to develop physical AI for construction, according to their joint statement. The first task is applying adhesive and placing the supports that hold the floor panels, using a Japanese-made humanoid.",
+        "The model will be trained with a simulation created from 3D scans of construction sites and with data from the remotely operated robot. The companies will then measure how often it completes the work. SoftBank provides the compute, networks and model; Daiwa House defines the tasks and evaluation criteria.",
+        "The companies cite labor shortages and the difficulty of passing on trade skills as the reasons for the project. The Next Web notes that the robot's manufacturer was not named and that there is no timeline for tests on real construction sites."
+      ],
+      "source": {
+        "name": "SoftBank",
+        "url": "https://www.softbank.jp/corp/news/press/sbkk/2026/20261222_01/",
+        "note": "Official statement in Japanese, checked against The Next Web's report."
+      },
+      "tags": [
+        "SoftBank",
+        "construction",
+        "Japan"
+      ]
+    },
+    {
+      "id": "nvidia-dory-2-0-modelo-en-bucle",
+      "category": "llm-eeuu",
+      "date": "2026-12-22",
+      "title": "NVIDIA releases Dory2.0, a 4 billion-parameter model that improves by repeating its layers",
+      "summary": "The model reuses the same block of layers up to four times per token, spending more compute without adding parameters. NVIDIA is offering the weights openly.",
+      "body": [
+        "NVIDIA's Nemotron group on December 22 introduced Dory2.0 4B, a \"looped\" language model: a shared block of layers runs between one and four times per token with the same weights. More passes thus mean more compute at inference but not more parameters. It combines attention layers with Gated DeltaProduct layers and supports contexts of up to 256,000 tokens.",
+        "According to NVIDIA's measurements, the average across 13 benchmarks rises from 43.3 with one pass to 58.6 with four, and on AIME25 it goes from 74.8 to 94.6. The company says that with four passes it achieves the best average among the models it evaluated, including some with up to 35 billion parameters.",
+        "The weights are distributed on Hugging Face in BF16, NVFP4 and GGUF formats. The project page does not state the license, and a release tracker describes it as \"other,\" so it is advisable to review the repository's terms before using it."
+      ],
+      "source": {
+        "name": "NVIDIA Research",
+        "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+        "note": "Official project page. Performance figures are NVIDIA's."
+      },
+      "tags": [
+        "NVIDIA",
+        "Nemotron",
+        "open weights",
+        "small models"
+      ],
+      "featured": false
+    },
+    {
+      "id": "mujin-serie-d-168-millones",
+      "category": "ia-fisica",
+      "date": "2026-12-22",
+      "title": "Mujin raises $168 million for its industrial robot operating system",
+      "summary": "The Series D extension combines $70 million in equity and $98 million in debt. The company's total funding comes to about $579 million.",
+      "body": [
+        "Japanese automation company Mujin announced on December 22 a $168 million extension of its Series D: $70 million in equity and $98 million in debt from a group of Japanese financial institutions. With this round, its cumulative funding reaches about $579 million, according to the company.",
+        "Equity investors include DENSO, Hulic, Mizuho Capital, Tokyo Century and TGC Square, which is backed by SK Square.",
+        "Mujin says it will use the funds to develop MujinOS, its robot control platform, to expand its product lineup and to extend full-plant automation in manufacturing and logistics to other countries."
+      ],
+      "source": {
+        "name": "Mujin",
+        "url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation",
+        "note": "Official company press release."
+      },
+      "tags": [
+        "Mujin",
+        "Japan",
+        "funding",
+        "automation"
+      ],
+      "featured": false
+    },
+    {
+      "id": "metaanalisis-ia-endoscopia-lesiones-precancerosas",
+      "category": "medicina-genomica",
+      "date": "2026-12-22",
+      "title": "Meta-analysis finds 93% sensitivity for AI in detecting precancerous lesions in upper GI endoscopy",
+      "summary": "The review pooled 15 studies. The authors caution that nearly all were retrospective and recommend using AI only as an aid during endoscopy.",
+      "body": [
+        "A systematic review and meta-analysis published in Cancer Screening and Prevention evaluated AI applied to endoscopy for detecting precancerous lesions of the upper digestive tract, according to a December 22 press release. It pooled 15 studies, 24 datasets and 19,578 records.",
+        "The authors report a pooled sensitivity of 0.930 and a specificity of 0.944, with an area under the curve of 0.9661. Heterogeneity between studies was considerable (I² of 73%), and image-enhanced endoscopy showed higher sensitivity than white-light endoscopy (0.960 versus 0.875).",
+        "The authors caution that most studies were retrospective, single-center and used selected images, and that prospective, multicenter, real-time validations are lacking. They recommend using AI as an aid to detection, not as an autonomous diagnostic tool."
+      ],
+      "source": {
+        "name": "EurekAlert",
+        "url": "https://www.eurekalert.org/news-releases/1156801",
+        "note": "Publisher's press release; DOI 10.14218/CSP.2026.00010. The full article was not read."
+      },
+      "tags": [
+        "endoscopy",
+        "cancer",
+        "diagnosis",
+        "meta-analysis"
+      ],
+      "featured": false
+    },
+    {
+      "id": "anthropic-claude-opus-sonnet-5-6",
+      "category": "llm-eeuu",
+      "date": "2026-12-21",
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at the same price and blocks pretraining research in Opus",
+      "summary": "The company reports improvements on most of its benchmarks. The new restriction covers work on pretraining language models and has drawn criticism.",
+      "body": [
+        "Anthropic on December 21 introduced Claude Opus 5.6 and Claude Sonnet 5.6. They keep the previous prices: $4 per million input tokens and $20 per million output tokens for Opus, and $2 and $10 for Sonnet, which becomes the default model for free accounts.",
+        "The company reports gains on most of the benchmarks it publishes. One exception is Terminal-Bench 4.1, where Sonnet 5.6 scored 67.9% versus 68.8% for its predecessor. These are results reported by the company itself.",
+        "Opus 5.6 blocks research on pretraining language models and routes those queries to Opus 5.5. Anthropic presents this as a safety measure and acknowledges that its internal research models do not have that limit. Developer Simon Willison notes that it also prevents outside researchers from using Claude to close the gap, and reports on a software license that expressly excludes the company, which emerged as a reaction."
+      ],
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "note": "Official announcement. Context and criticism: simonwillison.net/2026/Dec/21/claude-5-6/."
+      },
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "pricing",
+        "AI safety"
+      ]
+    },
+    {
+      "id": "openai-voyager-gpt-ada",
+      "category": "llm-eeuu",
+      "date": "2026-12-21",
+      "title": "OpenAI opens Voyager, an early access program, with the GPT-Ada model",
+      "summary": "The model is available only to program partners. The company places it at its \"critical\" risk level in cybersecurity.",
+      "body": [
+        "OpenAI on December 21 introduced Voyager, a program that gives companies and research centers early access to capabilities in development. Its first model is GPT-Ada, and companies providing testimonials include AMD, Shopify and Epic Games.",
+        "The company says the model excels at chip design, software optimization and physical engineering. In a separate post it describes two physics papers, one in cosmology and one in particle physics, in which researchers used GPT-Ada; both are preprints, and OpenAI does not indicate that they have undergone peer review.",
+        "According to its own evaluation framework, GPT-Ada reaches the \"critical\" threshold in cybersecurity and the \"high\" threshold in biological and chemical capabilities and in AI self-improvement. Access will be granted to partners based on use case."
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/voyager/",
+        "note": "Official source; capabilities are as stated by the company. The physics papers are described at openai.com/index/gpt-ada-physics/."
+      },
+      "tags": [
+        "OpenAI",
+        "GPT-Ada",
+        "cybersecurity"
+      ]
+    },
+    {
+      "id": "openai-gpt-6-2-cyber",
+      "category": "llm-eeuu",
+      "date": "2026-12-21",
+      "title": "OpenAI introduces GPT-6.2 Cyber, a cybersecurity model reserved for verified teams",
+      "summary": "The model is designed to find vulnerabilities, develop exploits and conduct web penetration testing. Only verified members of the Daybreak Red program can use it.",
+      "body": [
+        "OpenAI on December 21 published the system card for GPT-6.2 Cyber, a variant of GPT-6.2 Astra trained for authorized security work such as finding vulnerabilities, developing exploits and conducting web penetration testing. According to the company, the post-training aims to strengthen its cybersecurity capabilities and reduce refusals in that area while still declining tasks outside it.",
+        "Access is limited to a small group of verified members of Daybreak Red, OpenAI's trusted access program for cybersecurity, through the API and Codex. The company says it verifies identity and intended use, and requires strong authentication and IP restrictions or identity federation. The card rates it \"critical\" in cybersecurity under OpenAI's preparedness framework.",
+        "According to OpenAI's own evaluations, the model scored 78.3% on ExploitGym, versus 65.7% for GPT-6.2 Astra. The company also reports that it completed no prohibited actions in 390 automated review tests. Outside evaluator Irregular says it solved 2 of 18 challenges at the hardest level of FrontierCyber, compared with none for GPT-6.2 Astra."
+      ],
+      "source": {
+        "name": "OpenAI Deployment Safety Hub",
+        "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+        "note": "Official system card. Performance figures are the company's own, except for the Irregular evaluation."
+      },
+      "tags": [
+        "OpenAI",
+        "cybersecurity",
+        "GPT-6.2 Cyber",
+        "restricted access"
+      ],
+      "featured": false
+    },
+    {
+      "id": "google-deepmind-supervisor-seguridad-agentes",
+      "category": "llm-eeuu",
+      "date": "2026-12-21",
+      "title": "Google DeepMind deploys a monitor that reviews AI agents' actions before they run",
+      "summary": "The system combines fixed rules with occasional queries to a language model to stop prompt injection attacks. It starts in Google Antigravity's auto mode and in the Gemini app.",
+      "body": [
+        "Google DeepMind announced on December 21 a \"security oversight agent\" that reviews each action of an autonomous agent before it runs. According to the company, it lets routine actions through, blocks detected threats and pauses high-risk ones, such as sending data to an unknown site or deleting unsaved work. Its main target is prompt injection attacks.",
+        "The design is hybrid: deterministic rules make most decisions, and a language model steps in only when needed. DeepMind says it already protects tens of millions of actions by Google's internal developers and that nearly 99% go through without interruption. The external rollout begins in Google Antigravity's auto mode and in code execution in the Gemini app.",
+        "The improvement figures vary depending on the summary. The blog cites nearly three times fewer successful attacks when it is added to existing defenses; the technical paper, according to CASRAI's review, gives 2.2 times in that comparison. CASRAI also notes that attacks spread across multiple sessions still get through and that 39.5% of audited blocks stopped actions the developer had authorized."
+      ],
+      "source": {
+        "name": "Google DeepMind",
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "note": "Official blog. The limitations and the technical paper's figures come from CASRAI's review (casrai.org)."
+      },
+      "tags": [
+        "Google DeepMind",
+        "security",
+        "agents",
+        "prompt injection"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ubtech-thinker-rsi-automejora",
+      "category": "ia-fisica",
+      "date": "2026-12-21",
+      "title": "UBTECH introduces Thinker-RSI, a framework for its humanoids to improve their tasks on their own",
+      "summary": "According to the company, the Walker C1 robot's success rate on pick-and-place tasks rose from 6% to 44%. The results come from a technical report that has not been peer reviewed.",
+      "body": [
+        "Chinese company UBTECH introduced Thinker-RSI, a recursive self-improvement framework for whole-body control of its humanoid robots, according to Pandaily, which published the story on December 21. The system has three layers, one for planning and memory, another for manipulation skills and another for execution, and has the robot predict changes in its environment before acting.",
+        "UBTECH says its Walker C1 humanoid's success rate on pick-and-place tasks rose from 6% to 44%. In a test of stacking bowls and pouring balls, the vision-language-action model achieved 5 successes out of 20 on its own and 18 out of 20 with all layers active and their models updated.",
+        "The results come from a technical report on arXiv (2612.18668), posted on December 11 and revised on December 15, which has not undergone peer review."
+      ],
+      "source": {
+        "name": "Pandaily",
+        "url": "https://pandaily.com/ubtech-thinker-rsi-self-improving-humanoid-robot-framework",
+        "note": "Figures are UBTECH's; the full technical report was not read."
+      },
+      "tags": [
+        "UBTECH",
+        "humanoids",
+        "self-improvement",
+        "China"
+      ],
+      "featured": false
+    },
+    {
+      "id": "singapur-china-ia-amiloidosis-cardiaca",
+      "category": "medicina-genomica",
+      "date": "2026-12-21",
+      "title": "Singapore and China launch a 5,000-person study to detect cardiac amyloidosis with AI on ultrasound",
+      "summary": "Nine centers will validate whether a tool from the company Us2.ai detects the disease on standard echocardiograms. The study is just beginning and has no results yet.",
+      "body": [
+        "Cardiologists in Singapore and China have launched a multicenter study to test whether an AI tool can reliably detect cardiac amyloidosis on a standard heart ultrasound, according to a press release distributed on EurekAlert on December 21. Cardiac amyloidosis is a serious disease that, according to the authors, is often diagnosed late.",
+        "Participants include the National Heart Centre Singapore, the National University Heart Centre Singapore and the Second Affiliated Hospital of Zhejiang University School of Medicine, among others. About 5,000 people are expected to be enrolled at nine centers. The tool is from Singapore-based company Us2.ai, and the study would be its first large-scale trial in an Asian population.",
+        "The study is fully funded by AstraZeneca. According to the press release, the research team planned and designed it independently. There are no results yet."
+      ],
+      "source": {
+        "name": "EurekAlert",
+        "url": "https://www.eurekalert.org/news-releases/1156844",
+        "note": "Institutional press release. The page shows December 20 in the header and December 21 in the text."
+      },
+      "tags": [
+        "cardiology",
+        "ultrasound",
+        "Singapore",
+        "China"
+      ],
+      "featured": false
+    },
+    {
+      "id": "el-salvador-sky-ai-hackathon",
+      "category": "convocatorias",
+      "date": "2026-12-20",
+      "title": "El Salvador: 24-hour hackathon on AI and aviation, January 23-24",
+      "summary": "The SKY.AI Hackathon accepts teams of up to four people to solve real aviation challenges. The page does not publish a registration deadline or prize amounts.",
+      "body": [
+        "KEY Institute is organizing the SKY.AI Summit in San Salvador, a gathering on aviation and artificial intelligence, along with a 24-hour hackathon featuring real challenges from the sector. The hackathon runs from 9:00 on January 23, 2027, to 16:00 on January 24, with final presentations and awards on the second day.",
+        "Developers, designers, aviation professionals and entrepreneurs may apply, in teams of up to four people. The page does not indicate any country restriction.",
+        "As of December 20, 2026, the site had an active button to apply, but it does not publish a registration deadline or the amount of the prizes."
+      ],
+      "source": {
+        "name": "SKY.AI Summit",
+        "url": "https://skyaisummit.com/es",
+        "note": "Official event website, accessed December 20, 2026."
+      },
+      "tags": [
+        "El Salvador",
+        "hackathon",
+        "aviation",
+        "Jan 23-24, 2027"
+      ]
+    }
+  ]
+}

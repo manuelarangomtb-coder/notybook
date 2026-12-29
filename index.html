@@ -3,6 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        (() => {
+            const url = new URL(location.href);
+            const explicit = url.searchParams.get('lang');
+            if (explicit === document.documentElement.lang) {
+                url.searchParams.delete('lang');
+                try { history.replaceState(null, '', url); } catch {}
+                return;
+            }
+            if (document.documentElement.lang !== 'es') return;
+            let preferred;
+            try { preferred = localStorage.getItem('umy.language'); } catch {}
+            const browser = (navigator.languages || [navigator.language])
+                .map(code => code.split('-')[0].toLowerCase())
+                .find(code => code === 'es' || code === 'en');
+            if ((preferred || browser || 'en') === 'en') {
+                location.replace((location.protocol === 'file:' ? 'en/index.html' : 'en/') + url.search + url.hash);
+            }
+        })();
+    </script>
     <title>Notybook — Tecnología, inteligencia artificial y ciencia</title>
     <meta name="description" content="Noticias verificables sobre modelos de lenguaje de Estados Unidos y China, IA física, medicina y genómica. Cada nota enlaza a su fuente original.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,7 +37,13 @@
     <div class="topbar">
         <div class="wrap topbar-inner">
             <span id="fechaHoy"></span>
-            <span id="actualizado"></span>
+            <div class="topbar-right">
+                <span id="actualizado"></span>
+                <div class="languages" role="group" aria-label="Idioma">
+                    <a lang="es" hreflang="es" aria-label="Español" href="index.html?lang=es" aria-current="page">ES</a>
+                    <a lang="en" hreflang="en" aria-label="English" href="en/index.html">EN</a>
+                </div>
+            </div>
         </div>
     </div>
 
@@ -70,6 +96,6 @@
         </div>
     </footer>
 
-    <script src="app.js" defer></script>
+    <script src="app.js" data-news="news.json" defer></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
-/* Notybook — lee news.json y dibuja el sitio.
-   Para publicar noticias nuevas solo hay que editar news.json. */
+/* Notybook — lee news.json (o news.en.json en /en/) y dibuja el sitio.
+   Para publicar noticias nuevas solo hay que editar esos archivos. */
 
 (function () {
     'use strict';
@@ -12,6 +12,77 @@
 
     let datos = { site: {}, categories: [], news: [] };
     let consulta = '';
+
+    // ---------- idioma ----------
+    // La página en español es la raíz; la inglesa vive en /en/. Ambas usan este archivo.
+
+    const idioma = document.documentElement.lang === 'en' ? 'en' : 'es';
+    const archivoNoticias = (document.currentScript && document.currentScript.dataset.news) || 'news.json';
+    const TEXTOS = {
+        es: {
+            fuente: 'Fuente', fuentePrefijo: 'Fuente: ',
+            sinNoticias: 'Todavía no hay noticias.',
+            recientes: 'Lo más reciente',
+            vacio: 'No hay noticias que mostrar aquí.',
+            volver: '← Volver a la portada',
+            fuenteOriginal: 'Fuente original',
+            leerOriginal: ' — leer la publicación original ↗',
+            sinEnlace: 'Sin enlace',
+            temas: 'Temas',
+            masSeccion: 'Más en esta sección',
+            resultados: q => 'Resultados para «' + q + '»',
+            encontradas: n => n + (n === 1 ? ' noticia encontrada.' : ' noticias encontradas.'),
+            busqueda: 'Búsqueda',
+            noEncontrada: 'Página no encontrada',
+            noEncontradaDesc: 'El enlace no corresponde a ninguna noticia o sección.',
+            actualizado: 'Actualizado: ',
+            portada: 'Portada',
+            errorCarga: 'No se pudo cargar ',
+            errorLocal: 'Abre el sitio desde un servidor local, por ejemplo: python3 -m http.server',
+            errorJson: 'Revisa que el archivo exista y que sea JSON válido.'
+        },
+        en: {
+            fuente: 'Source', fuentePrefijo: 'Source: ',
+            sinNoticias: 'There are no stories yet.',
+            recientes: 'Latest',
+            vacio: 'There are no stories to show here.',
+            volver: '← Back to the front page',
+            fuenteOriginal: 'Original source',
+            leerOriginal: ' — read the original publication ↗',
+            sinEnlace: 'No link',
+            temas: 'Topics',
+            masSeccion: 'More in this section',
+            resultados: q => 'Results for “' + q + '”',
+            encontradas: n => n + (n === 1 ? ' story found.' : ' stories found.'),
+            busqueda: 'Search',
+            noEncontrada: 'Page not found',
+            noEncontradaDesc: 'The link does not match any story or section.',
+            actualizado: 'Updated: ',
+            portada: 'Front page',
+            errorCarga: 'Could not load ',
+            errorLocal: 'Open the site from a local server, for example: python3 -m http.server',
+            errorJson: 'Check that the file exists and is valid JSON.'
+        }
+    };
+    const T = TEXTOS[idioma];
+
+    // Los botones ES/EN conservan la ruta (#/…) y recuerdan la elección.
+    document.querySelectorAll('.languages a').forEach(link => {
+        const destino = new URL(link.href);
+        if (location.protocol !== 'file:') destino.pathname = destino.pathname.replace(/index\.html$/, '');
+        destino.search = location.search;
+        if (link.lang === 'es') destino.searchParams.set('lang', 'es');
+        const sincronizar = () => {
+            destino.hash = location.hash;
+            link.href = destino.href;
+        };
+        sincronizar();
+        window.addEventListener('hashchange', sincronizar);
+        link.addEventListener('click', evento => {
+            try { localStorage.setItem('umy.language', link.lang); } catch (e) {}
+            if (link.lang === idioma) evento.preventDefault();
+        });
+    });
 
     // ---------- utilidades ----------
 
@@ -44,7 +115,7 @@
     function fecha(iso, largo) {
         const d = new Date(iso + 'T12:00:00');
         if (isNaN(d)) return iso || '';
-        return d.toLocaleDateString('es', largo
+        return d.toLocaleDateString(idioma, largo
             ? { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }
             : { day: 'numeric', month: 'short', year: 'numeric' });
     }
@@ -66,7 +137,7 @@
 
     function enlaceFuente(n) {
         const url = n.source && urlSegura(n.source.url);
-        const nombre = (n.source && n.source.name) || 'Fuente';
+        const nombre = (n.source && n.source.name) || T.fuente;
         return url
             ? el('a', { class: 'fuente', href: url, target: '_blank', rel: 'noopener noreferrer', text: nombre })
             : el('span', { text: nombre });
@@ -76,7 +147,7 @@
         return el('div', { class: 'meta' },
             el('time', { datetime: n.date, text: fecha(n.date) }),
             el('span', { class: 'sep', 'aria-hidden': 'true', text: '|' }),
-            el('span', {}, 'Fuente: ', enlaceFuente(n)));
+            el('span', {}, T.fuentePrefijo, enlaceFuente(n)));
     }
 
     function imagen(n) {
@@ -108,7 +179,7 @@
 
     function vistaPortada() {
         const notas = datos.news;
-        if (!notas.length) return el('p', { class: 'vacio', text: 'Todavía no hay noticias en news.json.' });
+        if (!notas.length) return el('p', { class: 'vacio', text: T.sinNoticias });
 
         const principal = notas.find(n => n.featured) || notas[0];
         const resto = notas.filter(n => n !== principal);
@@ -123,7 +194,7 @@
                     el('p', { class: 'resumen', text: principal.summary }),
                     meta(principal)),
                 el('aside', { class: 'lateral' },
-                    el('h2', { class: 'lateral-titulo', text: 'Lo más reciente' }),
+                    el('h2', { class: 'lateral-titulo', text: T.recientes }),
                     laterales.map(breve))),
             rejilla(resto.slice(4))
         ];
@@ -134,7 +205,7 @@
             el('header', { class: 'seccion-cabecera' },
                 el('h1', { text: titulo }),
                 descripcion ? el('p', { text: descripcion }) : null),
-            notas.length ? rejilla(notas) : el('p', { class: 'vacio', text: 'No hay noticias que mostrar aquí.' })
+            notas.length ? rejilla(notas) : el('p', { class: 'vacio', text: T.vacio })
         ];
     }
 
@@ -145,7 +216,7 @@
 
         return [
             el('article', { class: 'articulo' },
-                el('a', { class: 'volver', href: '#/', text: '← Volver a la portada' }),
+                el('a', { class: 'volver', href: '#/', text: T.volver }),
                 el('div', {}, etiqueta(n)),
                 el('h1', { text: n.title }),
                 el('p', { class: 'entradilla', text: n.summary }),
@@ -153,17 +224,17 @@
                 imagen(n),
                 parrafos.length ? el('div', { class: 'cuerpo' }, parrafos.map(p => el('p', { text: p }))) : null,
                 el('div', { class: 'caja-fuente' },
-                    el('strong', { text: 'Fuente original' }),
+                    el('strong', { text: T.fuenteOriginal }),
                     url
-                        ? el('a', { href: url, target: '_blank', rel: 'noopener noreferrer', text: (n.source.name || 'Fuente') + ' — leer la publicación original ↗' })
-                        : el('span', { text: (n.source && n.source.name) || 'Sin enlace' }),
+                        ? el('a', { href: url, target: '_blank', rel: 'noopener noreferrer', text: (n.source.name || T.fuente) + T.leerOriginal })
+                        : el('span', { text: (n.source && n.source.name) || T.sinEnlace }),
                     n.source && n.source.note ? el('p', { text: n.source.note }) : null),
                 Array.isArray(n.tags) && n.tags.length
-                    ? el('ul', { class: 'tags', 'aria-label': 'Temas' }, n.tags.map(t => el('li', { text: t })))
+                    ? el('ul', { class: 'tags', 'aria-label': T.temas }, n.tags.map(t => el('li', { text: t })))
                     : null),
             relacionadas.length
                 ? el('section', { class: 'relacionadas' },
-                    el('h2', { class: 'lateral-titulo', text: 'Más en esta sección' }),
+                    el('h2', { class: 'lateral-titulo', text: T.masSeccion }),
                     relacionadas.map(breve))
                 : null
         ];
@@ -186,9 +257,8 @@
             const q = normalizar(consulta);
             const hallados = datos.news.filter(n =>
                 normalizar([n.title, n.summary, (n.body || []).join(' '), (n.tags || []).join(' '), n.source && n.source.name].join(' ')).includes(q));
-            contenido = vistaLista('Resultados para «' + consulta + '»',
-                hallados.length + (hallados.length === 1 ? ' noticia encontrada.' : ' noticias encontradas.'), hallados);
-            titulo = 'Búsqueda';
+            contenido = vistaLista(T.resultados(consulta), T.encontradas(hallados.length), hallados);
+            titulo = T.busqueda;
             seccionActiva = null;
         } else if (r.tipo === 'noticia') {
             const n = datos.news.find(x => String(x.id) === r.id);
@@ -208,7 +278,7 @@
 
         if (!contenido) {
             if (r.tipo) {
-                contenido = vistaLista('Página no encontrada', 'El enlace no corresponde a ninguna noticia o sección.', []);
+                contenido = vistaLista(T.noEncontrada, T.noEncontradaDesc, []);
                 seccionActiva = null;
             } else {
                 contenido = vistaPortada();
@@ -245,9 +315,9 @@
             document.querySelector('.footer-brand').textContent = s.name;
         }
         if (s.tagline) document.getElementById('siteTagline').textContent = s.tagline;
-        if (s.updated) document.getElementById('actualizado').textContent = 'Actualizado: ' + fecha(s.updated);
+        if (s.updated) document.getElementById('actualizado').textContent = T.actualizado + fecha(s.updated);
 
-        const secciones = [{ id: '', label: 'Portada', href: '#/' }]
+        const secciones = [{ id: '', label: T.portada, href: '#/' }]
             .concat(datos.categories.map(c => ({ id: c.id, label: c.label, href: enlaceCat(c.id) })));
 
         navList.replaceChildren(...secciones.map(c => {
@@ -260,10 +330,10 @@
 
     async function iniciar() {
         document.getElementById('fechaHoy').textContent =
-            new Date().toLocaleDateString('es', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+            new Date().toLocaleDateString(idioma, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
 
         try {
-            const resp = await fetch('news.json', { cache: 'no-store' });
+            const resp = await fetch(archivoNoticias, { cache: 'no-store' });
             if (!resp.ok) throw new Error('HTTP ' + resp.status);
             const json = await resp.json();
             datos = {
@@ -275,10 +345,8 @@
             };
         } catch (err) {
             estado.replaceChildren(
-                'No se pudo cargar ', el('code', { text: 'news.json' }), ' (' + err.message + '). ',
-                location.protocol === 'file:'
-                    ? 'Abre el sitio desde un servidor local, por ejemplo: python3 -m http.server'
-                    : 'Revisa que el archivo exista y que sea JSON válido.');
+                T.errorCarga, el('code', { text: archivoNoticias }), ' (' + err.message + '). ',
+                location.protocol === 'file:' ? T.errorLocal : T.errorJson);
             return;
         }
 

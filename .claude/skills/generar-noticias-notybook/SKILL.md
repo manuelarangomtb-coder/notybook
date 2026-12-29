@@ -1,11 +1,11 @@
 ---
 name: generar-noticias-notybook
-description: Busca noticias recientes de tecnología e IA (LLMs de EE. UU. y China, IA física, medicina y genómica), las verifica contra su fuente y las agrega a news.json del sitio Notybook. Usar cuando el usuario pida generar, actualizar o refrescar las noticias de Notybook.
+description: Busca noticias recientes de tecnología e IA (LLMs de EE. UU. y China, IA física, medicina y genómica), las verifica contra su fuente y las agrega a news.json (español) y news.en.json (inglés) del sitio Notybook. Usar cuando el usuario pida generar, actualizar o refrescar las noticias de Notybook.
 ---
 
 # Generar noticias para Notybook
 
-El sitio Notybook (raíz de este repositorio) dibuja todo su contenido a partir de `news.json`. Esta skill actualiza ese archivo con noticias nuevas. No toca `index.html`, `styles.css` ni `app.js` salvo que el usuario lo pida.
+El sitio Notybook (raíz de este repositorio) dibuja todo su contenido a partir de `news.json` (edición en español, en `/`) y `news.en.json` (edición en inglés, en `/en/`). Esta skill actualiza los dos archivos con noticias nuevas. No toca `index.html`, `en/index.html`, `src/`, `styles.css` ni `app.js` salvo que el usuario lo pida.
 
 Si el usuario pasa argumentos (por ejemplo un tema, una cantidad o un rango de fechas), tienen prioridad sobre los valores por defecto de abajo.
 
@@ -92,10 +92,19 @@ Reglas:
 - Actualiza `site.updated` con la fecha de hoy.
 - El orden en el archivo no importa: el sitio ordena por fecha.
 
+### Edición en inglés: news.en.json
+
+`news.en.json` tiene la misma estructura y debe quedar con **las mismas noticias** que `news.json`. Todo lo que hagas en `news.json` (agregar, actualizar, eliminar, mover la marca `featured`, cambiar `site.updated`) repítelo en `news.en.json`:
+
+- Mismos `id`, `category`, `date`, `source.name`, `source.url`, `featured` y número de párrafos en `body`.
+- Traduce `title`, `summary`, `body`, `source.note` y `tags` al inglés, con el mismo tono sobrio y las mismas atribuciones y salvedades. No agregues ni quites información.
+- Formato numérico en inglés: `2.5`, `9 billion` (equivale a "9.000 millones"), `25%`, fechas como `December 29`.
+- `site` y `categories` ya están traducidos; no los cambies salvo `site.updated`.
+
 ## 6. Comprobar
 
-1. Valida el archivo: `python3 -c "import json; d=json.load(open('news.json')); print(len(d['news']))"`.
-2. Comprueba que no haya `id` repetidos, que todas las `category` existan en `categories` y que haya una sola noticia `featured`.
+1. Valida los archivos: `python3 -c "import json; [print(f, len(json.load(open(f))['news'])) for f in ('news.json','news.en.json')]"`.
+2. Comprueba que no haya `id` repetidos, que todas las `category` existan en `categories` y que haya una sola noticia `featured`. `node test.mjs` lo revisa y avisa si falta traducir alguna noticia.
 3. Si hay un servidor local corriendo, basta con recargar la página para ver los cambios. Si no, indica al usuario cómo verlo: `python3 -m http.server 8000` y abrir `http://localhost:8000`.
 
 ## 7. Informar

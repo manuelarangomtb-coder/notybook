@@ -1,0 +1,16 @@
+{
+  "meta.title": "Notybook — Technology, artificial intelligence and science",
+  "meta.description": "Verifiable news on language models from the United States and China, physical AI, medicine and genomics. Every story links to its original source.",
+  "ui.skip": "Skip to content",
+  "ui.language": "Language",
+  "ui.sections": "Sections",
+  "ui.search_label": "Search news",
+  "ui.search_placeholder": "Search…",
+  "ui.loading": "Loading news…",
+  "site.tagline": "Technology · Artificial Intelligence · Science",
+  "footer.about": "English summaries of technology news. Every story links to the original publication, which is the reference source.",
+  "footer.seal_label": "Seal: created by UmayuxLabs, maintained by umy-studio",
+  "footer.seal_ring": "UMAYUXLABS · MADE WITH CARE · UMY-STUDIO ·",
+  "footer.created_by": "Site created by",
+  "footer.maintained_by": "and maintained by the agentic platform"
+}
