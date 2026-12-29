@@ -230,6 +230,10 @@
         if (consulta) { consulta = ''; buscador.value = ''; }
         dibujar();
         window.scrollTo(0, 0);
+        // Umami no detecta la navegación por #/…; se registra cada cambio como una visita.
+        if (window.umami) {
+            window.umami.track(props => ({ ...props, url: location.pathname + location.hash, title: document.title }));
+        }
     }
 
     // ---------- arranque ----------
