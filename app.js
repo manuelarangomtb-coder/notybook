@@ -11,6 +11,7 @@
     const buscador = document.getElementById('buscador');
 
     let datos = { site: {}, categories: [], news: [] };
+    let precios = null;
     let consulta = '';
 
     // ---------- idioma ----------
@@ -18,6 +19,8 @@
 
     const idioma = document.documentElement.lang === 'en' ? 'en' : 'es';
     const archivoNoticias = (document.currentScript && document.currentScript.dataset.news) || 'news.json';
+    // Los precios son un solo archivo para los dos idiomas, junto a news.json.
+    const archivoPrecios = archivoNoticias.replace(/[^/]*$/, 'precios.json');
     const TEXTOS = {
         es: {
             fuente: 'Fuente', fuentePrefijo: 'Fuente: ',
@@ -39,7 +42,23 @@
             portada: 'Portada',
             errorCarga: 'No se pudo cargar ',
             errorLocal: 'Abre el sitio desde un servidor local, por ejemplo: python3 -m http.server',
-            errorJson: 'Revisa que el archivo exista y que sea JSON válido.'
+            errorJson: 'Revisa que el archivo exista y que sea JSON válido.',
+            precios: 'Precios',
+            preciosTitulo: 'Precios de los modelos',
+            preciosDesc: 'Cuánto cuesta usar por API los principales modelos de Estados Unidos y China, en dólares por millón de tokens.',
+            preciosError: 'No se pudieron cargar los precios.',
+            preciosFecha: f => 'Precios consultados el ' + f + '. Pulsa una columna para ordenar.',
+            preciosNota: 'El costo de ejemplo suma un millón de tokens de entrada, sin caché, y 200.000 de salida, repartidos en solicitudes cortas. No incluye impuestos ni descuentos por lotes. Cada modelo divide el texto en tokens a su manera, así que el mismo texto puede costar distinto con tarifas iguales. Un precio menor no indica la calidad del modelo.',
+            guia: [
+                ['Token', 'Fragmento de texto, a menudo una parte de una palabra. Los modelos cobran por token, y aquí todos los precios son por un millón.'],
+                ['Entrada', 'Lo que le envías al modelo: tu pregunta, las instrucciones y los documentos.'],
+                ['Entrada en caché', 'Texto que ya enviaste hace poco y el modelo reutiliza, como un documento largo sobre el que haces varias preguntas. Cuesta mucho menos que la entrada normal.'],
+                ['Salida', 'Lo que el modelo escribe. Suele ser lo más caro.']
+            ],
+            unidades: { entrada: 'por 1 millón de tokens', cache: 'por 1 millón de tokens', salida: 'por 1 millón de tokens', ejemplo: '1 millón de entrada + 200.000 de salida', contexto: 'tokens por solicitud' },
+            filtro: 'Filtrar por país', todos: 'Todos', paises: { us: 'EE. UU.', cn: 'China' },
+            modelo: 'Modelo', pais: 'País', entrada: 'Entrada', cache: 'Entrada en caché', salida: 'Salida',
+            contexto: 'Contexto máximo', ejemplo: 'Costo de ejemplo', sinDato: 'Sin dato'
         },
         en: {
             fuente: 'Source', fuentePrefijo: 'Source: ',
@@ -61,7 +80,23 @@
             portada: 'Front page',
             errorCarga: 'Could not load ',
             errorLocal: 'Open the site from a local server, for example: python3 -m http.server',
-            errorJson: 'Check that the file exists and is valid JSON.'
+            errorJson: 'Check that the file exists and is valid JSON.',
+            precios: 'Pricing',
+            preciosTitulo: 'Model pricing',
+            preciosDesc: 'What it costs to use the main US and Chinese models through their APIs, in dollars per million tokens.',
+            preciosError: 'Prices could not be loaded.',
+            preciosFecha: f => 'Prices checked on ' + f + '. Select a column to sort.',
+            preciosNota: 'The example cost adds up one million input tokens, uncached, and 200,000 output tokens, spread over short requests. It excludes taxes and batch discounts. Each model splits text into tokens its own way, so the same text can cost different amounts at equal rates. A lower price says nothing about model quality.',
+            guia: [
+                ['Token', 'A fragment of text, often part of a word. Models charge per token, and all prices here are per one million.'],
+                ['Input', 'What you send the model: your question, instructions and documents.'],
+                ['Cached input', 'Text you sent recently that the model reuses, such as a long document you ask several questions about. It costs much less than normal input.'],
+                ['Output', 'What the model writes. It is usually the most expensive part.']
+            ],
+            unidades: { entrada: 'per 1 million tokens', cache: 'per 1 million tokens', salida: 'per 1 million tokens', ejemplo: '1 million input + 200,000 output', contexto: 'tokens per request' },
+            filtro: 'Filter by country', todos: 'All', paises: { us: 'US', cn: 'China' },
+            modelo: 'Model', pais: 'Country', entrada: 'Input', cache: 'Cached input', salida: 'Output',
+            contexto: 'Maximum context', ejemplo: 'Example cost', sinDato: 'No data'
         }
     };
     const T = TEXTOS[idioma];
@@ -240,6 +275,108 @@
         ];
     }
 
+    // ---------- precios ----------
+
+    const numero = v => typeof v === 'number' && isFinite(v);
+    const dolares = v => numero(v)
+        ? '$' + v.toLocaleString(idioma, { minimumFractionDigits: 2, maximumFractionDigits: 3 }) : null;
+    const costoEjemplo = m => m.input + m.output * 0.2;
+
+    const COLUMNAS = [
+        { id: 'modelo', valor: m => m.model },
+        { id: 'pais', valor: m => T.paises[m.country] || '' },
+        { id: 'entrada', valor: m => m.input, texto: dolares },
+        { id: 'cache', valor: m => m.cached, texto: dolares },
+        { id: 'salida', valor: m => m.output, texto: dolares },
+        { id: 'ejemplo', valor: costoEjemplo, texto: dolares },
+        { id: 'contexto', valor: m => m.context, texto: v => numero(v) ? v.toLocaleString(idioma) : null }
+    ];
+
+    function celda(col, m) {
+        if (col.id === 'modelo') {
+            const url = urlSegura(m.source);
+            return el('th', { scope: 'row' },
+                el('span', { class: 'modelo-nombre', text: m.model }),
+                url ? el('a', { class: 'fuente', href: url, target: '_blank', rel: 'noopener noreferrer', text: m.provider })
+                    : el('span', { text: m.provider }),
+                m.note && m.note[idioma] ? el('span', { class: 'modelo-nota', text: m.note[idioma] }) : null);
+        }
+        const valor = col.valor(m);
+        if (!col.texto) return el('td', { text: valor });
+        const texto = col.texto(valor);
+        return el('td', { class: 'num' }, texto || [
+            el('span', { 'aria-hidden': 'true', text: '—' }), el('span', { class: 'visually-hidden', text: T.sinDato })]);
+    }
+
+    function vistaPrecios() {
+        const cabecera = el('header', { class: 'seccion-cabecera' },
+            el('h1', { text: T.preciosTitulo }), el('p', { text: T.preciosDesc }));
+        if (!precios) return [cabecera, el('p', { class: 'vacio', text: T.preciosError })];
+
+        let pais = '';
+        let orden = COLUMNAS.find(c => c.id === 'ejemplo');
+        let sentido = -1;
+        const cuerpo = el('tbody');
+
+        const botones = ['', 'us', 'cn'].map(id => {
+            const b = el('button', { type: 'button', text: id ? T.paises[id] : T.todos });
+            b.addEventListener('click', () => { pais = id; pintar(); });
+            return { id, b };
+        });
+        const titulos = COLUMNAS.map(c => {
+            const b = el('button', { type: 'button' },
+                el('span', { class: 'columna', text: T[c.id] }),
+                T.unidades[c.id] ? el('span', { class: 'unidad', text: T.unidades[c.id] }) : null);
+            b.addEventListener('click', () => {
+                sentido = orden === c ? -sentido : 1;
+                orden = c;
+                pintar();
+            });
+            return { c, th: el('th', { scope: 'col', class: c.texto ? 'num' : null }, b) };
+        });
+
+        function comparar(a, b) {
+            const x = orden.valor(a), y = orden.valor(b);
+            // Los datos que faltan van siempre al final.
+            if (orden.texto && !(numero(x) && numero(y))) return numero(y) - numero(x);
+            return sentido * (orden.texto ? x - y : String(x).localeCompare(String(y), idioma, { numeric: true }));
+        }
+
+        function pintar() {
+            botones.forEach(({ id, b }) => b.setAttribute('aria-pressed', String(id === pais)));
+            titulos.forEach(({ c, th }) => {
+                if (c === orden) th.setAttribute('aria-sort', sentido > 0 ? 'ascending' : 'descending');
+                else th.removeAttribute('aria-sort');
+            });
+            cuerpo.replaceChildren(...precios.models.filter(m => !pais || m.country === pais).sort(comparar)
+                .map(m => el('tr', {}, COLUMNAS.map(c => celda(c, m)))));
+        }
+        pintar();
+
+        return [
+            cabecera,
+            el('dl', { class: 'guia' }, T.guia.map(([termino, texto]) =>
+                el('div', {}, el('dt', { text: termino }), el('dd', { text: texto })))),
+            el('div', { class: 'filtros', role: 'group', 'aria-label': T.filtro }, botones.map(x => x.b)),
+            el('div', { class: 'tabla-marco', role: 'region', 'aria-label': T.preciosTitulo, tabindex: '0' },
+                el('table', { class: 'precios' },
+                    el('caption', { text: T.preciosFecha(fecha(precios.updated)) }),
+                    el('thead', {}, el('tr', {}, titulos.map(x => x.th))),
+                    cuerpo)),
+            el('p', { class: 'precios-nota', text: T.preciosNota })
+        ];
+    }
+
+    async function cargarPrecios() {
+        try {
+            const resp = await fetch(archivoPrecios, { cache: 'no-store' });
+            const json = resp.ok ? await resp.json() : null;
+            return json && Array.isArray(json.models) ? json : null;
+        } catch (e) {
+            return null; // Un fallo aquí no debe impedir leer las noticias.
+        }
+    }
+
     // ---------- enrutado ----------
 
     function ruta() {
@@ -274,6 +411,10 @@
                 titulo = c.label;
                 seccionActiva = c.id;
             }
+        } else if (r.tipo === 'precios') {
+            contenido = vistaPrecios();
+            titulo = T.preciosTitulo;
+            seccionActiva = 'precios';
         }
 
         if (!contenido) {
@@ -318,7 +459,8 @@
         if (s.updated) document.getElementById('actualizado').textContent = T.actualizado + fecha(s.updated);
 
         const secciones = [{ id: '', label: T.portada, href: '#/' }]
-            .concat(datos.categories.map(c => ({ id: c.id, label: c.label, href: enlaceCat(c.id) })));
+            .concat(datos.categories.map(c => ({ id: c.id, label: c.label, href: enlaceCat(c.id) })))
+            .concat({ id: 'precios', label: T.precios, href: '#/precios' });
 
         navList.replaceChildren(...secciones.map(c => {
             const a = el('a', { href: c.href, text: c.label });
@@ -332,6 +474,7 @@
         document.getElementById('fechaHoy').textContent =
             new Date().toLocaleDateString(idioma, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
 
+        const pedidoPrecios = cargarPrecios();
         try {
             const resp = await fetch(archivoNoticias, { cache: 'no-store' });
             if (!resp.ok) throw new Error('HTTP ' + resp.status);
@@ -350,6 +493,7 @@
             return;
         }
 
+        precios = await pedidoPrecios;
         estado.hidden = true;
         montarEstructura();
         dibujar();

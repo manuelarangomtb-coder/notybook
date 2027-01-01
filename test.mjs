@@ -45,4 +45,15 @@ for (const data of [es, en]) {
 }
 const faltan = es.news.filter(n => !en.news.some(m => m.id === n.id)).map(n => n.id);
 if (faltan.length) console.warn('Sin traducir en news.en.json: ' + faltan.join(', '));
+
+const precios = JSON.parse(readFileSync('precios.json', 'utf8'));
+assert.match(precios.updated, /^\d{4}-\d{2}-\d{2}$/);
+assert.equal(new Set(precios.models.map(m => m.model)).size, precios.models.length, 'modelo repetido');
+for (const m of precios.models) {
+    assert.ok(m.provider && ['us', 'cn'].includes(m.country), m.model);
+    assert.ok(m.input > 0 && m.output > 0, m.model + ': precio');
+    for (const k of ['cached', 'context']) assert.ok(m[k] === null || m[k] > 0, m.model + ': ' + k);
+    assert.match(m.source, /^https?:\/\//, m.model);
+    if (m.note) assert.ok(m.note.es && m.note.en, m.model + ': nota sin traducir');
+}
 console.log('ES / EN OK');
