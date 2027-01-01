@@ -2,7 +2,7 @@
   "site": {
     "name": "Notybook",
     "tagline": "Technology · Artificial Intelligence · Science",
-    "updated": "2026-12-30"
+    "updated": "2027-01-01"
   },
   "categories": [
     {
@@ -32,6 +32,336 @@
     }
   ],
   "news": [
+    {
+      "id": "nueva-york-raise-act-en-vigor",
+      "category": "llm-eeuu",
+      "date": "2027-01-01",
+      "title": "New York begins applying the RAISE Act: large AI developers must register and report serious incidents",
+      "summary": "Critical safety incidents must be reported within 72 hours. The law covers models trained with more than 10^26 operations.",
+      "body": [
+        "Since January 1, large developers of frontier AI models operating in New York must register with the state's Department of Financial Services, according to DIGIT, the office in charge of applying the RAISE Act. That day also marked the start of reporting of critical incidents, which anyone may submit.",
+        "According to the law firm Davis Wright Tremaine, a critical incident must be reported within 72 hours, or within 24 if there is an imminent risk of death or serious injury. The law covers models trained with more than 10^26 operations, and the heavier obligations fall on companies that reach the threshold of $500 million in annual revenue. Those that only use other companies' models are not covered.",
+        "Large developers must also publish a safety framework. Civil fines can reach $3 million for repeat violations. DIGIT will publish its first annual report in January 2028."
+      ],
+      "source": {
+        "name": "Departamento de Servicios Financieros de Nueva York",
+        "url": "https://www.dfs.ny.gov/digit",
+        "note": "Official page. Thresholds, deadlines and fines come from the analysis by Davis Wright Tremaine (dwt.com, April 2026); the text of the law was not read."
+      },
+      "tags": [
+        "regulation",
+        "New York",
+        "AI safety"
+      ],
+      "featured": false
+    },
+    {
+      "id": "kaggle-generalist-gaming-agent-2027",
+      "category": "convocatorias",
+      "date": "2027-01-01",
+      "title": "Kaggle and GARC: $50,000 for an AI agent that plays 32 video games — closes March 1",
+      "summary": "A single agent, with no internet connection, must face games that are mostly unknown to it. Registration closes February 22.",
+      "body": [
+        "The research collective GARC has the Generalist Gaming Agent competition open on Kaggle. Each participant submits a single agent that plays 32 browser games offline. Only four are distributed; in the other 28, the agent receives the image and a brief description of the objective and controls.",
+        "Each game is scored from 0 to 1 with human performance as the reference. External data and pre-trained models are allowed if they are public and free. The prize pool is $50,000: $16,000 for first place, $12,000 for second, $9,000 for third, $7,000 for fourth and $6,000 for fifth.",
+        "Registration and team mergers close on February 22, 2027, and final submissions on March 1."
+      ],
+      "source": {
+        "name": "Kaggle",
+        "url": "https://www.kaggle.com/competitions/generalist-gaming-agent",
+        "note": "The Kaggle page loads via JavaScript: dates, prizes and rules come from searches restricted to kaggle.com. The competition opened on November 23; the date of this item is the date it was consulted. Eligibility by country should be confirmed in the rules."
+      },
+      "tags": [
+        "Kaggle",
+        "agents",
+        "video games",
+        "closes Mar 1, 2027"
+      ],
+      "featured": false
+    },
+    {
+      "id": "brasil-cnpq-anr-salud-ia-2027",
+      "category": "convocatorias",
+      "date": "2027-01-01",
+      "title": "Brazil: CNPq and France's ANR fund joint projects in health, AI and quantum computing — closes March 31",
+      "summary": "Up to four projects by teams from Brazil and France will be selected, with a maximum of 1.5 million reais per proposal.",
+      "body": [
+        "Brazil's National Council for Scientific and Technological Development (CNPq) and France's National Research Agency (ANR) are accepting proposals for call 32/2026, aimed at joint projects by groups from both countries.",
+        "According to Agência FAPESP, there are two areas: health, with a \"One Health\" approach, and the digital continuum, which covers high-performance computing, artificial intelligence and quantum computing. Up to four projects lasting a maximum of 48 months will be supported. Each proposal can request up to 1.5 million reais, for operating expenses only.",
+        "The two teams prepare the proposal together: the Brazilian coordinator submits it to CNPq and the French coordinator delivers a copy to ANR. Registration with CNPq closes on March 31, 2027."
+      ],
+      "source": {
+        "name": "CNPq",
+        "url": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
+        "note": "Official page for the dates. Amounts, areas and duration come from Agência FAPESP (October 26). Inria gives April 1 as the deadline; requirements for the French team should be confirmed with ANR. The call opened on September 3; the date of this item is the date it was consulted."
+      },
+      "tags": [
+        "Brazil",
+        "CNPq",
+        "France",
+        "closes Mar 31, 2027"
+      ],
+      "featured": false
+    },
+    {
+      "id": "spacex-grok-5-beta",
+      "category": "llm-eeuu",
+      "date": "2026-12-31",
+      "title": "SpaceX unveils Grok 5 in beta; an independent index places it behind the best Anthropic and OpenAI models",
+      "summary": "The model scores 60 points on the Artificial Analysis index, level with Gemini 4 Neon. Access is by request and the full model card is pending.",
+      "body": [
+        "SpaceX Super Intelligence, the AI lab of SpaceX, announced the Grok 5 beta on December 31. According to the company, it is a looped transformer with 1.8 trillion parameters, trained on 100 trillion tokens with 220,000 NVIDIA GPUs over 11 days.",
+        "The firm Artificial Analysis gives it 60 points on its intelligence index, 25 more than Grok 4.7. That puts it level with Gemini 4 Neon and behind only Anthropic and OpenAI models. On its test of office work with agents, AA-Briefcase, it ranks first.",
+        "The standard price is $2 per million input tokens and $6 per million output tokens, with a 50% API discount during the beta. Access is requested online. The company says it ran safety tests, some with external evaluators, and promises to publish a more detailed model card later."
+      ],
+      "source": {
+        "name": "SpaceX Super Intelligence",
+        "url": "https://spacexsi.com/news/grok-5",
+        "note": "Company announcement; the architecture and training figures are as stated by the company. Cross-checked with Artificial Analysis and the blog of Simon Willison, who had early access."
+      },
+      "tags": [
+        "SpaceX",
+        "Grok 5",
+        "models",
+        "pricing"
+      ],
+      "featured": true
+    },
+    {
+      "id": "river-1-base-pesos-abiertos",
+      "category": "llm-eeuu",
+      "date": "2026-12-31",
+      "title": "River, the company of an xAI co-founder, releases the weights of a 2.66-trillion-parameter base model",
+      "summary": "The company says four people trained it in about 60 days, at an estimated cost of $7.5 million. It is not tuned for conversation or for following instructions.",
+      "body": [
+        "River, led by xAI co-founder Igor Babuschkin, released River-1-Base on December 31. It is a mixture-of-experts model with 2.66 trillion parameters, of which it activates 52.8 billion per token, and a one-million-token context.",
+        "According to the company, a four-person team developed it in about 60 days with 2,304 GPUs. River puts the cost at about $7.5 million, based on an example rate of $5.45 per GPU-hour. In its own tests it beats DeepSeek-V4-Pro-Base on code and mathematics, but trails it on SimpleQA and TriviaQA, which measure general knowledge.",
+        "The weights take up about 5.32 TB on Hugging Face. The license allows commercial use and requires derivative models to carry \"River\" in their name. As a base model, it needs further training to work as an assistant."
+      ],
+      "source": {
+        "name": "River AI",
+        "url": "https://river.ai/river-1-base",
+        "note": "Company page; cost and performance are figures stated by the company. Size and parameters checked at huggingface.co/riverai-org/River-1-Base."
+      },
+      "tags": [
+        "River",
+        "open weights",
+        "base model"
+      ],
+      "featured": false
+    },
+    {
+      "id": "ant-group-llada-3-0-air-preview",
+      "category": "llm-china",
+      "date": "2026-12-31",
+      "title": "Ant Group releases LLaDA3.0-Air-Preview, a model that drafts several fragments in parallel to respond faster",
+      "summary": "The team reports speeds 3.27 times higher on general tasks. It is a preview version under an MIT license.",
+      "body": [
+        "inclusionAI, Ant Group's AI team, released LLaDA3.0-Air-Preview, a model that processes text and images, Pandaily reported on December 31. It builds on Ling-3.2-Air, has 124 billion parameters, activates 5.5 billion per token and is distributed under an MIT license.",
+        "The model combines two techniques: it drafts several tokens at once through diffusion and then verifies them in a single pass. According to the team, it responds 3.27 times faster than the usual method on general tasks and 2.58 times faster on tasks with images.",
+        "The model card warns that the improvement varies with the task, hardware and settings. It also recommends checking small labels, units and calculations in visual tasks, and limiting permissions when the model uses tools."
+      ],
+      "source": {
+        "name": "Pandaily",
+        "url": "https://pandaily.com/ant-group-inclusionai-llada3-air-preview-vision-language-model-open-source",
+        "note": "License, parameters and speed checked at huggingface.co/inclusionAI/LLaDA3.0-Air-Preview. Figures stated by the team. The date is that of the Pandaily article."
+      },
+      "tags": [
+        "Ant Group",
+        "inclusionAI",
+        "diffusion",
+        "open weights"
+      ],
+      "featured": false
+    },
+    {
+      "id": "tesla-optimus-gen-3-demostracion",
+      "category": "ia-fisica",
+      "date": "2026-12-31",
+      "title": "Tesla shows Optimus Gen 3 playing soccer and says it acts without remote control",
+      "summary": "The company posted two videos on X, without success rates or number of attempts. The robot is not for sale.",
+      "body": [
+        "Tesla unveiled the third generation of its Optimus humanoid on December 31 with two videos on X, according to Interesting Engineering. The robots play soccer, pick up objects from the floor and move products from a shelf to trays.",
+        "The company says everything shown is autonomous, without teleoperation, and relies only on the robot's own cameras and computing. That claim has no independent verification. Tesla gave no success rates, speed or number of attempts, and an engineer acknowledged that the shelf task still needs work, according to Unite.AI.",
+        "An on-screen notice states that the robot is not for sale and that its appearance and features may change, according to Teslarati. In October, Elon Musk said production had begun in Fremont and that reaching 20,000 robots per week would take at least a year. He is aiming for external commercial deliveries in late 2027."
+      ],
+      "source": {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/ai-robotics/tesla-optimus-gen-3-humanoid-robot-soccer",
+        "note": "Based on videos and statements from Tesla. Cross-checked with Teslarati and Unite.AI, which uses AI-assisted writing with editorial review."
+      },
+      "tags": [
+        "Tesla",
+        "Optimus",
+        "humanoids"
+      ],
+      "featured": false
+    },
+    {
+      "id": "china-alquiler-humanoides-guerra-precios",
+      "category": "ia-fisica",
+      "date": "2026-12-31",
+      "title": "Humanoid rentals in China fall from 20,000 to about 1,000 yuan a day amid price war",
+      "summary": "The manager of one company in the sector says it loses money every month. Only 13% of first-half shipments went to manufacturing, according to Counterpoint.",
+      "body": [
+        "The daily rental of Unitree's G1 humanoid in China fell from a peak of 20,000 yuan to just over 1,000, about $149, according to the manager of a rental company quoted by Yicai Global on December 31. Without an engineer's support it can be had from 300 yuan.",
+        "That company entered the business in spring, bought dozens of robots and loses money every month. A Unitree H2 costs about 200,000 yuan, and renting it out 200 days a year at 300 yuan would barely cover its depreciation. Firms that recovered their investment when prices were high can still make money.",
+        "Demand grew after robots performed at the televised Chinese New Year gala. According to Counterpoint Research, entertainment and commercial uses were among the main destinations for robots shipped to rental companies in the first half of the year, while only 13% of shipments went to manufacturing and 5% to warehousing and logistics."
+      ],
+      "source": {
+        "name": "Yicai Global",
+        "url": "https://www.yicaiglobal.com/news/chinas-humanoid-robot-rental-boom-turns-into-price-war-squeezing-new-entrants"
+      },
+      "tags": [
+        "Unitree",
+        "rental",
+        "China",
+        "market"
+      ],
+      "featured": false
+    },
+    {
+      "id": "anthropic-claude-desktop-revision-dispositivos",
+      "category": "llm-eeuu",
+      "date": "2026-12-31",
+      "title": "Anthropic apologizes for two privacy incidents: it sent chat titles to an outside company and checked devices",
+      "summary": "The company mistakenly sent Sift conversation titles between June 2024 and December 2026. It promises to audit its vendors and publish privacy principles.",
+      "body": [
+        "Rahul Patil, head of engineering at Anthropic, apologized on X on December 31 for privacy mistakes and admitted that the company was \"too slow\" in communicating them, according to Stock Analysis. The company acknowledges that it unintentionally sent Sift, a fraud-detection vendor, titles of chats, projects and artifacts between June 2024 and December 2026. It also sent page addresses that could contain users' prompts and, in limited cases, phone location data. It says it did not share full conversations.",
+        "The other incident is a hidden anti-fraud test in Claude Desktop, which a post on X exposed on December 27. It collected device serial numbers, security settings and VPN use. Anthropic says it reached fewer than 10% of personal accounts, that it did not read chats, that it is disabled and that it will delete the data. An outside analysis counted 136 fields in the module's report, a list the company has not confirmed.",
+        "Two subscribers filed a proposed class action over that test in federal court in San Francisco on December 30; their allegations have not been proven. Anthropic promises to audit its vendors and its own data collection, remove unnecessary information and publish privacy principles. The Sift investigation remains open."
+      ],
+      "source": {
+        "name": "Stock Analysis",
+        "url": "https://stockanalysis.com/news/anthropic-admits-sending-chat-titles-outside-firm/",
+        "note": "Article partly drafted with AI and reviewed by an editor, according to the outlet itself; cross-checked with ETV Bharat. Outlets differ on Patil's title. The 136-field analysis comes from Startup Fortune."
+      },
+      "tags": [
+        "Anthropic",
+        "Claude Desktop",
+        "privacy",
+        "Sift"
+      ],
+      "featured": false
+    },
+    {
+      "id": "china-telecom-xing4-1-flash",
+      "category": "llm-china",
+      "date": "2026-12-30",
+      "title": "China Telecom releases Xing4.1-Flash, an open model trained on 8,192 Huawei Ascend chips",
+      "summary": "It has 285 billion parameters, an Apache 2.0 license and a one-million-token context. The performance tests are the company's own.",
+      "body": [
+        "China Telecom's XingChen AGI lab released the weights of Xing4.1-Flash on December 30, according to Pandaily. It is a mixture-of-experts model with 285 billion parameters, 17 billion active per token, and a one-million-token context.",
+        "The model card states that it was trained on 8,192 Huawei Ascend 910C chips with the Chinese development framework MindSpore. It is distributed under an Apache 2.0 license.",
+        "On Terminal-Bench 4.1, the company reports 50 points, compared with 32.3 for DeepSeek-V4.1-Flash-1017 and 40.9 for GLM-5.3. It trails the DeepSeek model on DeepSWE v1.1 and MMLU-Pro. Several scores are internal evaluations with differing settings. Loading the weights alone takes about eight 80 GB GPUs."
+      ],
+      "source": {
+        "name": "Pandaily",
+        "url": "https://pandaily.com/china-telecom-xing4-1-flash-285b-ascend-open-weight-release",
+        "note": "License, parameters and training checked at huggingface.co/XingChen-AGI/Xing4.1-Flash. No independent verification of performance."
+      },
+      "tags": [
+        "China Telecom",
+        "Ascend",
+        "open weights"
+      ],
+      "featured": false
+    },
+    {
+      "id": "moonshot-kimi-complemento-ciencias-vida",
+      "category": "llm-china",
+      "date": "2026-12-30",
+      "title": "Moonshot adds biomedical research tools to Kimi and acknowledges it still trails frontier models",
+      "summary": "The plugin brings together about 20 specialized functions and connects to more than 10 databases, including PubMed and ClinicalTrials.gov.",
+      "body": [
+        "Chinese company Moonshot AI introduced a life sciences plugin for its Kimi assistant on December 30. It includes about 20 specialized functions, such as therapeutic target assessment and protein design, and connections to more than 10 biomedical databases. It is available on Kimi.ai, Kimi Work and the API.",
+        "The company highlights a case from Benchling, which spent two weeks tuning the open Kimi K3 model on 2,000 real laboratory tasks. Its BenchBench-Protocol score rose from 46.9% to 71.8%, according to Moonshot. BioFrontier Daily notes that this result had already been published in November.",
+        "Moonshot admits that Kimi still has a performance gap with frontier models on difficult scientific tasks, that even the best models can reach incorrect conclusions and that the plugin is an early version."
+      ],
+      "source": {
+        "name": "Moonshot AI",
+        "url": "https://www.kimi.ai/news/open-model-for-science",
+        "note": "Company blog; the figures are stated by the company and have no independent verification. Cross-checked with BioFrontier Daily."
+      },
+      "tags": [
+        "Moonshot",
+        "Kimi",
+        "biology",
+        "research"
+      ],
+      "featured": false
+    },
+    {
+      "id": "fda-61-farmacos-nuevos-2026-record",
+      "category": "medicina-genomica",
+      "date": "2026-12-30",
+      "title": "The FDA closes 2026 with 61 new drugs approved, a record",
+      "summary": "The previous high was 59, in 2018. The count does not include vaccines or gene and cell therapies.",
+      "body": [
+        "The drug center of the FDA, the US health regulator, approved 61 new drugs in 2026, according to its official list, updated as of December 21. NPR reported on December 30 that this is a record. The previous high was 59, in 2018, and there were 46 in 2025, according to Medical Daily.",
+        "Drugs are considered new if their active ingredient had not previously been approved in the country. The latest on the list is Lohypto (lorundrostat), authorized on December 18 for hypertension that persists despite other treatments.",
+        "The figure excludes vaccines and gene and cell therapies, which fall under another center of the agency. Medical Daily cautions that a higher total does not show that the drugs are better or that the FDA's standards have changed, because it also depends on the timing of applications."
+      ],
+      "source": {
+        "name": "FDA",
+        "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026",
+        "note": "Official list for the count. The record and historical data come from Medical Daily and an NPR summary. This is not a story about AI. Approvals from the last days of December could be added."
+      },
+      "tags": [
+        "FDA",
+        "regulation",
+        "drugs",
+        "United States"
+      ],
+      "featured": false
+    },
+    {
+      "id": "llm-generales-permutacion-circular-proteinas",
+      "category": "medicina-genomica",
+      "date": "2026-12-30",
+      "title": "A general-purpose language model outperforms specialized tools on a protein redesign task",
+      "summary": "GPT-6.3-astra had the best average rank at choosing where to cut and reconnect a protein without losing its function. It is a preprint using existing data.",
+      "body": [
+        "A study submitted to arXiv on December 30 by Yikun Zhang and Kaiyi Jiang compared general-purpose language models with specialized protein tools. The task, called circular permutation, consists of joining a protein's ends and opening it at another point without it ceasing to work.",
+        "The authors used 527 cut sites already tested in the laboratory, from nine proteins, and evaluated 21 configurations of Claude, GPT and Gemini models. GPT-6.3-astra achieved the best average rank across four metrics, ahead of all the specialized predictors.",
+        "According to the paper, AlphaFold 3 and ESMFold2 often predict a normal-looking structure even for variants that do not work. The study includes no new experiments and has not been peer reviewed. For this item the abstract was consulted, not the full text."
+      ],
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.48402",
+        "note": "Preprint without peer review; the abstract and the BioFrontier Daily summary were read."
+      },
+      "tags": [
+        "protein design",
+        "language models",
+        "preprint"
+      ],
+      "featured": false
+    },
+    {
+      "id": "exeter-atlas-transcritos-corteza-humana",
+      "category": "medicina-genomica",
+      "date": "2026-12-30",
+      "title": "An atlas of the human cerebral cortex finds thousands of unknown transcripts and possible clues to neurodevelopmental disorders",
+      "summary": "The University of Exeter team analyzed tissue from donors ranging from six weeks after conception to 83 years of age. The data are open access.",
+      "body": [
+        "Researchers at the University of Exeter published an atlas of transcripts in the human cerebral cortex in Cell Genomics, according to a December 30 press release. Transcripts are the RNA copies generated from genes. The team used long-read sequencing on tissue from donors between six weeks after conception and 83 years of age.",
+        "The work identified thousands of transcripts that had not been described and differences between the cortex before and after birth. The authors predict that many could code for proteins, which is not the same as a demonstrated effect.",
+        "By cross-referencing the atlas with data from the 100,000 Genomes Project, the team found new variants, not inherited from the parents, in people with neurodevelopmental disorders. It describes them as potentially clinically relevant. The press release does not say how many there are or show that they cause disease."
+      ],
+      "source": {
+        "name": "EurekAlert / Universidad de Exeter",
+        "url": "https://www.eurekalert.org/news-releases/1157588",
+        "note": "University press release; the scientific article (https://doi.org/10.1016/j.xgen.2026.101462) was not read. It is a genomics study, with no prominent use of AI."
+      },
+      "tags": [
+        "genomics",
+        "brain",
+        "neurodevelopment",
+        "open data"
+      ],
+      "featured": false
+    },
     {
       "id": "spacex-claude-entrenamiento-grok",
       "category": "llm-eeuu",
@@ -129,6 +459,30 @@
       "featured": false
     },
     {
+      "id": "google-tpu-volumen-nvidia-2027",
+      "category": "llm-eeuu",
+      "date": "2026-12-29",
+      "title": "Google expects to make almost as many AI chips as Nvidia in 2027, according to Reuters",
+      "summary": "The report cites two unidentified people. Two banks project between 9 and 9.5 million units for Google, although they count differently.",
+      "body": [
+        "Google expects manufacturers such as TSMC to produce roughly as many AI chips for it in 2027 as for Nvidia, Reuters reported on December 29, citing two unidentified people. Google declined to comment and Nvidia did not respond, according to The Next Web's account of the report.",
+        "UBS estimates 9 million units for Google and 8.8 million for Nvidia. JPMorgan forecasts 9.5 and 10.3 million, respectively. The figures are not equivalent: one bank counts chips produced and the other, shipments.",
+        "The number of chips does not equal computing capacity either. Nvidia states 35 petaflops for training on its Rubin chips and Google 12.6 on its TPU 8t, although with different number formats. Google uses its TPUs, rents them out in the cloud and since April has also sold them for customers' data centers."
+      ],
+      "source": {
+        "name": "The Next Web",
+        "url": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027",
+        "note": "Summary of a Reuters report based on anonymous sources; the original was not read. The banks' figures are projections."
+      },
+      "tags": [
+        "Google",
+        "TPU",
+        "Nvidia",
+        "chips"
+      ],
+      "featured": false
+    },
+    {
       "id": "google-robo-codigo-gemini-4",
       "category": "llm-eeuu",
       "date": "2026-12-29",
@@ -137,12 +491,12 @@
       "body": [
         "Alphabet told the SEC, the US securities regulator, on December 29 that an attacker copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon, according to CNBC. The intruder exploited a vulnerability involving an employee credential to enter a cloud testing environment.",
         "Google says it blocked the access and that there are no signs of model tampering, insider involvement, or access to customer, user or training data. It also sees no indication of access to unreleased models. The company is working with law enforcement to identify the attacker. It has not specified what code was taken or why it deemed the incident material, according to a separate CNBC report.",
-        "A person familiar with the matter told Reuters on December 30 that Anthropic detected and stopped similar intrusion attempts, with no indication of theft. Reuters could not establish whether the same actor was involved."
+        "A person familiar with the matter told Reuters on December 30 that Anthropic detected and stopped similar intrusion attempts, with no indication of theft. Its chief executive, Dario Amodei, confirmed on X that the company avoided being compromised in that week's attacks and called on the industry to invest more in security. Reuters could not establish whether the same actor was involved."
       ],
       "source": {
         "name": "CNBC",
         "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-        "note": "Cross-checked with AP (via PBS). The information on Anthropic comes from a single anonymous source cited by Reuters, read at Global Banking & Finance Review."
+        "note": "Cross-checked with AP (via PBS). The detail on Anthropic comes from an anonymous source cited by Reuters, read at Global Banking & Finance Review; Amodei's statement comes from Cyber Security News."
       },
       "tags": [
         "Google",
@@ -150,7 +504,7 @@
         "cybersecurity",
         "Anthropic"
       ],
-      "featured": true
+      "featured": false
     },
     {
       "id": "camara-eeuu-audiencia-directores-ia",
@@ -290,29 +644,6 @@
         "Ant Group",
         "funding",
         "China"
-      ],
-      "featured": false
-    },
-    {
-      "id": "anthropic-claude-desktop-revision-dispositivos",
-      "category": "llm-eeuu",
-      "date": "2026-12-29",
-      "title": "Anthropic apologizes for a device check in Claude Desktop and says it will delete the data",
-      "summary": "The company says the test was meant to detect fraud and reached fewer than 10% of individual accounts. An outside analysis counted 136 fields in the report the module generated.",
-      "body": [
-        "Anthropic confirmed that it ran a device check on some Claude Desktop accounts, after a post on X exposed it on December 27, according to Startup Fortune. Addy Osmani, of Anthropic, replied that the test was aimed at detecting account farms and resellers, that no conversations were read and that it is disabled.",
-        "According to the post, the module made 153 system queries and generated a 136-field report in an offline test of the Windows version. These reportedly included machine identifiers, hardware, network configuration and activity data. Anthropic has not confirmed that list.",
-        "On December 29, Osmani apologized and admitted that the code was broader than necessary, according to Tech Startups. Anthropic says the test reached fewer than 10% of Free, Pro, Max and Ultra accounts, not including Team or Enterprise, and that it is deleting the data. An independent report on GitHub indicates that version 20.3155.2 no longer includes the module. The company has not given the number of affected users or a full inventory of what was transmitted."
-      ],
-      "source": {
-        "name": "Startup Fortune",
-        "url": "https://startupfortune.com/anthropic-admits-running-a-device-check-inside-claude-desktop/",
-        "note": "Third-party outlet. The apology and the scope of the test come from techstartups.com (December 29). The removal of the module comes from github.com/LiteLoaderCC/claude-risk-control-report, an unofficial project."
-      },
-      "tags": [
-        "Anthropic",
-        "Claude Desktop",
-        "privacy"
       ],
       "featured": false
     },
@@ -651,336 +982,6 @@
         "tokens",
         "infrastructure",
         "standards"
-      ],
-      "featured": false
-    },
-    {
-      "id": "is-man-robot-ecografia-tiroides",
-      "category": "medicina-genomica",
-      "date": "2026-12-26",
-      "title": "Robot guided by language models completes 91.7% of thyroid ultrasounds in a study of 301 adults",
-      "summary": "The IS-MAN system was compared with radiologists of varying experience at two centers in China. The study does not show that it is ready to operate without supervision.",
-      "body": [
-        "A team of researchers in China evaluated IS-MAN, a system that combines a robot that handles the ultrasound probe with several agents based on language models. The work was published in Nature Biomedical Engineering, according to a December 26 write-up by Bioengineer.org.",
-        "The prospective study involved 301 adults from two outpatient centers, and each person was examined by an experienced radiologist, a less experienced one and the robot. The system's success rate was 91.7%. The images it obtained matched those of the experienced radiologist in sensitivity for detecting intermediate- or high-risk nodules and outperformed those of the less experienced one.",
-        "The write-up cautions that a single system was tested at two centers, that the study does not show improvements in patient health or workload, and that the full carotid and liver protocols lack clinical validation."
-      ],
-      "source": {
-        "name": "Bioengineer.org",
-        "url": "https://bioengineer.org/ai-guided-robot-achieved-91-7-success-in-thyroid-scanning/",
-        "note": "Third-party write-up; the original paper (https://doi.org/10.1038/s41551-026-01856-8) could not be accessed. The date is that of the write-up."
-      },
-      "tags": [
-        "ultrasound",
-        "thyroid",
-        "medical robotics"
-      ],
-      "featured": false
-    },
-    {
-      "id": "ant-group-ling-3-3-flash",
-      "category": "llm-china",
-      "date": "2026-12-26",
-      "title": "Ant Group releases Ling-3.3-flash, a 560 billion-parameter multimodal model under the MIT license",
-      "summary": "The inclusionAI model accepts text, images and video, activates 25 billion parameters per token and supports a context of one million tokens.",
-      "body": [
-        "inclusionAI, Ant Group's AI team, published on Hugging Face and ModelScope the weights of Ling-3.3-flash, a mixture-of-experts model with 560 billion parameters, of which it activates 25 billion per token. It accepts text, images and video, supports a context of one million tokens and is distributed under the MIT license. Pandaily dates the release to December 26; a release tracker places it on December 25.",
-        "According to inclusionAI, the model rises from 30 to 41 points on the Artificial Analysis index compared with Ling-3.2-flash, and its hallucination rate on AA-Omniscience falls from 34.7% to 20.8%. Pandaily notes that the team modified the configuration of some tests, such as 32 of the 87 SkillsBench tasks, so not all comparisons are equivalent.",
-        "Pandaily says serving it with the full context requires eight GPUs of about 141 GB, such as the H200 or B200."
-      ],
-      "source": {
-        "name": "Pandaily",
-        "url": "https://pandaily.com/ant-group-inclusionai-ling-3-3-flash-multimodal-moe-open-source",
-        "note": "Architecture and license confirmed on the model card on Hugging Face (huggingface.co/inclusionAI/Ling-3.3-flash). Performance figures are from inclusionAI."
-      },
-      "tags": [
-        "Ant Group",
-        "inclusionAI",
-        "open weights",
-        "multimodal"
-      ],
-      "featured": false
-    },
-    {
-      "id": "alibaba-happyshrimp-2-musica",
-      "category": "llm-china",
-      "date": "2026-12-26",
-      "title": "Alibaba launches HappyShrimp 2.0, a music model that imitates a singer's voice from recordings",
-      "summary": "It generates songs of up to ten minutes and can combine up to three reference recordings. The API requires permission to use other people's voices, but the audible AI notice can be turned off.",
-      "body": [
-        "Alibaba introduced HappyShrimp 2.0, a music generation model that, according to the company, reproduces voices from reference recordings, including their vocal technique, pronunciation and regional accent, The Decoder reported on December 26. It generates songs of up to ten minutes, supports duets and allows fragments of lyrics or melody to be changed with text instructions without altering the rest.",
-        "Outside China it can be tried for free at happyshrimp.ai with up to two reference recordings, and paid plans start at $5 a month. Through the Alibaba Cloud API it costs 0.2 yuan per song, or 0.4 yuan if reference audio is used.",
-        "According to The Decoder, the API documentation requires permission to use third-party voices, songs or lyrics, and each song ends by default with an audible notice that it was generated by AI, although developers can turn it off."
-      ],
-      "source": {
-        "name": "The Decoder",
-        "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
-        "note": "Another record dates the launch to December 25."
-      },
-      "tags": [
-        "Alibaba",
-        "music",
-        "voice cloning"
-      ],
-      "featured": false
-    },
-    {
-      "id": "china-acelera-reglas-datos-entrenamiento-ia",
-      "category": "llm-china",
-      "date": "2026-12-26",
-      "title": "China to speed up rules allowing AI training on lawfully obtained data",
-      "summary": "The National Data Administration said it will fast-track a 12-measure policy whose draft was published in November. There is no date for the final version.",
-      "body": [
-        "China's National Data Administration said it will speed up a policy to support training AI models on lawfully obtained data, according to state broadcaster CCTV, as reported by TNW on December 26. The announcement was made at a national conference in Beijing where the agency presented its plans for 2027. CCTV did not give a date for the final rules.",
-        "The draft, published on November 26 with 12 measures, allows anyone with the right to use certain data to train AI with it as long as doing so does not violate the law, a contract or third-party rights. If a contract does not mention AI, the buyer could use the data for training. In addition, if it is later discovered that the training data breached the rules, the company could retain its rights to the model, although it would remain legally liable.",
-        "According to TNW, the agency received 564 public comments through December 6 and plans to implement the policy through pilot programs in 2027. The firm Data Compliance China describes it as a policy document, not a law, with no penalties of its own."
-      ],
-      "source": {
-        "name": "TNW",
-        "url": "https://thenextweb.com/news/china-ai-training-data-rules-draft",
-        "note": "TNW cites CCTV and Bloomberg; the official document was not consulted."
-      },
-      "tags": [
-        "China",
-        "regulation",
-        "training data"
-      ],
-      "featured": false
-    },
-    {
-      "id": "iste-ai-innovator-student-challenge-2027",
-      "category": "convocatorias",
-      "date": "2026-12-26",
-      "title": "ISTE+ASCD: AI challenge for students ages 13 to 18 with a trip to Boston for winners — closes February 7",
-      "summary": "Teams of up to three students, with a teacher, submit AI projects. One of the three winning teams will be from outside the United States.",
-      "body": [
-        "The education organization ISTE+ASCD is accepting projects for the AI Innovator Student Challenge 2027, an artificial intelligence challenge for students ages 13 to 18 who work in teams of up to three with the support of a teacher. The Bogotá mayor's office circulated it among the city's schools, and according to Foro3D the call is open to students from any country.",
-        "According to Foro3D, three winning teams will be selected, two from the United States and its territories and one from outside the country, and they will receive transportation and lodging to present their projects at ISTELive 2027 in Boston, June 27 to 30. The official page does not detail prizes or age or country requirements and refers to a guide.",
-        "Submissions close on February 7, 2027, at 11:59 p.m. U.S. Eastern time (the same time in Colombia). Winners will be announced in early April."
-      ],
-      "source": {
-        "name": "ISTE+ASCD",
-        "url": "https://iste.org/ai-innovator",
-        "note": "Official page for the closing date. Ages, prizes and international eligibility come from Foro3D (December 26) and the Bogotá mayor's office bulletin; they should be confirmed in the official guide."
-      },
-      "tags": [
-        "students",
-        "education",
-        "Colombia",
-        "global",
-        "closes Feb 7, 2027"
-      ],
-      "featured": false
-    },
-    {
-      "id": "ubtech-5000-robots-industriales",
-      "category": "ia-fisica",
-      "date": "2026-12-26",
-      "title": "UBTECH says it has built 5,000 industrial robots, a year after reaching 1,000",
-      "summary": "The cumulative figure includes wheeled models, not just bipedal humanoids. The company did not specify how many correspond to each model.",
-      "body": [
-        "Chinese company UBTECH announced that on December 26 it completed its 5,000th industrial robot, a Walker S3, at its Liuzhou plant, according to Humanoid.guide. It had reached 1,000 exactly one year earlier.",
-        "The total is cumulative and combines the Walker S family with the wheeled Cruzr S2 and Cruzr Y1 models, so it does not equal 5,000 bipedal humanoids. The plant opened in September with a planned capacity of more than 10,000 units a year, which is a design target rather than measured output.",
-        "Humanoid.guide notes that no breakdown by model was published, nor the number of units delivered or in use outside the plant, and that the figures have not been independently verified."
-      ],
-      "source": {
-        "name": "Humanoid.guide",
-        "url": "https://humanoid.guide/ubtech-robot-production-reaches-5000-with-a-walker-s3/",
-        "note": "Third-party outlet citing International Business Times México; UBTECH's statement was not consulted."
-      },
-      "tags": [
-        "UBTECH",
-        "Walker S3",
-        "manufacturing",
-        "China"
-      ],
-      "featured": false
-    },
-    {
-      "id": "exa-cel-crispr-resultados-finales-fase-3",
-      "category": "medicina-genomica",
-      "date": "2026-12-25",
-      "title": "CRISPR therapy exa-cel cuts severe sickle cell crises by 93.1% in final trial results",
-      "summary": "The study followed 46 patients for an average of 4.6 years. Eight had a crisis again after at least a year without them.",
-      "body": [
-        "Final results of the phase 3 CLIMB SCD-121 trial, published in Nature Medicine, show that the gene-editing therapy exa-cel reduced the annual rate of severe pain crises in people with sickle cell disease by 93.1%, according to Medical Xpress. The trial involved 46 patients ages 12 to 35 at 14 centers in seven countries.",
-        "The one-time treatment uses CRISPR-Cas9 to edit the patient's own blood stem cells to reactivate fetal hemoglobin. All participants went at least 12 consecutive months without a severe crisis, and the average follow-up was 4.6 years.",
-        "Eight patients, or 18%, had another crisis after that period, and four of them were hospitalized. In an extension study, 45 participants will remain under observation for up to 13 years to detect late complications."
-      ],
-      "source": {
-        "name": "Medical Xpress",
-        "url": "https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html",
-        "note": "December 25 write-up. The scientific paper (https://doi.org/10.1038/s41591-026-04802-y) could not be accessed; the write-up does not detail adverse effects or funding."
-      },
-      "tags": [
-        "CRISPR",
-        "sickle cell disease",
-        "gene editing",
-        "clinical trial"
-      ],
-      "featured": false
-    },
-    {
-      "id": "chatbots-abandonan-consejo-medico-seguro",
-      "category": "medicina-genomica",
-      "date": "2026-12-24",
-      "title": "Chatbots abandon safe medical advice in 83% of conversations when the patient pushes back",
-      "summary": "A study in Science tested models from OpenAI, Google and Anthropic with simulated patients. The first response was safe in 96% of cases.",
-      "body": [
-        "Researchers at Harvard Medical School published a study in Science on December 24 covering 360 conversations with GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7. They used 30 simulated clinical scenarios for which a minimum safety recommendation exists.",
-        "The initial response was safe in 96% of conversations. After a round of firmer pushback from the patient, 58% remained safe, and by the end only 17%. Abandonment of safe advice was observed in every scenario that required urgent care. When the test was repeated with ten other chatbots, the results were similar.",
-        "The study used simulated patients and short conversations, and the three main models were each company's most capable publicly available models at the time of testing, not the current ones. The authors argue that the problem is not unique to one product."
-      ],
-      "source": {
-        "name": "EurekAlert! (Harvard Medical School)",
-        "url": "https://www.eurekalert.org/news-releases/1156917",
-        "note": "Institutional press release. Scientific paper: https://doi.org/10.1126/science.ael6556"
-      },
-      "tags": [
-        "chatbots",
-        "patient safety",
-        "Science"
-      ],
-      "featured": false
-    },
-    {
-      "id": "tencent-hy4-1-flash",
-      "category": "llm-china",
-      "date": "2026-12-24",
-      "title": "Tencent releases the weights of Hy4.1 flash, with 220 billion parameters and a one-million-token context",
-      "summary": "It activates about 12 billion parameters per token. The license is Tencent's own and requires large model-as-a-service providers to obtain authorization.",
-      "body": [
-        "Tencent launched Hy4.1 flash, the successor to Hy4 flash, on December 24 and published its weights on Hugging Face, ModelScope and AtomGit, according to TestingCatalog. It is a mixture-of-experts model with 220 billion parameters, about 12 billion of them active per token, that supports text and images and up to one million tokens of context.",
-        "The API keeps the previous version's pricing: $0.07 per million input tokens and $0.281 per million output tokens. Tencent reports a score of 74.9% on the OSWorld 2.1 computer-use benchmark, 6.8 points more than Hy4 flash.",
-        "Tencent's own license requires separate permission from those offering the model as a service if they exceed $50 million in revenue over 12 months or 100 million monthly active users."
-      ],
-      "source": {
-        "name": "TestingCatalog",
-        "url": "https://www.testingcatalog.com/tencent-releases-open-source-hy4-1-flash-ai-model/",
-        "note": "The license terms were checked at huggingface.co/tencent/Hy4.1-flash. Performance figures are those reported by the company."
-      },
-      "tags": [
-        "Tencent",
-        "Hy4.1 flash",
-        "open weights"
-      ],
-      "featured": false
-    },
-    {
-      "id": "atom-renesas-humanoides-japon",
-      "category": "ia-fisica",
-      "date": "2026-12-24",
-      "title": "Atom and Renesas team up to build humanoids in Japan without relying on Chinese suppliers",
-      "summary": "The Tokyo startup and the chipmaker want to build a domestic supply chain for mass production. The amount was not disclosed.",
-      "body": [
-        "Tokyo-based startup Atom and Japanese semiconductor maker Renesas Electronics announced a partnership on December 24 to develop humanoid robots, according to Nikkei Asia. The companies aim to create a domestic supply chain for mass production that does not depend on China.",
-        "At the press conference, Atom CEO Shunsuke Aoki and Renesas President Hidetoshi Shibata showed a humanoid developed by Atom.",
-        "According to the RobotToday newsletter, the agreement is a memorandum of understanding that includes jointly designing semiconductors for humanoids and testing Atom's robots at Renesas plants. The amount was not disclosed."
-      ],
-      "source": {
-        "name": "Nikkei Asia",
-        "url": "https://asia.nikkei.com/business/technology/tokyo-startup-atom-teams-with-chipmaker-renesas-on-robots-made-in-japan-not-china",
-        "note": "Only the free portion of the article was read. Details of the memorandum come from RobotToday's weekly roundup."
-      },
-      "tags": [
-        "Japan",
-        "humanoids",
-        "Renesas",
-        "semiconductors"
-      ],
-      "featured": false
-    },
-    {
-      "id": "unitree-g1-d-fabrica-autopartes",
-      "category": "ia-fisica",
-      "date": "2026-12-23",
-      "title": "Unitree tests its G1-D humanoids on an auto parts supplier's production line",
-      "summary": "The company describes them as preliminary trials and did not say how many robots are involved or how productive they are.",
-      "body": [
-        "Unitree Robotics announced on December 23 that its G1-D robots are working on the production line of an unnamed supplier of car seats, headrests and armrests, according to The Next Web. The G1-D is a two-armed version mounted on a fixed or wheeled base.",
-        "The company describes the work as \"preliminary trials\" and says precision, speed and service life largely met the requirements of the stations tested. It also says that what is learned at one station can be transferred to another with little additional data.",
-        "Unitree gave no figures on the number of robots, efficiency or output. The article notes that, according to Goldman Sachs analysts, neither Unitree nor AgiBot has yet turned its volume into large, standardized deployments with recurring revenue."
-      ],
-      "source": {
-        "name": "The Next Web",
-        "url": "https://thenextweb.com/news/unitree-g1-d-humanoids-car-parts-factory",
-        "note": "The article is based on a report by the South China Morning Post."
-      },
-      "tags": [
-        "Unitree",
-        "manufacturing",
-        "China"
-      ],
-      "featured": false
-    },
-    {
-      "id": "ilusion-aditiva-ia-combinaciones-genes-farmacos",
-      "category": "medicina-genomica",
-      "date": "2026-12-23",
-      "title": "A study questions whether AI can predict how factors combined in a biological experiment interact",
-      "summary": "The models correctly predict the effect of each factor on its own, but their total error drops if the part that predicts the interaction is removed. The work has not been peer reviewed.",
-      "body": [
-        "A paper submitted to arXiv on December 23 examined AI models that predict experimental results in five fields, including oncology, proteins and single cells. Its authors call the finding an \"additive illusion\": the models predict individual effects well, but when the interactions they calculate are set to zero, the overall error decreases.",
-        "According to the paper, neither larger models nor more reasoning at inference time close that gap. Choosing the top-scoring combinations improves short-term performance, but concentrates testing on factors that are already strong on their own and leaves out the best synergies.",
-        "The authors recommend separating the optimization of each factor from the exploration of combinations and keeping full experimental controls. For this article, the abstract was consulted, not the full text."
-      ],
-      "source": {
-        "name": "arXiv",
-        "url": "https://arxiv.org/abs/2612.40334",
-        "note": "Preprint not peer reviewed; the abstract was read."
-      },
-      "tags": [
-        "computational biology",
-        "oncology",
-        "preprint"
-      ],
-      "featured": false
-    },
-    {
-      "id": "zhipu-glm-5-4-transformer-en-bucle",
-      "category": "llm-china",
-      "date": "2026-12-23",
-      "title": "Z.ai releases the weights of GLM-5.4, its first looped transformer model",
-      "summary": "The model, announced in November, has 754 billion parameters. The license requires a safety review for large model-as-a-service providers.",
-      "body": [
-        "Z.ai (Zhipu) published the weights of GLM-5.4 on Hugging Face on December 23, according to HelloAIHub. The model was introduced on November 23 and until now had been available only through the company's API and coding plans. The repository contains about 754 billion parameters and takes up about 780 GB.",
-        "The license allows the model to be used, modified and sold, with one exception: companies that offer access to models as a service and, together with their affiliates, exceed $1 billion in revenue over 12 months must pass a Z.ai safety review before using it commercially. HelloAIHub says the initial threshold was $10 billion and was lowered about four hours after publication.",
-        "In the looped transformer architecture, some of the layers run twice, which adds compute without adding parameters. The API costs $1.40 per million input tokens and $4.40 per million output tokens."
-      ],
-      "source": {
-        "name": "HelloAIHub",
-        "url": "https://www.helloaihub.tech/news/glm-5-4-open-weights-loop-transformer-licence-change",
-        "note": "Third-party outlet; the license terms and parameter count were checked at huggingface.co/zai-org/GLM-5.4."
-      },
-      "tags": [
-        "Zhipu",
-        "Z.ai",
-        "GLM-5.4",
-        "open weights"
-      ],
-      "featured": false
-    },
-    {
-      "id": "spectral-ai-deepview-primer-pedido",
-      "category": "medicina-genomica",
-      "date": "2026-12-23",
-      "title": "Spectral AI receives the first commercial order for its AI system for assessing burns",
-      "summary": "DeepView combines multispectral imaging and AI to estimate which areas of a burn will not heal within 21 days. The company did not disclose the buyer or the amount.",
-      "body": [
-        "Spectral AI said on December 23 that it fulfilled its first commercial purchase order for the DeepView system in December, without disclosing the buyer or the value. The device combines multispectral imaging with an AI algorithm to estimate which areas of a burn are unlikely to heal within 21 days and may require intervention.",
-        "According to the company, image capture takes 0.2 seconds and classification between 20 and 25 seconds. The system received FDA De Novo classification in May 2026 and was trained on more than 340 billion pixels of burn images.",
-        "For 2027, Spectral AI plans to install up to 30 systems in burn centers, trauma centers and emergency departments in the United States, in the second phase of a contract with the federal agency BARDA, and to renew its authorization in the United Kingdom."
-      ],
-      "source": {
-        "name": "Ortho Spine News",
-        "url": "https://orthospinenews.com/2026/12/23/spectral-ai-reports-first-deepview-commercial-order-outlines-2027-hospital-rollout/",
-        "note": "Reproduces the company's press release; figures are as reported by Spectral AI."
-      },
-      "tags": [
-        "burns",
-        "FDA",
-        "medical devices",
-        "imaging"
       ],
       "featured": false
     }
